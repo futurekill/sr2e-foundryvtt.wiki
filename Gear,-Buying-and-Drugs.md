@@ -3,7 +3,7 @@
 ## Buying
 Drag an item from a compendium onto a character. The **Buy** dialog asks for the
 rating, grade (Standard, Alpha, Beta, or Cultured for bioware) and quantity, shows
-the price, and charges your nuyen. Removing an item offers to **sell** it back.
+the price, and charges your nuyen. The coin button on a gear row **sells** it back (a refund of what was paid, or the street price).
 - During character creation (**Creation in progress** on the Bio tab) items cost
   list price and count against your Resources budget.
 - The GM can turn automatic charging off (world setting).

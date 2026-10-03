@@ -32,7 +32,7 @@ and your library or lodge rating. You can accept a restriction:
 
 ## Foci, quickening, initiation
 - Drag foci from **SR2E Magical Foci**, then bond them. Spell foci add dice.
-- **Quicken** makes a sustained spell permanent for Karma (p.162).
+- **Quicken** makes a sustained spell permanent for Karma.
 - Initiation and metamagic (Centering, Shielding, Quickening) are on the Magic
   tab.
 
