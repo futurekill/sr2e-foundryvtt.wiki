@@ -29,8 +29,13 @@ token are done from the computer. The phone says so and spends nothing.
 - `?companion=1` at the end of the address forces companion mode; `?companion=auto`
   returns to automatic.
 
-## Known limit: logging in twice
-Foundry's join page won't let you pick your user on the phone while you're logged
-in on the computer. A fix is in progress. Until then the GM can make a second user
-for you (e.g. "Alice (phone)") that owns the same character; targets won't sync
-between the two users.
+## Already logged in on your computer?
+Foundry's join page won't offer your user twice, so do this instead:
+1. On the computer, open the **Settings** sidebar and click **Open on phone**.
+2. If the address in the dialog says `localhost`, type the address your phone can
+   reach (for example `http://192.168.1.20:30000`); the QR code updates.
+3. Scan the QR code with your phone's camera.
+4. Enter your Foundry password (leave it blank if you don't have one) and tap **Join**.
+
+The phone gets its own login and opens the companion. Your computer stays logged
+in, and logging out on one doesn't log out the other. Needs sr2e 0.103.1 or later.
