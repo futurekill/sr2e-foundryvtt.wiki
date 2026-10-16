@@ -45,6 +45,21 @@ defender who wins strikes back with their own weapon (p.101–102).
   falling off with distance. **Clear blast areas** removes the templates.
 - Smoke grenades darken the scene where they land (world setting *Smoke darkness*).
 
+## Combat sounds
+Attacks, spells, blasts, reloads and empty guns play a short sound for everyone at the
+table (sr2e 0.104.0+):
+- **Guns** sound by class (pistol, SMG, shotgun, rifle, sniper rifle, machine gun,
+  cannon, launcher…) and by what was actually fired: a shot, a burst or full auto.
+- **Melee, bows, crossbows, thrown weapons**, **grenade blasts and smoke** (when the
+  blast resolves) and **one sound per spell category**.
+- An **empty gun clicks** for the shooter only.
+- Each attack or cast sounds once; Karma rerolls and follow-up cards are silent, and
+  whispered or blind rolls stay private.
+
+**Settings:** *Combat sounds* (world, GM) turns them off. Each player's **Environment**
+volume slider (Settings → Audio) sets how loud they are. The *Sound: ranged attack* and
+*Sound: spellcast* settings replace the built-in gun and spell sounds with your own file.
+
 ## Vehicles
 A vehicle sheet rolls Handling, Position and Crash Tests (with terrain and Control
 Pool), ramming and escape tests, and fires mounted weapons with Gunnery. A rigger
