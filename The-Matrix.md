@@ -3,7 +3,7 @@
 The core-book Matrix is implemented: persona attributes, system operations with
 alert escalation, cybercombat against IC, Host actors, and dump shock. The full
 reference is [docs/MATRIX.md](https://github.com/futurekill/sr2e-foundryvtt/blob/main/docs/MATRIX.md).
-An optional *Virtual Realities 2.0* ruleset toggle is in the world settings.
+An optional *Virtual Realities 2.0* ruleset is in the world settings (see below).
 
 ## Decking from the sheet
 On the Matrix tab, activate your cyberdeck and toggle **Jack In**. Run system
@@ -30,3 +30,23 @@ space:
   Matrix mode brings them back.
 
 Player characters with linked tokens only; NPC deckers use the sheet toggle.
+
+## The Virtual Realities 2.0 ruleset
+**Settings → Matrix ruleset → Virtual Realities 2.0** (the GM; every client reloads).
+Core Rulebook is the default.
+
+- **Hosts** get five subsystem ratings (Access, Control, Index, Files, Slave) and a
+  Security Value (left at 0, it is the System Rating).
+- **System Operation** is a System Test: your Computer against the subsystem, minus
+  the loaded utility the operation uses (Deception for a logon). The host rolls its
+  Security Value against your Detection Factor; you need more successes. The host's
+  successes go on your **security tally** for that host, shown on your Matrix tab and
+  the host sheet. What the tally triggers is the GM's call.
+- **Matrix Attack:** pick the host and whether the target is intruding or legitimate.
+  An attack utility needs a Damage Level (L/M/S/D), which also sets its size; the
+  dialog asks once and saves it. The target clicks **Resist (Matrix)**. Ten boxes
+  crash an icon, and a crashed persona dumps its decker.
+- **Decks** have an ASIST mode (hot, cool or tortoise), *DNI only* and *ICCM*. They
+  change Matrix initiative, simsense overload from white or gray IC, and dump shock.
+- **Jacking out** asks whether you completed a Graceful Logoff. If you didn't (or you
+  crashed), a dump-shock card follows: Stun damage, resisted with Body and no armour.
