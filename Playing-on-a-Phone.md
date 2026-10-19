@@ -39,3 +39,10 @@ Foundry's join page won't offer your user twice, so do this instead:
 
 The phone gets its own login and opens the companion. Your computer stays logged
 in, and logging out on one doesn't log out the other. Needs sr2e 0.103.1 or later.
+
+## Foundry v14
+On Foundry v14 the QR opens Foundry's own join page instead. Leave it open on your phone,
+click **Let my phone in** on the computer (it goes offline for a moment, and your name
+lights up on the phone), sign in on the phone with your password, then click **I'm in**:
+the computer reloads and both devices are you. If your name stays grey, Foundry is still
+open for you in another tab or device. GMs use a separate phone user.
