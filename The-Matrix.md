@@ -50,3 +50,12 @@ Core Rulebook is the default.
   change Matrix initiative, simsense overload from white or gray IC, and dump shock.
 - **Jacking out** asks whether you completed a Graceful Logoff. If you didn't (or you
   crashed), a dump-shock card follows: Stun damage, resisted with Body and no armour.
+- **Maneuvers** (target an icon, then *Maneuver*): evade detection, parry, or position
+  for your next attack. **Improvise** builds a one-shot attack from Bod and Evasion points.
+- **Utilities wear:** Armor after a hit gets through, Shield and Medic per use. *Swap
+  Memory* on the program row loads a fresh copy.
+- **IC** can be set to a VR2.0 program (killer, or an acid/binder/jammer/marker crippler)
+  with shield, shift or armor defenses. When your attack crashes IC, choose *Suppress*
+  (−1 Detection Factor) or *Let it register* (+its rating to your tally).
+- **Hosts** can carry a Probe rating and a **security sheaf**: steps that whisper the GM,
+  or raise the alert, as your tally climbs.
