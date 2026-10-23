@@ -32,6 +32,11 @@ With the Shadowtech module:
   recovery**, **Cleansing therapy** and corrections (GM) are there.
 - With **Calendaria**, deadlines show as calendar dates and notes.
 
+![The Substances section on the Gear tab](images/substances.jpg)
+
+Step by step, including a character who was already a user:
+[How-To Guides](How-To-Guides#track-a-characters-addiction).
+
 ## Contacts
 Drag contacts from **SR2E Contacts** (or their NPC versions from **SR2E Contacts
 (NPCs)**) onto the Contacts tab. The core book's Contacts chapter (p.200–213) is

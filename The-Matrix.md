@@ -29,7 +29,8 @@ space:
 - **Jack out** (on the persona or the body), being dumped, or the GM switching off
   Matrix mode brings them back.
 
-Player characters with linked tokens only; NPC deckers use the sheet toggle.
+Player characters with linked tokens only; NPC deckers use the sheet toggle. Every
+field, step by step: [How-To Guides](How-To-Guides#set-up-a-matrix-jackpoint).
 
 ## The Virtual Realities 2.0 ruleset
 **Settings → Matrix ruleset → Virtual Realities 2.0** (the GM; every client reloads).

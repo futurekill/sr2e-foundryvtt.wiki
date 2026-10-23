@@ -11,6 +11,7 @@
 - [[Gear, Buying and Drugs]]
 - [[Cyberware and Cybertechnology]]
 - [[Playing on a Phone]]
+- [[How-To Guides]]
 
 **GMs**
 - [[Installing the System and Modules]]

@@ -3,6 +3,8 @@
 All on the **Magic** tab. Set your magician type and tradition first (drag a
 tradition from **SR2E Traditions**).
 
+![The Magic tab](images/magic-tab.jpg)
+
 ## Casting a spell
 Click the spell. Choose the **Force**, add Magic Pool dice, and roll Sorcery.
 The target's owner gets a **Resist** card. Then the caster rolls **Drain**, which
@@ -40,7 +42,8 @@ and your library or lodge rating. You can accept a restriction:
 A GM-only **ritual** button on any non-combat spell row opens the worksheet. Pick
 the team, their Magic Pool contributions and the lodge. **Start** checks the
 book's requirements. A GM card then walks through the material link, sending and
-effect tests, materials cost and every member's Drain.
+effect tests, materials cost and every member's Drain. Step by step:
+[How-To Guides](How-To-Guides#run-a-ritual).
 
 ## Astral perception and projection
 **Astral** on the Magic tab cycles Physical → Perceiving → Projecting. See

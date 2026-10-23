@@ -17,6 +17,7 @@ Page numbers (p.123) are the SR2E core rulebook unless another book is named.
 - [[Gear, Buying and Drugs]]
 - [[Cyberware and Cybertechnology]]
 - [[Playing on a Phone]]
+- [[How-To Guides]]: jackpoints, rituals, elementals, addiction
 
 ## GMs
 - [[Installing the System and Modules]]

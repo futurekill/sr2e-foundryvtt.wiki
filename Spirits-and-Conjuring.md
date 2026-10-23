@@ -26,6 +26,7 @@ A bound elemental starts **away**, with no token.
 - **Send away** charges any owed days and removes it.
 - Elementals can aid your spellcasting, aid study, or sustain a spell for you
   (one service at a time).
+- Step by step: [How-To Guides](How-To-Guides#conjure-and-use-an-elemental).
 
 ## Nature spirits and the sun (p.139)
 Nature spirits vanish at sunrise and sunset. The GM's **Sunrise / Sunset** button in

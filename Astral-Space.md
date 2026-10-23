@@ -14,6 +14,8 @@ they stand, and the body stays behind with a violet ring. Move the form; ending
 projection removes it. A GM has to be connected, because the GM's client creates
 the token.
 
+![A projecting mage: the body with its violet ring, and the astral form to its upper left](images/astral-projection.jpg)
+
 For an unlinked NPC mage, mark its token **astral-only** from the token HUD.
 Astral-only tokens are hidden from mundane viewers.
 

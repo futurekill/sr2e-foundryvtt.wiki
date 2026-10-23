@@ -15,6 +15,8 @@ on your computer and roll from your phone.
 
 The roll dialogs are the same ones the computer uses.
 
+<img src="images/phone-status.jpg" alt="The companion's Status tab" width="300"> <img src="images/phone-magic.jpg" alt="The companion's Magic tab" width="300">
+
 ## Targets
 The Combat and Magic tabs list the tokens on your character's scene, combatants
 first, then nearest. Tap one to target it: it's targeted on your computer's map
