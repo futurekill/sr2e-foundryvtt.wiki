@@ -48,8 +48,9 @@ Core Rulebook is the default.
   crash an icon, and a crashed persona dumps its decker.
 - **Decks** have an ASIST mode (hot, cool or tortoise), *DNI only* and *ICCM*. They
   change Matrix initiative, simsense overload from white or gray IC, and dump shock.
-- **Jacking out** asks whether you completed a Graceful Logoff. If you didn't (or you
-  crashed), a dump-shock card follows: Stun damage, resisted with Body and no armour.
+- **Jacking out** offers a **Graceful Logoff** (its System Test; a success means no
+  dump shock) or a plain jack-out. A plain jack-out or a crash posts a dump-shock card:
+  Stun damage, resisted with Body and no armour.
 - **Maneuvers** (target an icon, then *Maneuver*): evade detection, parry, or position
   for your next attack. **Improvise** builds a one-shot attack from Bod and Evasion points.
 - **Utilities wear:** Armor after a hit gets through, Shield and Medic per use. *Swap
@@ -59,3 +60,38 @@ Core Rulebook is the default.
   (−1 Detection Factor) or *Let it register* (+its rating to your tally).
 - **Hosts** can carry a Probe rating and a **security sheaf**: steps that whisper the GM,
   or raise the alert, as your tally climbs.
+
+### The rest of the IC (VR2.0, system 0.116.0)
+**A GM must be online** while deckers are in the Matrix under VR2.0: the GM's
+client resolves connections, IC attacks and jacking out. Anything waiting for it is
+listed on the decker's Matrix tab.
+
+![A decker's Matrix tab under VR2.0](images/matrix-tab-vr2.jpg)
+
+- **Jacking out** is a request. Dump shock (unless you finished a **Graceful Logoff**,
+  which now runs its System Test) posts once. While connected you can't switch decks.
+- **Black IC** (set an IC's program to *Black IC*): its first hit locks you in.
+  - **Resist** rolls twice: your icon's Bod and your body (Body, or Willpower against
+    non-lethal or psychotropic IC). Hardening comes off the Power.
+  - To leave, **Jack out** offers *Willpower (rating)*, or *Pull the plug*. Either way
+    the IC makes one more attack, which the GM rolls.
+  - With your icon down you can only try to leave, and the IC is +2.
+  - If it kills you, it takes a shot at your MPCP as you drop.
+- **Psychotropic IC** can leave a condition (cyberphobia, Judas, Matrix maniac,
+  positive conditioning). It's listed on the Matrix tab with a **Recovery test**.
+- **Gray IC:** blaster, sparky, rippers and tar pit damage the *deck*, which shows
+  "chip damage" until the GM fits a **New MPCP chip** or **New persona chip**.
+- **Tar baby / tar pit:** after your System Test the GM may have tar strike the utility
+  you used. A crashed utility comes back with *Swap Memory*. A corrupted one needs
+  **Reload** after jacking out.
+- **Trace IC:** when it hits, the GM clicks **Start location cycle**.
+  - Your Matrix tab counts down the turns.
+  - **Relocate** (a Simple Action) spoofs a turn; **Keep frozen** holds it, at a point
+    of Detection Factor.
+  - When it finishes, IC attacks on you are −1 TN, your tally gains +1 each time, and
+    the GM gets the security response times.
+- **Data bombs, scramble, worms and traps** come up on the GM's card after the System
+  Test that triggers them. New operations: Analyze IC, Icon and Subsystem; Decrypt
+  Access, File and Slave; Disinfect; Redirect Datatrail; Defuse.
+- **Host shutdown:** a sheaf step, or **Start shutdown** on the host sheet, counts down.
+  Everyone still on it is dumped, and it refuses connections until **Reset**.

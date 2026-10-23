@@ -4,6 +4,8 @@ SR2E uses the **Priority system** (p.44–45). The character sheet checks your
 budget as you go. In Foundry, the *SR2E Player Guides* compendium has the same
 walkthrough, plus the Priority Table.
 
+![A character sheet](images/character-sheet.jpg)
+
 1. **Create the actor.** In the Actors sidebar, **Create Actor → Character**.
 2. **Priorities** (Bio tab): give a grade A–E to Attributes, Skills, Resources, Magic
    and Race. In standard mode each grade is used once; the sheet warns you about a

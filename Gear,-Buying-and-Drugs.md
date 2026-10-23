@@ -2,7 +2,7 @@
 
 ## Buying
 Drag an item from a compendium onto a character. The **Buy** dialog asks for the
-rating, grade (Standard, Alpha, Beta, or Cultured for bioware) and quantity, shows
+rating, grade (Standard, Alpha, Beta, Delta; Cultured or Secondhand for bioware) and quantity, shows
 the price, and charges your nuyen. The coin button on a gear row **sells** it back (a refund of what was paid, or the street price).
 - During character creation (**Creation in progress** on the Bio tab) items cost
   list price and count against your Resources budget.
@@ -10,6 +10,9 @@ the price, and charges your nuyen. The coin button on a gear row **sells** it ba
 - **Skillsofts** ask which skill the chip holds and can be slotted at once.
 - Cyberware reduces Essence (and a magician's Magic). Bioware counts toward your
   Body Index (Shadowtech).
+- **Cyberware bought in play includes its surgery**: see
+  [[Cyberware and Cybertechnology]] for the surgery, delta grade, cyberlimbs,
+  move-by-wire, damage and cybermancy.
 
 ## Weapons and ammo
 Equip weapons and armour from the Combat tab. Set the ammo item each weapon reloads

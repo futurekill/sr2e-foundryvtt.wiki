@@ -25,6 +25,8 @@ costs 10 Initiative, the tracker always jumps to the highest remaining total, an
 new Combat Turn re-rolls everyone (p.100–101).
 
 ## Karma Pool (p.190)
+![A success test card with its Karma Pool buttons](images/success-test-card.png)
+
 - **Before a roll:** add Karma Pool dice in the roll dialog.
 - **After a roll:** the chat card has buttons to **reroll failures** or **buy a
   success**. Buying successes is permanent Karma, as the book says.

@@ -17,6 +17,9 @@ several tokens for multiple targets or walking fire (p.92–93).
 
 ## Ranged attacks
 Click the weapon on the Combat tab.
+
+![The attack dialog](images/attack-dialog.jpg)
+
 - **Firing mode:** single shot, semi-auto, burst or full auto. Recoil builds up
   across a turn; **Reset recoil** clears it. Gas vents, bipods and smartguns
   count automatically.
