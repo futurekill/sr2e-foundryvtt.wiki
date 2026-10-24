@@ -22,6 +22,12 @@ The Combat and Magic tabs list the tokens on your character's scene, combatants
 first, then nearest. Tap one to target it: it's targeted on your computer's map
 too, and targeting on the computer updates the phone.
 
+## Sound
+The phone is **silent by default**, so sound comes only from your computer. To hear it on the
+phone too, scroll to the bottom of the Status tab and tap **Sound on this phone**. Your
+computer's sound is never touched, and leaving companion mode gives the phone its own volume
+back.
+
 ## Things that need the map
 Aiming a grenade at a point, placing an area spell, and placing a conjured spirit's
 token are done from the computer. The phone says so and spends nothing.
