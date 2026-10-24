@@ -8,16 +8,20 @@ walkthrough, plus the Priority Table.
 
 1. **Create the actor.** In the Actors sidebar, **Create Actor → Character**.
 2. **Priorities** (Bio tab): give a grade A–E to Attributes, Skills, Resources, Magic
-   and Race. In standard mode each grade is used once; the sheet warns you about a
-   duplicate. The GM can switch on the optional sum-to-10 variant on the Bio tab.
+   and Race. In standard mode each grade is used once (picking a used grade swaps the
+   two). The GM can switch on the optional Sum-to-10 variant (Shadowrun Companion
+   p.20) on the Bio tab: A=4 … E=0, grades may repeat, total no more than 10.
 3. **Race:** drag your metatype from the **SR2E Metatypes** compendium onto the
    sheet. Racial modifiers and maximums apply at once. Only Race priority A allows
    a metahuman.
 4. **Attributes** (Attributes tab): spend Attribute Points on Body, Quickness,
    Strength, Charisma, Intelligence and Willpower. Reaction, Essence and Magic are
    calculated for you.
-5. **Skills** (Skills tab): Active skills up to 6. Your native language is free at
-   Intelligence + 2.
+5. **Skills** (Skills tab): every skill costs Skill Points (p.46) — Active,
+   Build/Repair, Knowledge, Language and (with the GM's approval) Special — up to 6.
+   Two languages are free: your native language at Intelligence + 2 and, with a Street
+   lifestyle, a local dialect at half Intelligence. Open the language skill and set
+   **Free at creation** so the budget doesn't charge it.
 6. **Magic** (Magic tab): with Magic priority A–C, set your magician type and
    tradition (drag one from **SR2E Traditions**). Buy spells with Force Points.
    Adepts spend Power Points on adept powers.

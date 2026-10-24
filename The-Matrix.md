@@ -6,7 +6,8 @@ reference is [docs/MATRIX.md](https://github.com/futurekill/sr2e-foundryvtt/blob
 An optional *Virtual Realities 2.0* ruleset is in the world settings (see below).
 
 ## Decking from the sheet
-On the Matrix tab, activate your cyberdeck and toggle **Jack In**. Run system
+Equip your cyberdeck on the Gear tab (that makes it the active deck; the Matrix tab
+uses its ratings) and toggle **Jack In** on the Matrix tab. Run system
 operations, Matrix Perception and programs from there; attack IC with your attack
 programs. Link IC to a Host (each IC's sheet) and the Host's Security Code applies.
 

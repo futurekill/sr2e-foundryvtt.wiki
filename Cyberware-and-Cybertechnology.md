@@ -45,6 +45,12 @@ hand, foot, lower arm or leg, torso, skull), side and options.
 - NPCs keep their printed stats.
 
 ## Cybereyes, and bioware with cyberware (pp.45, 56–57)
+- **Accessories go into the eye:** drag low-light, thermographic, a camera, an eye gun…
+  onto the cybereye's row on the Gear tab (it highlights). It becomes a row of that eye:
+  free Essence up to .5 (.25 for a single eye), past that the extra counts. It's bought
+  at the eye's grade, with no surgery; a weapon or tool laser asks which eye. An
+  accessory the character already owns can be dropped onto the eye the same way.
+  Removing a row (×) refunds what it cost; selling the eye refunds the eye and its rows.
 - A cybereye can be bought **singly** (60% of the price). Each accessory row picks its
   eye; the sheet warns about too many accessories, or two weapons in one eye.
 - Adrenal pumps, suprathyroid glands, enhanced articulation and muscle replacement lose
