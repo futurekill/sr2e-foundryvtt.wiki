@@ -14,7 +14,9 @@ is Physical if the Force is above their Magic.
   (spell locks are exempt). Active Effects on the spell (an attribute boost, say)
   apply to the subject while it's sustained.
 - **Area spells:** choose where to centre it, on a target, yourself or a point
-  on the map. Everyone in the radius gets a Resist card (p.130).
+  on the map. Picking a point shows the area under the cursor at its real size,
+  ringing every token it would catch; Esc cancels. Everyone in the radius gets a
+  Resist card (p.130).
 - **Damaging manipulation spells** (p.129–131) deal their damage.
 - **Ignite, Poltergeist and Ice Sheet** work as on p.157–158. Ignite's fire burns
   each Combat Turn until it goes out or someone clicks **Extinguish**.
