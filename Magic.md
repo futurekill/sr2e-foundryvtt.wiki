@@ -17,6 +17,22 @@ is Physical if the Force is above their Magic.
   on the map. Picking a point shows the area under the cursor at its real size,
   ringing every token it would catch; Esc cancels. Everyone in the radius gets a
   Resist card (p.130).
+- **Combat spells** (p.127–132) work like an attack. The dialog lists your targets
+  with each one's TN: Willpower for a mana spell, Body for a physical one, 8 for a
+  vehicle. Set each target's **See** (no line of sight, no effect), **Cover** (+4),
+  **Visibility** (p.89, for your vision type) and any magical **Barrier** it is behind.
+  Set **your movement** too (walking +1, running +4). Each target gets a card: **Resist
+  Spell** rolls Willpower or Body (a vehicle rolls Body + ½ armor) plus Spell Defense.
+  A tie still does the spell's base level, and every 2 net successes raise it one level.
+  A card with 0 successes says "Miscast", and Karma can still revive it.
+- **Several targets** (p.129): tick **Split the Force dice** and give each target a
+  share. Each target gets its own test, and you roll a Drain test for each one at the
+  full Force.
+- **Rule of One:** if every die is a 1, the spell misfires and Drain's TN goes up by 2.
+  You can spend 1 Karma (**Avoid an Oops**) to make it an ordinary failure instead.
+- **Ram** compares Force + successes with twice the barrier's rating. Against a
+  vehicle, each reduction is Light damage, applied with **Apply**. Special spells, such
+  as the Grimoire's touch spells and Slay, post a card for the GM to resolve.
 - **Damaging manipulation spells** (p.129–131) deal their damage.
 - **Ignite, Poltergeist and Ice Sheet** work as on p.157–158. Ignite's fire burns
   each Combat Turn until it goes out or someone clicks **Extinguish**.
