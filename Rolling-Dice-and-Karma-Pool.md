@@ -62,3 +62,6 @@ new Combat Turn re-rolls everyone (p.100–101).
     - On a failure, an attribute drops by 1 for good (organ damage) or a limb is lost.
     - Either result makes healing take longer, and organ damage needs a doctor's care.
     - The GM can undo a result from the sheet.
+  - **Bioware damage** (optional setting, Shadowtech p.6): a single Deadly physical hit can damage
+    a character's bioware. At Serious or worse an implant stops working until healed; past Deadly
+    it is destroyed. Heal a damaged implant from its row on the gear tab, in half the usual time.
