@@ -1,9 +1,10 @@
 # How-To Guides
 
-Step-by-step walkthroughs for four features that take a few steps. Page numbers are the
+Step-by-step walkthroughs for five features that take a few steps. Page numbers are the
 core rulebook's unless noted.
 
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
+- [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
 - [Conjure and use an elemental](#conjure-and-use-an-elemental)
 - [Track a character's addiction](#track-a-characters-addiction)
@@ -14,36 +15,119 @@ core rulebook's unless noted.
 **Goal:** the decker walks up to a terminal on the map, jacks in, and only their screen
 moves to a Matrix map. Everyone else stays in meat space.
 
+![The decker walks to the desk terminal, opens the token HUD, clicks Jack in, and their view moves to the Matrix scene](images/jackpoint-jack-in.gif)
+
 **GM, once per location**
-1. **Make the Matrix scene.** A new scene with the host's map. Draw a **Region** where
-   personas arrive (the "entry area"). No behaviour is needed on it.
+1. **Make the Matrix scene.** A new scene with the host's map (any image works; a dark
+   scene with a coloured grid is fine). Give the players **Limited** or **Observer**
+   permission on it, or their view can't follow. Draw a **Region** where personas arrive
+   (the "entry area"). No behaviour is needed on it.
 2. **Mark the jackpoint.** On the real scene, draw a Region over the terminal or data
-   port. In its config, add the behaviour **Matrix jackpoint** and fill in:
-   - **Entry area on the Matrix scene**: drag the entry Region from step 1 onto it.
+   port, where the decker will stand. In its config, **Behaviors → +** and pick
+   **Matrix jackpoint**, then fill in:
+   - **Entry area on the Matrix scene**: drag the entry Region from step 1 onto the
+     field (or paste its UUID).
    - **What it is** (optional): the text on the Jack in button, e.g. "Strice
      mainframe port".
    - **Host** (optional): the Host actor the decker is most likely working against.
    - **Trace modifier (VR2.0)** (optional): added to the decker's Trace Factor here
      (Virtual Realities 2.0 p.28).
+
+   When you save, the system warns you if the entry area is missing or no player can
+   see the Matrix scene.
+
+   ![The Matrix jackpoint behaviour, pointing at the entry Region on the Matrix scene](images/jackpoint-config.jpg)
 3. **Place each decker's persona once.** Drag the decker's character onto the Matrix
-   scene (a linked token) and, in its token HUD, mark it **Matrix persona**. It stays
-   there for every run.
+   scene (a linked token, inside or near the entry area). Right-click it and click the
+   **astronaut** button: **Matrix persona**. That also turns its vision on. It stays
+   there for every run; while nobody is jacked in it is dimmed.
 
 **At the table**
 1. The decker moves their token into the jackpoint Region.
-2. They right-click their token: the HUD now has **Jack in** (with the jackpoint's
-   name). Click it.
-3. Only that player's screen switches to the Matrix scene. Their body stays on the map
-   with a cyan outline.
-4. To come back: **Jack out** on the persona or the body. Dump shock, or the GM turning
-   off Matrix mode, also brings them back.
+2. They right-click their token: the HUD now has a **network-port** button, **Jack in: (what
+   it is)**. If it's greyed out, hover it for the reason (no working cyberdeck, no
+   persona placed, not standing in the Region, …).
+3. They click it. Matrix mode goes on, a chat line says where they jacked in, and only
+   that player's screen switches to the Matrix scene, centred on their persona.
+4. Their body stays on the map with a **cyan outline**, so everyone can see who is
+   jacked in (and vulnerable).
+
+   ![The body left behind at the desk, outlined in cyan](images/jackpoint-body.jpg)
+5. To come back: **Jack out** (the plug with an ✕, where the Jack in button was) on the persona or the body. Dump
+   shock, or the GM turning off Matrix mode on the sheet, also brings them back.
+
+   ![The persona's token HUD: the GM's Matrix persona marker and the Jack out button](images/jackpoint-persona-hud.jpg)
 
 *Tips*
 - Player characters with linked tokens only. For an NPC decker, use the Matrix mode
   toggle on its sheet.
 - The sheet's own **Jack In** button never moves anyone's view: it's for tables that
   don't use Matrix maps.
+- A player can only follow one jacked-in character per browser window. A reload while
+  jacked in puts them straight back on the Matrix scene.
+- Deleting the jackpoint, its Region or the Matrix scene ends any live session there.
 - More in [[The Matrix]].
+
+---
+
+## Set up a fat-bacteria zone
+**Goal:** a corp facility has fat bacteria (FAB) in its walls and air. Astral intruders
+slow to a crawl inside, assensing from inside is harder, and with FAB-UV the guards can
+light it up and *see* a projecting mage (Corporate Security Handbook p.103).
+
+**GM, once per facility**
+1. On the scene, draw a **Region** over the FAB-filled space (a room, a vault, the
+   whole floor).
+2. In its config, **Behaviors → +** and pick **Fat bacteria zone**. Choose the
+   **Strain**:
+   - **FAB-1**: restricts astral movement only.
+   - **FAB-UV (glows under UV)**: also reveals astral intruders when the UV lights are on.
+3. Optional: set the Region's **Visibility** to *Always* if the players should see the
+   zone drawn on the map (by default only the GM sees Regions, on the Regions layer).
+4. If the FAB is also in the walls, give those walls **Astral barrier → Fat bacteria**
+   in their wall config: they then stop astral forms like a living wall
+   ([[Astral Space]]).
+
+![The Fat bacteria zone behaviour: strain, UV lights, and the search button](images/fab-config.jpg)
+
+**What it does on its own**
+- **Movement:** an astral form inside the zone is held to normal astral speed. Outside,
+  a projecting magician can switch on **fast astral movement** from the form's token
+  HUD (the ⏩ button): Magic in kilometres per action, but they can't assense or see
+  detail. The speed caps are enforced in combat when *Limit movement in combat* is on
+  (Game Settings).
+- **Assensing:** the **eye** button on an astrally active token's HUD rolls Assense
+  (Sorcery or Conjuring, p.146). From inside the zone it takes **+4** to the TN, shown
+  on the roll.
+- Spellcasting and astral combat are not affected (the book).
+
+![An astral form moving into the zone; its HUD shows Assense (+4 inside) and fast astral movement](images/fab-astral-form.gif)
+
+**Lighting it up (FAB-UV only)**
+1. When the guards hit the UV, open the behaviour (Region config → the behaviour's
+   gear) and tick **UV lights on**. Save.
+2. Select the guards doing the search (mundane tokens with an actor). Then click
+   **Search for astral intruders (selected tokens search)** at the bottom of the
+   behaviour's config.
+3. In the dialog, pick who rolls (the others lower the TN) and tick any intruder that
+   knows it's being searched for: an aware intruder rolls Stealth against it.
+4. The roll: **Perception (Intelligence), TN 6, +1 per 50 m² of zone, −1 per two
+   searchers**. The result goes to the GM in chat. Each intruder spotted becomes
+   **visible to everyone** while it stays in the lit zone. Attacks against it are at
+   +4, −1 per success beyond the first.
+
+![The GM selects the guard, runs the search, and the spotted intruder shows up in the GM's chat](images/fab-uv-search.gif)
+
+![A player's view of the same zone before and after a successful search](images/fab-uv-reveal.jpg)
+
+*Tips*
+- The reveal ends as soon as the intruder leaves the zone, the UV goes off, or the
+  behaviour is disabled. Coming back in, or relighting, needs a new search.
+- Astral tokens of **friendly** disposition, and ones a player owns, are always
+  visible to that player. Give an intruder **hostile** or **neutral** disposition, or
+  the players will see it before anyone searches.
+- An unlinked NPC mage on the astral plane: mark its token **astral-only** from the
+  token HUD (the crossed-out eye button) so mundane viewers can't see it.
 
 ---
 

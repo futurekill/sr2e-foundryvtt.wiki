@@ -15,6 +15,8 @@ programs. Link IC to a Host (each IC's sheet) and the Host's Security Code appli
 For a Matrix map the decker's view moves to, while everyone else stays in meat
 space:
 
+![Jacking in at a desk terminal](images/jackpoint-jack-in.gif)
+
 **GM setup, once per location**
 1. Make a separate **Matrix scene** with an entry Region.
 2. On the real scene, draw a Region over the terminal or data port and add the
@@ -31,7 +33,7 @@ space:
   Matrix mode brings them back.
 
 Player characters with linked tokens only; NPC deckers use the sheet toggle. Every
-field, step by step: [How-To Guides](How-To-Guides#set-up-a-matrix-jackpoint).
+field, step by step, with screenshots: [How-To Guides](How-To-Guides#set-up-a-matrix-jackpoint).
 
 ## The Virtual Realities 2.0 ruleset
 **Settings → Matrix ruleset → Virtual Realities 2.0** (the GM; every client reloads).

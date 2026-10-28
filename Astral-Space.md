@@ -36,3 +36,7 @@ Draw a Region and add the **Fat bacteria zone** behaviour (FAB-1 or FAB-UV).
 - FAB-UV: with the UV lights on, the GM selects searchers and clicks **Search for
   astral intruders** in the behaviour's settings. A spotted intruder is visible to
   everyone while it's in the lit zone.
+
+![An astral form moving into a FAB-UV zone](images/fab-astral-form.gif)
+
+Step by step, with screenshots: [How-To Guides](How-To-Guides#set-up-a-fat-bacteria-zone).
