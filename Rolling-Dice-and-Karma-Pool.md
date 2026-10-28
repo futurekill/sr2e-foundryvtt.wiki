@@ -58,3 +58,7 @@ new Combat Turn re-rolls everyone (p.100–101).
     - Damage interrupts rest.
     - The GM has controls for these on the sheet.
     - The **Healing on the game clock** setting turns all of this off.
+  - **A Deadly wound** asks for a permanent-damage roll (Body plus dermal armor vs 4).
+    - On a failure, an attribute drops by 1 for good (organ damage) or a limb is lost.
+    - Either result makes healing take longer, and organ damage needs a doctor's care.
+    - The GM can undo a result from the sheet.
