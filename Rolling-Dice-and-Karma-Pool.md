@@ -51,3 +51,10 @@ new Combat Turn re-rolls everyone (p.100–101).
     stabilize the patient.
   - A magician treated without the +2, or healed of a Deadly wound, checks for Magic loss.
   - **Treat** and **Heal** (p.155) heal overflow first, and each casting's card applies once.
+  - **With Calendaria active, healing takes game time.**
+    - Healing and Stun recovery finish on their own when the time has passed, and a
+      natural-healing stage gets a calendar note.
+    - A dying character who isn't stabilized loses a box every 10 minutes.
+    - Damage interrupts rest.
+    - The GM has controls for these on the sheet.
+    - The **Healing on the game clock** setting turns all of this off.
