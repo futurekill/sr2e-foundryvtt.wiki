@@ -36,6 +36,15 @@ walkthrough, plus the Priority Table.
 **Shortcut:** the **SR2E Sample Runners** compendium has five ready-to-play
 characters to copy.
 
+## Nuyen and Good Karma
+The sheet's header shows **Nuyen** and **Good Karma** as read-only numbers. The pen
+button next to each one opens a small window: **Add / subtract** an amount (a
+negative number takes it away) or **Set to** a new value. Nuyen can't go below 0.
+Purchases, sales and awards change these for you. Total Earned karma is edited on
+the Bio tab.
+
+![The nuyen window](images/nuyen-edit.jpg)
+
 ## Edges & Flaws
 With the Shadowrun Companion module, drag edges and flaws from **SC Edges & Flaws**.
 Their attribute, skill and cost effects apply automatically.

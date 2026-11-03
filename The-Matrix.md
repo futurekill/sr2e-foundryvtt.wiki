@@ -99,3 +99,66 @@ listed on the decker's Matrix tab.
   Access, File and Slave; Disinfect; Redirect Datatrail; Defuse.
 - **Host shutdown:** a sheaf step, or **Start shutdown** on the host sheet, counts down.
   Everyone still on it is dumped, and it refuses connections until **Reset**.
+
+### Optional IC: expert, cascading and party IC (system 0.126.0)
+Each is a choice on the IC's own sheet. IC that don't use them behave as before.
+- **Expert IC** shifts 1–3 dice between its attack and its damage resistance.
+- **Cascading IC** gets better as the fight goes on.
+  - Each missed attack adds 1 to the Security Value it attacks with.
+  - Each hit you fully shrug off adds 1 to its rating.
+  - It starts over when it crashes or the GM clicks **Reset**.
+- **Party IC:** select IC tokens and use **Form party IC with selected**. A party of N attacks at +N TN, and you hit a
+  member at +N unless you tick *Area-effect utility* in the attack dialog.
+
+### Constructs, and Shield against black IC (system 0.127.0)
+- **Constructs:** tick *Construct* on an IC and add its programs: one icon, one Condition Monitor.
+  - It attacks with the program the GM picks, rolling the host's Security Value plus Threat dice.
+  - The sheet checks the build limits. When its monitor fills, every program stops.
+- **Shield against black IC:** when a black IC hits you, you may use Shield first. If Shield cancels every success, the
+  attack stops: no damage and no hold on you.
+
+### Utilities (system 0.128.0)
+- **Black Hammer / Killjoy:** your own black IC.
+  - A hit hooks the target, so jacking out takes them a Willpower test and gives you one last attack.
+  - The hook lets go when you crash or jack out.
+- **Track:** a hit their Evasion can't match locks onto their datatrail, like trace IC. **Relocate** breaks it.
+- **Hog:** a virus that drains the target's best program, then the next, every Combat Turn. Purge it from the Matrix
+  tab, which costs the infected program.
+- **Slow:** costs proactive IC its actions.
+- **Steamroller:** Deadly against tar only.
+- **Restore:** repairs icon attribute damage.
+- **Evaluate:** decays at the end of a run (GM macro *Evaluate decay*). Buy points back with Karma from its row.
+- The GM can **waive** a lock's last attack from its whisper, so a missing player can't hold a jack-out open.
+
+### Utility options and programming (system 0.129.0)
+**Settings → VR2.0 utility options** (off by default; the GM, every client reloads).
+
+![A program's Options section](images/program-options.jpg)
+
+**Options** go on the program's own sheet. Each one changes the program's size, its design size (what it takes to
+write) and its price. An option the utility can't take is shown struck through, with the reason.
+
+**Attack options**
+- **Area:** one Attack Test against up to Area-rating targets, each at +1 TN per target. Tick the extra targets in the
+  attack dialog; each gets its own card. Armor gets +2 against it. Karma on that shared roll is the GM's call.
+- **Chaser:** ignores shift's +2. **Penetration:** ignores shield, and a defending decker gets no Shield test.
+- **Targeting:** −2 TN. **Limit:** works only on one type of target.
+- **Skulk:** crashing IC adds less to your tally.
+
+**Use and loading**
+- **One-shot:** fires once, then it's gone until **Swap Memory**. If tar wins against it, every one-shot copy goes.
+- **DINAB:** the program runs itself. Tick *Run by DINAB* in the dialog.
+  - It's a Free Action, with no dice pools or Karma.
+  - It loses a point when it fails, and it crashes on all 1s. Swap Memory restores it.
+  - It runs once per phase, and never in a phase where you ran it yourself.
+- **Squeeze:** after loading, click **Decompress** on the row (a Complex Action) before you can use it.
+
+**Size and hosts**
+- **Optimization:** smaller.
+- **Sensitive:** works only on hosts from the program's manufacturer. Hosts have a Manufacturer field.
+
+**Programming:** the code button on a program row starts writing it.
+- The Computer test against the program's rating sets how many days it takes.
+- **Log work** for days spent, with your tools, or with a team's bonuses.
+- Until it's finished the program can't be used and its design can't be edited. The ⊘ button abandons it.
+- The sheet checks the caps: Black Hammer and Killjoy at half your Computer, rounded up, and team size.
