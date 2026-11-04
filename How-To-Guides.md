@@ -9,6 +9,7 @@ core rulebook's unless noted.
 - [Conjure and use an elemental](#conjure-and-use-an-elemental)
 - [Track a character's addiction](#track-a-characters-addiction)
 - [Write a program (VR2.0)](#write-a-program-vr20)
+- [Hit several IC with an Area attack (VR2.0)](#hit-several-ic-with-an-area-attack-vr20)
 
 ---
 
@@ -266,3 +267,29 @@ For the options, also tick **VR2.0 utility options**. Everyone's client reloads.
 - A program that fails its test (no successes) or is abandoned stays unwritten. Roll again to retry.
 - Black Hammer and Killjoy can't be written above half your Computer (rounded up). A team writes one point higher
   than its best member, with at most half that member's Computer in members.
+
+---
+
+## Hit several IC with an Area attack (VR2.0)
+**Goal:** one Attack Test that hits more than one icon (Virtual Realities 2.0 p.103).
+
+![The decker targets two IC, ticks the second one in the attack dialog and attacks; each IC then resists its own card](images/area-attack.gif)
+
+**Needs:** the Matrix ruleset on *Virtual Realities 2.0* and **VR2.0 utility options** ticked (GM settings), and an
+attack utility with the **Area** option. Its rating is how many icons it can hit; give it a rating on the
+program's sheet. Write it yourself ([Write a program](#write-a-program-vr20)) or add the option to one you have.
+
+**The decker**
+1. **Target the icons.** Target the main one, then shift-click the others (up to the Area rating in all).
+2. **Attack.** Click **Matrix Attack**, pick the host and the Area program. The dialog lists your other targets
+   under **Area — also attack**: tick the ones to include.
+3. **One roll, a card per target.** The dice are rolled once. Each target gets its own card, with its own target
+   number (+1 for every target engaged) and its own successes.
+
+**The GM**
+4. **Resist each card.** Each target resists on its own card. IC armor (or a decker's Armor utility) gets +2 against
+   an Area attack.
+
+**Good to know**
+- Karma Pool on that shared roll is the GM's call, as for area spells.
+- Shield, Targeting, Penetration and the other options still apply per target.

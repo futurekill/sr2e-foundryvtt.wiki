@@ -139,8 +139,12 @@ Each is a choice on the IC's own sheet. IC that don't use them behave as before.
 write) and its price. An option the utility can't take is shown struck through, with the reason.
 
 **Attack options**
+
+![An Area-2 attack: the decker targets two IC, ticks the second in the dialog, and each IC resists its own card](images/area-attack.gif)
+
 - **Area:** one Attack Test against up to Area-rating targets, each at +1 TN per target. Tick the extra targets in the
   attack dialog; each gets its own card. Armor gets +2 against it. Karma on that shared roll is the GM's call.
+  Step by step: [How-To Guides](How-To-Guides#hit-several-ic-with-an-area-attack-vr20).
 - **Chaser:** ignores shift's +2. **Penetration:** ignores shield, and a defending decker gets no Shield test.
 - **Targeting:** −2 TN. **Limit:** works only on one type of target.
 - **Skulk:** crashing IC adds less to your tally.
