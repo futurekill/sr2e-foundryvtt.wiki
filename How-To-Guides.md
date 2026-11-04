@@ -23,7 +23,8 @@ moves to a Matrix map. Everyone else stays in meat space.
 1. **Make the Matrix scene.** A new scene with the host's map (any image works; a dark
    scene with a coloured grid is fine). Give the players **Limited** or **Observer**
    permission on it, or their view can't follow. Draw a **Region** where personas arrive
-   (the "entry area"). No behaviour is needed on it.
+   (the "entry area"). No behaviour is needed on it. Make it big enough for the whole
+   team: each persona goes on its own free square inside it.
 2. **Mark the jackpoint.** On the real scene, draw a Region over the terminal or data
    port, where the decker will stand. In its config, **Behaviors → +** and pick
    **Matrix jackpoint**, then fill in:
@@ -39,18 +40,29 @@ moves to a Matrix map. Everyone else stays in meat space.
    see the Matrix scene.
 
    ![The Matrix jackpoint behaviour, pointing at the entry Region on the Matrix scene](images/jackpoint-config.jpg)
-3. **Place each decker's persona once.** Drag the decker's character onto the Matrix
-   scene (a linked token, inside or near the entry area). Right-click it and click the
-   **astronaut** button: **Matrix persona**. That also turns its vision on. It stays
-   there for every run; while nobody is jacked in it is dimmed.
+3. **Personas: nothing to do.** When a decker jacks in, their persona token appears in
+   the entry area (your client makes it, so you need to be logged in — if you weren't,
+   it appears the moment you are). When they jack out it's removed.
+   - *Want a permanent one instead?* Drag the decker onto the Matrix scene, right-click
+     the token and click the **astronaut** button (**Matrix persona**). A hand-placed
+     persona is used instead of a new one and stays between runs, dimmed while nobody
+     is jacked in.
+   - *Like the one that appeared?* Right-click it and click the **pin** button (**Keep
+     this persona**): it becomes hand-placed and stays.
+   - Anything on the entry area that reacts to a token entering (a Pause Game, a
+     Teleport, a script) runs when a persona appears there, so you can use it as an
+     alert.
 
 **At the table**
 1. The decker moves their token into the jackpoint Region.
 2. They right-click their token: the HUD now has a **network-port** button, **Jack in: (what
-   it is)**. If it's greyed out, hover it for the reason (no working cyberdeck, no
-   persona placed, not standing in the Region, …).
-3. They click it. Matrix mode goes on, a chat line says where they jacked in, and only
-   that player's screen switches to the Matrix scene, centred on their persona.
+   it is)**. If it's greyed out, hover it for the reason (no working cyberdeck, not
+   standing in the Region, …).
+3. They click it. Matrix mode goes on, a chat line says where they jacked in, their
+   persona appears in the entry area, and only that player's screen switches to the
+   Matrix scene, centred on it.
+
+   ![Jack in: the persona appears on the Matrix scene; Jack out: it's gone and the view is back in the office](images/persona-tokens.gif)
 4. Their body stays on the map with a **cyan outline**, so everyone can see who is
    jacked in (and vulnerable).
 
@@ -58,7 +70,7 @@ moves to a Matrix map. Everyone else stays in meat space.
 5. To come back: **Jack out** (the plug with an ✕, where the Jack in button was) on the persona or the body. Dump
    shock, or the GM turning off Matrix mode on the sheet, also brings them back.
 
-   ![The persona's token HUD: the GM's Matrix persona marker and the Jack out button](images/jackpoint-persona-hud.jpg)
+   ![A hand-placed persona's token HUD: the GM's Matrix persona marker and the Jack out button](images/jackpoint-persona-hud.jpg)
 
 *Tips*
 - Player characters with linked tokens only. For an NPC decker, use the Matrix mode
@@ -67,7 +79,15 @@ moves to a Matrix map. Everyone else stays in meat space.
   don't use Matrix maps.
 - A player can only follow one jacked-in character per browser window. A reload while
   jacked in puts them straight back on the Matrix scene.
-- Deleting the jackpoint, its Region or the Matrix scene ends any live session there.
+- **The persona's look:** the decker can pick a **Matrix icon** in the Persona box on
+  their Matrix tab; blank uses their token image.
+
+  ![The Matrix icon field](images/matrix-icon.jpg)
+- Deleting the jackpoint, its Region, the entry area or the Matrix scene ends any live
+  session there. Pointing the jackpoint at a different entry area mid-run doesn't move a
+  persona that's already in.
+- Deleting a persona that appeared on its own while the decker is in just brings a new
+  one: jack them out to remove it.
 - More in [[The Matrix]].
 
 ---

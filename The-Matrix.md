@@ -22,8 +22,9 @@ space:
 2. On the real scene, draw a Region over the terminal or data port and add the
    **Matrix jackpoint** behaviour. Point it at the entry Region; optionally name it
    and link the Host.
-3. Drag each decker onto the Matrix scene once and mark that token **Matrix
-   persona** from its token HUD.
+3. That's all: each decker's persona token appears in the entry area when they jack
+   in, and goes when they jack out. (You can still place and mark one by hand from its
+   token HUD; a hand-placed persona is used instead and stays.)
 
 **At the table**
 - The decker stands in the jackpoint and clicks **Jack in** on their token HUD.
@@ -31,6 +32,14 @@ space:
   a cyan outline.
 - **Jack out** (on the persona or the body), being dumped, or the GM switching off
   Matrix mode brings them back.
+
+![A decker jacks in with no persona placed: it appears in the entry area, and goes on jack-out](images/persona-tokens.gif)
+
+**The persona's look.** Set an optional **Matrix icon** in the Persona box on the
+decker's Matrix tab (Virtual Realities 2.0 p.84: the icon is the persona's MPCP
+iconography). Blank uses the token image.
+
+![The Matrix icon field in the Persona box](images/matrix-icon.jpg)
 
 Player characters with linked tokens only; NPC deckers use the sheet toggle. Every
 field, step by step, with screenshots: [How-To Guides](How-To-Guides#set-up-a-matrix-jackpoint).
