@@ -157,8 +157,13 @@ write) and its price. An option the utility can't take is shown struck through, 
 - **Optimization:** smaller.
 - **Sensitive:** works only on hosts from the program's manufacturer. Hosts have a Manufacturer field.
 
-**Programming:** the code button on a program row starts writing it.
-- The Computer test against the program's rating sets how many days it takes.
-- **Log work** for days spent, with your tools, or with a team's bonuses.
-- Until it's finished the program can't be used and its design can't be edited. The ⊘ button abandons it.
+**Programming:** writing your own programs. Step by step, with an animation: [How-To Guides](How-To-Guides#write-a-program-vr20).
+- **Write a new program** (the code button on the Programs header) starts a project that doesn't exist until it's
+  written. The code button on any program row writes, or rewrites, that program.
+- The Computer test against the program's rating sets how many days it takes. Your Software concentration or Matrix
+  Programming specialization rolls instead if it's higher.
+- **Log work** for days spent, with your tools, or with a team's bonuses. The first day of work locks the test's
+  successes, so spend any Karma on it before then.
+- Until it's finished the program can't be used, and its design can't be edited. The ⊘ button abandons it. A new
+  project then stays unwritten; a program you already had goes back to working.
 - The sheet checks the caps: Black Hammer and Killjoy at half your Computer, rounded up, and team size.

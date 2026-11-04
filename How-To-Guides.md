@@ -1,6 +1,6 @@
 # How-To Guides
 
-Step-by-step walkthroughs for five features that take a few steps. Page numbers are the
+Step-by-step walkthroughs for features that take a few steps. Page numbers are the
 core rulebook's unless noted.
 
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
@@ -8,6 +8,7 @@ core rulebook's unless noted.
 - [Run a ritual](#run-a-ritual)
 - [Conjure and use an elemental](#conjure-and-use-an-elemental)
 - [Track a character's addiction](#track-a-characters-addiction)
+- [Write a program (VR2.0)](#write-a-program-vr20)
 
 ---
 
@@ -236,3 +237,32 @@ Essence already lost, the hours since the last dose, and whether they're addicte
 Leave Addiction and Tolerance blank to have them worked out from the doses.
 
 More in [[Gear, Buying and Drugs]].
+
+---
+
+## Write a program (VR2.0)
+**Goal:** a decker writes their own utility, with options, and logs the days of work until it's done
+(Virtual Realities 2.0 pp.100–104).
+
+![The decker clicks Write a new program, sets the design, rolls the programming test, and logs days of work until the program is written](images/programming.gif)
+
+**GM, once:** in **Settings → Configure Settings → SR2E**, set **Matrix ruleset** to *Virtual Realities 2.0*.
+For the options, also tick **VR2.0 utility options**. Everyone's client reloads.
+
+**The decker**
+1. **Start a project.** On the Matrix tab, click the code button on the **Programs** header (**Write a new
+   program**). A "New program" opens; it shows as *unwritten* until it's done.
+2. **Design it.** Name it after the utility (Attack, Browse, Armor…), set its **Rating**, and for an attack its
+   **Damage Level**. With utility options on, **+ Add option** adds options. One the utility can't take is struck
+   through with the reason. The sheet shows the size and design size, and the price.
+3. **Roll the test.** Click the code button on the program's row. Tick any team members, then **Roll**: Computer
+   against the program's rating. The card shows the base time ÷ your successes. You can still spend Karma on it.
+4. **Log the work.** Click the code button again for each stretch of work: days worked, and your tools (or each
+   team member's bonus). The first log locks the test's successes. The row shows *writing 4/10d*.
+5. **Done.** When the days reach the period, the program is written and works like any other.
+
+**Good to know**
+- The design is locked while it's being written. The ⊘ button abandons the work.
+- A program that fails its test (no successes) or is abandoned stays unwritten. Roll again to retry.
+- Black Hammer and Killjoy can't be written above half your Computer (rounded up). A team writes one point higher
+  than its best member, with at most half that member's Computer in members.
