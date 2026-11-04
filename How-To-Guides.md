@@ -313,3 +313,30 @@ program's sheet. Write it yourself ([Write a program](#write-a-program-vr20)) or
 **Good to know**
 - Karma Pool on that shared roll is the GM's call, as for area spells.
 - Shield, Targeting, Penetration and the other options still apply per target.
+
+---
+
+## Draw IC off with a Decoy (VR2.0)
+**Goal:** a decker puts up a decoy copy of their icon so proactive IC attack it instead of them (Virtual Realities
+2.0 p.112).
+
+![The decker runs Decoy; the killer IC's attack goes to the decoy, and the GM clicks Hit the decoy](images/decoy.gif)
+
+**The decker**
+1. On the Matrix tab, click **System Operation**, pick the host and **Decoy (Control, Mirrors)**, and click **Run**.
+   You need Mirrors loaded.
+2. If the test succeeds, the card says how strong the decoy is: your successes.
+
+**The GM, when IC attack**
+1. Attack the decker as usual (target their token, then **Matrix Attack** on the IC). With a decoy up, the attack
+   must come from the active GM's client.
+2. The system rolls 1D6 first. At or below the decoy's successes, the card says **the decoy drew it**.
+3. Click **Hit the decoy**: the damage goes on the decoy, not the decker. At 10 boxes the decoy is gone.
+
+*Tips*
+- Trace IC ignores decoys.
+- One decoy at a time: a new successful Decoy replaces it. A failed one leaves the old decoy up.
+- The decoy lasts until it's destroyed, the decker logs on to another host, or jacks out.
+- A Karma reroll on the Decoy test changes the decoy's strength too.
+- More in [[The Matrix]].
+

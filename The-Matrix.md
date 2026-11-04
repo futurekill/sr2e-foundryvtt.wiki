@@ -139,6 +139,31 @@ Each is a choice on the IC's own sheet. IC that don't use them behave as before.
 - **Evaluate:** decays at the end of a run (GM macro *Evaluate decay*). Buy points back with Karma from its row.
 - The GM can **waive** a lock's last attack from its whisper, so a missing player can't hold a jack-out open.
 
+### Decoy, Null Operation and Scan Icon (system 0.131.0)
+Two new **System Operations** and a new button on the Matrix tab.
+
+![A decker runs Decoy; the killer IC's 1D6 draws its attack to the decoy, and the GM clicks Hit the decoy](images/decoy.gif)
+
+- **Decoy** (Control, Mirrors; VR2.0 p.112) makes a decoy copy of your icon, as strong as your successes.
+  - When a proactive IC attacks you, the system rolls 1D6. If the roll is **at or below** your successes, the IC
+    attacks the decoy instead.
+  - Trace IC isn't fooled.
+  - The decoy has no defences and no resistance. The GM clicks **Hit the decoy** on the card: the damage, staged by
+    the attack's successes, goes on its 10-box monitor, and at 10 it's gone.
+  - One decoy at a time: a new successful Decoy replaces the old one. Logging on to another host or jacking out ends it.
+  - Step by step: [How-To Guides](How-To-Guides#draw-ic-off-with-a-decoy-vr20).
+- **Null Operation** (Control, Deception; p.117) is for waiting: give the **waiting period** in the dialog.
+  - The host rolls its base Security Value plus +1 (10 seconds or more), +2 (a minute or more), +4 (an hour or
+    more), +1 more for every further 12 hours.
+  - The GM can tick **Roll it secretly** and run it for the decker: every message then goes to the GMs only.
+  - If it trips a trigger, the GM decides when in the wait the host responds.
+- **Scan Icon** (Scanner; p.117): target a decker's icon you can see, then **Scan Icon** on the Matrix tab.
+  - Computer against its Masking, lowered by your Scanner (its Sleaze counts against you).
+  - Each success buys one fact: **Choose a fact** on the card (MPCP, one Persona rating, or Response Increase).
+  - Only what you choose is shown, to you and the GM.
+
+  ![A Scan Icon card with one fact bought](images/scan-icon-card.jpg)
+
 ### Utility options and programming (system 0.129.0)
 **Settings → VR2.0 utility options** (off by default; the GM, every client reloads).
 
