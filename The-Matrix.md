@@ -321,6 +321,26 @@ A dumb frame does nothing until you tell it to (VR2.0 pp.106–107). Smart frame
 - Tar that strikes a frame's command crashes the frame's copy, never yours; a data bomb the frame sets off hits it.
 - Step by step: [How-To Guides](How-To-Guides#command-a-dumb-frame-vr20).
 
+### Smart frames (system 0.138.0)
+A smart frame runs on its own, whether you're logged on or not (VR2.0 pp.105–107).
+
+![A smart frame takes an order, then acts on its own from its sheet](images/smart-frame.gif)
+
+- **Act…** on the frame's sheet (its owner's player or the GM): a System Operation, an attack, Scan Icon or a
+  maneuver.
+  - It rolls its **DINAB rating as its Computer skill**, with its own programs and attributes; no Hacking Pool, no
+    Karma.
+  - Its actions are its own: they never use yours, and it keeps acting after you jack out.
+- **Its own security tally** on its host, shown on its sheet. IC it triggers goes after the frame. Trace IC can't
+  trace it: it has no jackpoint of its own.
+- **Order…** on your frame row gives it a basic order (a Free Action) while you're on its host. The order shows on
+  its sheet, and the player plays it out. An order can also set an event trigger.
+- **Initiative:** Reaction = its Core Rating, 1D6 plus one die per Core point given to Initiative. It joins a started
+  combat you fight in, once; if the GM removes it from the tracker, it stays out.
+- Its locks and Tracks end when it crashes; its Slow can suppress a hung IC on its own Detection Factor.
+- Decoy and Redirect Datatrail aren't for smart frames: decoy frames are dumb, and it has no datatrail.
+- Step by step: [How-To Guides](How-To-Guides#run-a-smart-frame-vr20).
+
 ### Satellite links (system 0.134.0)
 With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
 

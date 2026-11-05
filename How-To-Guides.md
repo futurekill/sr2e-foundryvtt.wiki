@@ -494,3 +494,27 @@ pp.106–107).
 - Cripplers lower a frame's attributes; its sheet shows "Bod 1 of 3" and so on.
 - More in [[The Matrix]].
 
+## Run a smart frame (VR2.0)
+**Goal:** put a smart frame to work: it acts on its own turns, with its own skill and tally (Virtual Realities 2.0
+pp.105–107).
+
+![A smart frame takes an order, then acts on its own from its sheet](images/smart-frame.gif)
+
+**The decker**
+1. Build, load and upload a **smart** frame core (see *Build and load a frame core* and *Upload and run a frame*).
+2. On its host, click **Order…** on the frame's row and type its basic order. It's a Free Action.
+
+**Running the frame** (the decker's player, or the GM)
+1. Open the frame's sheet and click **Act…**.
+2. Pick a System Operation, or target an icon and pick an attack, Scan Icon or a maneuver.
+3. The frame rolls its DINAB rating; its own tally rises on its sheet.
+
+**In combat**
+- The frame joins a combat its decker fights in, with Core Rating + 1D6 (+1 die per Initiative point), and acts on its
+  own turns. Remove it from the tracker and it stays out.
+
+*Tips*
+- It keeps running after the decker jacks out, until it crashes or its host shuts down.
+- Trace IC can't trace a smart frame. Decoy needs a dumb frame.
+- More in [[The Matrix]].
+
