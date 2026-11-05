@@ -370,3 +370,29 @@ Realities 2.0 pp.14–30).
 - Each host's sheet lists what's **Reachable from here**.
 - More in [[The Matrix]].
 
+## Get past a hub (VR2.0)
+**Goal:** reach a host that sits behind a corporate hub, and shake the hub's trace IC on the way (Virtual Realities
+2.0 p.36). Needs *VR2.0 grid topology* on.
+
+![A decker on a hub finds its connections with Analyze Subsystem, then logs on to the host behind it; the hub's trace IC crashes](images/hub.gif)
+
+**The GM, once**
+1. Attach the hub to its LTG (**Attached to** in its Grid section).
+2. On each host behind it, leave **Attached to** empty and **Link** it to the hub.
+3. Optional: on the hub, set **Connections hidden in** to a subsystem other than Access.
+
+**The decker**
+1. Log on to the hub.
+2. **System Operation → Analyze Subsystem** on the hub, with the targeted subsystem set to Access (or wherever the GM
+   hid the connections). On a success, a card says you've found them.
+3. **System Operation → Logon to Host** and pick the host behind the hub. If the hub's trace IC is hunting you, its
+   rating is added to the TN: leaving counts as a Graceful Logoff.
+4. On a success the hub loses your datatrail: its trace crashes, and the hub forgets your tally.
+
+*Tips*
+- To reach another host behind the hub, log on back to the hub first, then onward. Hosts behind it aren't linked to
+  each other.
+- Locate File or Locate Slave on the hub searches the whole network.
+- On a public grid, a trace IC loses interest as soon as you log on to a host.
+- More in [[The Matrix]].
+

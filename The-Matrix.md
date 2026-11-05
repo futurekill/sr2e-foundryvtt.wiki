@@ -219,6 +219,27 @@ as before.
   for a device.
 - Step by step: [How-To Guides](How-To-Guides#set-up-the-grids-vr20).
 
+### Trace on a grid, host networks and redirects (system 0.133.0)
+These come with **VR2.0 grid topology** on.
+
+![A decker on a hub finds its connections with Analyze Subsystem, then logs on to the host behind it; the hub's trace IC crashes](images/hub.gif)
+
+- **A grid's trace IC** (trace IC whose host is an LTG or RTG) keeps hunting while you move between that RTG and its
+  LTGs. It loses interest once you log on to a host, a PLTG or another RTG (p.47), even if you come straight back.
+  - A trace that has already located your jackpoint stays located.
+  - Suppressed IC stay suppressed across the RTG's grids, as the book requires.
+- **Dump on locate** (p.47): if the trace comes from the RTG that serves your jackpoint (or one of its LTGs), the GM's
+  "locates the jackpoint" card has **Dump the decker**. No killer is needed.
+- **Host networks** (p.36): a hub (a host on a grid, with hosts linked behind it) hides its connections.
+  - Run **Analyze Subsystem** on the hub's Access before logging on to a host behind it. The GM can hide them in
+    another subsystem with *Connections hidden in* on the hub's sheet.
+  - A logon along a host link, either way, counts as a Graceful Logoff from the host you leave. Its trace IC add their
+    ratings to your TN. On a success they crash, and that host forgets your tally.
+  - On a hub, Locate File and Locate Slave cover the whole network: the GM says which host has it.
+- **Redirect Datatrail** (p.117): one per grid. The host's opposing test uses your Detection Factor less your
+  jackpoint's trace modifier (a legal jackpoint, −2, makes it harder for the host; a remote device, +4, easier).
+- Step by step: [How-To Guides](How-To-Guides#get-past-a-hub-vr20).
+
 ### Utility options and programming (system 0.129.0)
 **Settings → VR2.0 utility options** (off by default; the GM, every client reloads).
 
