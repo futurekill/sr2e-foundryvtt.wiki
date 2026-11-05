@@ -421,3 +421,27 @@ Realities 2.0 pp.14–30).
 - A trace that completes finds only the satellite: no physical response, and the grid can't dump you.
 - More in [[The Matrix]].
 
+## Build and load a frame core (VR2.0)
+**Goal:** write a frame core and load programs onto it (Virtual Realities 2.0 pp.105–106). Running frames on a host
+comes in a later release.
+
+![Load programs onto a frame core: pick the programs, roll the loading test, log the days](images/frame-load.gif)
+
+**Write the core**
+1. On the Matrix tab, add a new program and open it. Set **Frame core** to *Dumb* or *Smart* and its rating (the
+   Core Rating).
+2. Give it Bod, Evasion, Masking and Sensor: together no more than the Core Rating. A smart core needs a **DINAB**
+   option (no higher than your Computer) and can put points into Initiative.
+3. Click the programming button (</>) on its row and write it as any program.
+
+**Load it**
+1. Click **Load programs…** (the box icon) on the core's row and tick the programs: their ratings may total the
+   Core Rating less its Initiative points.
+2. Roll the loading test, then log days with the same button until it's done.
+3. The row lists the loaded copies and the frame's size.
+
+*Tips*
+- The copies are frozen: improving a program later doesn't change a loaded frame. Load again to take the new version.
+- Changing the core's attributes means writing a new core, and its old load no longer counts.
+- More in [[The Matrix]].
+

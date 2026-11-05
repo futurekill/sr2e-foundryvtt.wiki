@@ -240,6 +240,31 @@ These come with **VR2.0 grid topology** on.
   jackpoint's trace modifier (a legal jackpoint, −2, makes it harder for the host; a remote device, +4, easier).
 - Step by step: [How-To Guides](How-To-Guides#get-past-a-hub-vr20).
 
+### Frame cores and loading (system 0.135.0)
+Frames are programs that run on their own on a host (VR2.0 pp.105–107). This release covers building them: the
+**frame core**, and **loading** programs onto it. Uploading and running frames comes later.
+
+![A smart frame core's sheet: kind, attributes, Initiative points, what its programs may total](images/frame-core.jpg)
+
+- **The core is a program.** On its sheet, set **Frame core** to *Dumb* or *Smart*, then its Bod, Evasion, Masking and
+  Sensor: together no more than the Core Rating (the program's rating).
+  - **Smart** cores need **DINAB**, which is the frame's Computer skill. They can put Core points into **Initiative**:
+    Reaction = Core Rating, 1D6 plus a die per point. Those points come off what the programs may total.
+  - **Size:** Core² × 2 (dumb) or × 3 (smart), sized at Core + DINAB. The book's Genie core, 12 with DINAB-8, is
+    1,200 Mp.
+  - **Options:** DINAB, optimization and squeeze only, whether or not *VR2.0 utility options* is on.
+  - **Writing it:** the programming button, as for any program. The Core Rating is capped at your Computer × 1.5,
+    rounded down, and DINAB at your Computer. A core's attributes can't be rearranged: change them and you must write
+    it again.
+- **Loading** (p.106): **Load programs…** on the core's row picks whole copies of your written programs.
+  - Their ratings (options not counted) may total the Core Rating less its Initiative points.
+  - It's a task like programming: Loading Rating = total ÷ 2 (rounded up), base time = LR² × 2 days, and a Computer
+    Test against the average rating (rounded up). Tools and teams count.
+  - The finished load is a set of copies. Editing the programs later doesn't change it. A new load replaces it; an
+    abandoned one leaves the old load in place.
+  - The row shows what's loaded and the frame's size (the core plus its programs): Genie's frame is 1,392 Mp.
+- Step by step: [How-To Guides](How-To-Guides#build-and-load-a-frame-core-vr20).
+
 ### Satellite links (system 0.134.0)
 With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
 
