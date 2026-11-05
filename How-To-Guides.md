@@ -467,3 +467,30 @@ The server must have been restarted since the update to 0.136.0 (a new actor typ
 - Frames can be attacked: they resist with their own Bod and their Armor copy, and crash at 10 boxes.
 - More in [[The Matrix]].
 
+## Command a dumb frame (VR2.0)
+**Goal:** make a running dumb frame work for you: run an operation, attack, or act as a decoy (Virtual Realities 2.0
+pp.106–107).
+
+![A decker commands a frame: an operation through it, then a Decoy that makes it a decoy frame](images/frame-command.gif)
+
+**The decker**
+1. Upload a dumb frame and stay on its host (see *Upload and run a frame*).
+2. On the Matrix tab, click **Command…** on the frame's row.
+3. Pick what it does: a System Operation, an attack or Scan Icon or a maneuver (target the icon first), or an event
+   trigger. Set your Hacking Pool and Karma as for your own tests.
+4. Each command is a Simple Action of yours. For another attack, give another command.
+
+**A decoy frame**
+1. Command the frame to run **Decoy** (it needs a Mirrors program).
+2. While you stay inactive, every IC attack on you goes to the frame instead. A Null Operation still counts as waiting.
+3. Your own next action ends it: chat says so.
+
+**The GM**
+- Roll IC attacks on a decker with a decoy frame yourself: the system sends them to the frame.
+- Fire an event trigger from the frame's sheet when the event happens.
+
+*Tips*
+- A core with DINAB can run a program for free once per action: tick *Run by the core's DINAB*.
+- Cripplers lower a frame's attributes; its sheet shows "Bod 1 of 3" and so on.
+- More in [[The Matrix]].
+

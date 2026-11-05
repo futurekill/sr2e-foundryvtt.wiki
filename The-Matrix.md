@@ -287,10 +287,39 @@ A written, loaded frame core can now be **uploaded** to a host, where it runs as
 - **Fighting frames:**
   - IC and deckers can attack a frame. It resists with its Bod plus its Armor copy, and may use its Shield copy.
     Black IC does plain Matrix damage to it.
-  - Effects other than damage don't work on frames yet.
+  - Cripplers and attribute utilities lower a frame's attributes (from 0.137.0); track, hog and black utilities
+    target deckers only.
   - Scan Icon reads a frame, and Locate Frame tells the GM which smart frames run on the host.
-- Commanding dumb frames, and smart frames acting on their own, come next.
 - Step by step: [How-To Guides](How-To-Guides#upload-and-run-a-frame-vr20).
+
+### Commanding dumb frames (system 0.137.0)
+A dumb frame does nothing until you tell it to (VR2.0 pp.106–107). Smart frames, which act on their own, come next.
+
+![A decker commands a frame: an operation through it, then a Decoy that makes it a decoy frame](images/frame-command.gif)
+
+- **Command…** on the frame's row (Matrix tab, *Frames running*) gives one order:
+  - a **System Operation** the frame has the utility for (it only executes programs, so no utility, no operation);
+  - an **attack** on the targeted icon, with the frame's attack or attribute programs: a weapon carrier;
+  - **Scan Icon** or a **combat maneuver** against the targeted icon;
+  - **Set an event trigger**.
+- **Who does what:**
+  - each command is **your Simple Action**, even for a Complex operation, and one command is one action;
+  - **you** roll: your Computer, your Hacking Pool, your Karma;
+  - **the frame's** programs and attributes count: its Masking and Sleaze for the Detection Factor, its Sensor for
+    Analyze Icon, its Evasion and Cloak in a maneuver;
+  - the frame shares **your datatrail**: the host's successes land on your tally, and you must be on the frame's host.
+- **A frame core's DINAB** can run one of the frame's programs by itself, once per action of yours, with no pools: a
+  failed run costs the frame a point of DINAB, and all 1s crash that program.
+- **Decoy frames:** a Decoy command through a frame sends **all** of security after the frame, with no die roll, for
+  as long as you stay inactive.
+  - Your own action (anything except a Null Operation) ends it for good; so does the frame crashing.
+  - Trace IC still hunts you: the frame has your datatrail.
+  - The GM rolls IC attacks on you while a decoy frame is up.
+- **Event triggers:** the frame needs Sensor, and analyze (host events) or scanner (other deckers and users), at
+  half the host's Security Value or more. The GM fires it from the frame's sheet, and the report reaches you if you're
+  on that host. Waiting for it may call for Null Operations.
+- Tar that strikes a frame's command crashes the frame's copy, never yours; a data bomb the frame sets off hits it.
+- Step by step: [How-To Guides](How-To-Guides#command-a-dumb-frame-vr20).
 
 ### Satellite links (system 0.134.0)
 With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
