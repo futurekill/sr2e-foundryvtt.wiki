@@ -240,6 +240,27 @@ These come with **VR2.0 grid topology** on.
   jackpoint's trace modifier (a legal jackpoint, −2, makes it harder for the host; a remote device, +4, easier).
 - Step by step: [How-To Guides](How-To-Guides#get-past-a-hub-vr20).
 
+### Satellite links (system 0.134.0)
+With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
+
+![A decker at a satellite uplink locks onto ComSat 7, logs on to it, then reaches an RTG on the far side of the world](images/satellite.gif)
+- **The deck:** tick **Satlink** on the deck, or in the manual cyberdeck block, and pick the dish. A large portable dish
+  is −1 to locate a satellite; a fixed-base earth station −2 (p.88).
+- **The satellite:** the GM makes one with **New grid → Create satellite**: Orange-Average, Orange-Hard, or Red-Hard
+  for military and corporate comsats. Its ratings are rolled with no reduction (p.31).
+- **The jackpoint:** a Matrix jackpoint of kind **Satellite uplink** (Access +2). It can be wired to one satellite.
+- **Getting on:**
+  - **Locate satellite** on the Matrix tab is a Computer Test against the conditions: open country 2, 3 or 6;
+    suburban 3; light urban 6; downtown 8. Bad weather is +2, less the dish.
+  - A success locks onto that satellite, taking 3 minutes ÷ successes. A miss can be retried in about five minutes.
+  - Then **Logon to LTG** onto it.
+- **From the satellite:** Logon to RTG reaches any RTG on earth, and Logon to Host reaches the hosts that use it. Its
+  security tally follows you into the RTG.
+- Step by step: [How-To Guides](How-To-Guides#deck-through-a-satellite-vr20).
+- **The catch:** signal lag costs −2 Reaction, and the higher Access TN is the uplink's +2.
+- **The prize:** a trace finds only the satellite, so there's no physical response and no dump. You are still traced
+  (+1 to tally increases, −1 to IC attacks).
+
 ### Utility options and programming (system 0.129.0)
 **Settings → VR2.0 utility options** (off by default; the GM, every client reloads).
 

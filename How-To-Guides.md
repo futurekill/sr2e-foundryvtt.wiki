@@ -396,3 +396,28 @@ Realities 2.0 pp.14–30).
 - On a public grid, a trace IC loses interest as soon as you log on to a host.
 - More in [[The Matrix]].
 
+## Deck through a satellite (VR2.0)
+**Goal:** jack in through a communications satellite, so a trace can find the satellite but never the decker
+(Virtual Realities 2.0 p.30). Needs *VR2.0 grid topology* on.
+
+![A decker at a satellite uplink locks onto ComSat 7, logs on to it, then reaches an RTG on the far side of the world](images/satellite.gif)
+
+**The GM, once**
+1. In the Actors directory, **New grid → Create satellite**. Pick Orange-Average for a communications satellite, or
+   Red-Hard for a military or corporate one.
+2. Draw a Region where the dish is and give it the **Matrix jackpoint** behaviour. Set **Kind** to *Satellite
+   uplink*, and **Wired to** to the satellite (or leave it empty for any satellite).
+
+**The decker**
+1. On the deck (or the Matrix tab's cyberdeck block), tick **Satlink** and pick your dish.
+2. Jack in at the uplink. The Matrix tab shows **Locate satellite**: pick the satellite and the conditions (downtown is
+   hardest; a large dish or a fixed-base station helps). Bad weather adds 2.
+3. On a success you lock onto it. On a miss, try again in about five minutes; Karma can buy the success.
+4. **System Operation → Logon to LTG** onto the satellite, then **Logon to RTG** to any RTG on earth.
+
+*Tips*
+- The uplink is +2 to every Access Test, and signal lag costs −2 Reaction.
+- The satellite's security tally follows you into the RTG you log on to.
+- A trace that completes finds only the satellite: no physical response, and the grid can't dump you.
+- More in [[The Matrix]].
+
