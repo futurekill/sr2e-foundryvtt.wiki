@@ -445,3 +445,25 @@ comes in a later release.
 - Changing the core's attributes means writing a new core, and its old load no longer counts.
 - More in [[The Matrix]].
 
+## Upload and run a frame (VR2.0)
+**Goal:** put a frame you've built onto a host, where it runs as its own icon (Virtual Realities 2.0 pp.105–107).
+The server must have been restarted since the update to 0.136.0 (a new actor type).
+
+![A decker uploads a frame; the GM finishes the upload and the frame appears, with its sheet](images/frame-upload.gif)
+
+**The decker**
+1. Build and load a frame core (see *Build and load a frame core*).
+2. Jack in and log on to the host where it should run.
+3. Click the upload icon on the core's row. If the core is squeezed, click **Decompress frame** first.
+4. Stay on the host until the upload finishes. The chat card says how long it takes.
+
+**The GM**
+- In combat, the upload counts down by itself, 3 seconds per round.
+- Outside combat, click **Upload finished (GM)** on the card when that time has passed.
+- The frame appears as a Frame actor, and as a token beside the decker's persona if it has one on a Matrix scene.
+
+*Tips*
+- A dumb frame crashes as soon as its decker leaves that host. A smart one keeps running.
+- Frames can be attacked: they resist with their own Bod and their Armor copy, and crash at 10 boxes.
+- More in [[The Matrix]].
+

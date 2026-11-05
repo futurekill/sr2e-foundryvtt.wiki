@@ -265,6 +265,33 @@ Frames are programs that run on their own on a host (VR2.0 pp.105–107). This r
   - The row shows what's loaded and the frame's size (the core plus its programs): Genie's frame is 1,392 Mp.
 - Step by step: [How-To Guides](How-To-Guides#build-and-load-a-frame-core-vr20).
 
+### Running frames (system 0.136.0)
+A written, loaded frame core can now be **uploaded** to a host, where it runs as its own icon (VR2.0 pp.105–107).
+
+![A decker uploads a frame; the GM finishes the upload and the frame appears, with its sheet](images/frame-upload.gif)
+
+- **Uploading:** log on to a host, then click the upload icon on the core's row.
+  - It takes the frame's size ÷ your deck's I/O bandwidth in seconds (1,392 Mp at 20 MePS is 70 seconds, 24 Combat
+    Turns).
+  - In combat each round counts; outside it, the GM clicks **Upload finished**.
+  - A squeezed frame must be decompressed first, a Complex Action.
+  - Leave the host before it finishes and the upload is lost.
+- **The frame** is a new actor type, owned by your player. Its programs are locked copies of what you loaded, with
+  their own wear.
+  - If your persona token is on a Matrix scene, the frame's token appears beside it.
+  - Your Matrix tab lists the frames you're running.
+- **Lifetimes:**
+  - a **dumb** frame crashes when you leave that host, even if you come straight back;
+  - a **smart** frame keeps running without you;
+  - any frame ends when its 10-box monitor fills, when its host shuts down, or when its host or decker is deleted.
+- **Fighting frames:**
+  - IC and deckers can attack a frame. It resists with its Bod plus its Armor copy, and may use its Shield copy.
+    Black IC does plain Matrix damage to it.
+  - Effects other than damage don't work on frames yet.
+  - Scan Icon reads a frame, and Locate Frame tells the GM which smart frames run on the host.
+- Commanding dumb frames, and smart frames acting on their own, come next.
+- Step by step: [How-To Guides](How-To-Guides#upload-and-run-a-frame-vr20).
+
 ### Satellite links (system 0.134.0)
 With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
 
