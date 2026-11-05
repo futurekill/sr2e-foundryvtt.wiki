@@ -164,6 +164,61 @@ Two new **System Operations** and a new button on the Matrix tab.
 
   ![A Scan Icon card with one fact bought](images/scan-icon-card.jpg)
 
+### Grids and jackpoint kinds (system 0.132.0)
+**Settings → VR2.0 grid topology** (off by default). With it on, the Matrix has a shape: a decker can log on only
+where the book allows from where they are (Virtual Realities 2.0 pp.14–30). Off, any host is reachable from anywhere,
+as before.
+
+![A host's Grid section: attached to an LTG, a linked second-tier host, and what's reachable from here](images/host-grid.jpg)
+
+- **Grids are Host actors with a kind** (LTG, RTG or PLTG), set in the host sheet's **Grid** section.
+  - An LTG names its RTG.
+  - A host is *attached to* an LTG or PLTG (open access), or reached only through its **links** (tiered or
+    host-to-host networks; links work both ways).
+  - A PLTG lists its **entry points**: the LTGs it's entered from.
+  - **Unlisted** hides an address until the decker knows it.
+  - *Reachable from here* shows what a decker standing on this place could log on to.
+- **New grid** (Actors directory, GM) creates any RTG from the book's tables (p.26–27), or a German LTG with its RTG,
+  with the printed ratings. It can also roll an unlisted grid (Easy less 2). **Create LTG** on an RTG copies its
+  ratings.
+- **Where a decker can go** (p.29–30):
+
+  | From | Logon to LTG | Logon to RTG | Logon to Host | Other operations |
+  |---|---|---|---|---|
+  | a trid jackpoint (legal or illegal) | its LTG | — | — | — |
+  | a workstation, remote device or console | — | — | the host it's wired to | — |
+  | an LTG | a PLTG it's an entry point of | its RTG | its hosts | Redirect Datatrail |
+  | an RTG | its LTGs | another RTG | — | Locate Access Node, Make Comcall, Redirect Datatrail |
+  | a PLTG | its entry points | any RTG | its hosts | everything an LTG or RTG allows |
+  | a host | — | — | the other hosts on its grid, and its links | every host operation, on that host |
+
+  - The System Operation dialog lists only what each operation can reach. The GM can open **Why not?** to see why the
+    others can't.
+  - **Disconnect to grid** on the Matrix tab takes a decker from a host back to its grid with no test (p.14).
+  - A failed logon leaves the decker where they were. A Karma reroll that turns it into a success moves them. The
+    Matrix tab shows where they are.
+  - Jacking out before logging on to anything is clean: no Graceful Logoff needed, no dump shock.
+- **One tally across a grid** (p.29):
+  - An RTG and all its LTGs share one security tally, and the **RTG's** sheaf fires (an LTG's own sheaf is ignored
+    under its RTG).
+  - Logging on to a PLTG brings that tally along when the logon succeeds, and the PLTG's triggers fire then.
+  - Another RTG starts fresh.
+  - A public LTG remembers a failed first logon for 1D3 × 5 minutes of game time (p.116). Another jackpoint starts
+    fresh.
+- **Addresses** (p.114): Locate Access Node's dialog sets your goal (vague +1, definite −1). On a success, the GM's
+  **Reveal an address…** tells you one. The GM can also tick known addresses on your Matrix tab.
+- **Variable LTG ratings** (p.28), a separate optional setting: **Roll variable ratings** on an LTG's sheet gives
+  −1, 0 or +1 to every rating.
+- **Jackpoint kinds** (p.28–29), whenever the Matrix uses VR2.0. The jackpoint behaviour's **kind** sets its Trace
+  Factor and Access modifier:
+  - legal −2/−2, illegal +0/+0, workstation −4/−4, remote device +4/+4, satellite Access +2;
+  - a console has Trace −6 and halves the system's Access Rating and Security Value in Access Tests, rounded up.
+
+  The Access modifier counts in every Access Test (the logons, Graceful Logoff, Decrypt Access). A jackpoint's kind
+  and wiring are fixed for the run when the decker connects. **Wired to** is the LTG for a trid jackpoint, or the host
+  for a device.
+- Step by step: [How-To Guides](How-To-Guides#set-up-the-grids-vr20).
+
 ### Utility options and programming (system 0.129.0)
 **Settings → VR2.0 utility options** (off by default; the GM, every client reloads).
 

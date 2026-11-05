@@ -340,3 +340,33 @@ program's sheet. Write it yourself ([Write a program](#write-a-program-vr20)) or
 - A Karma reroll on the Decoy test changes the decoy's strength too.
 - More in [[The Matrix]].
 
+## Set up the grids (VR2.0)
+**Goal:** give the Matrix its shape, so deckers move from jackpoint to grid to host as the book describes (Virtual
+Realities 2.0 pp.14–30).
+
+![A decker at a trid jackpoint logs on to the LTG, then to a host on it](images/grids.gif)
+
+**The GM, once**
+1. **Settings → Configure Settings → VR2.0 grid topology**: tick it.
+2. In the Actors directory, click **New grid** and pick the RTG (or a German LTG) from the book's table. For a local
+   grid of your own, open the RTG and click **Create LTG**.
+3. Open each host. In its **Grid** section, set **Attached to** its LTG. For a host reached only through another
+   (a tiered network), leave that empty and **Link** it to the host in front of it.
+4. For a corporate PLTG, set the host's **Kind** to PLTG and add its **Entry points** (LTGs).
+5. Tick **Unlisted address** on anything the deckers must find first.
+6. On each jackpoint behaviour, set its **kind**. Set **Wired to** to its LTG (a trid jackpoint) or to the host it
+   controls (a workstation, remote device or console).
+
+**The decker**
+1. Jack in. The Matrix tab says **At the jackpoint**.
+2. **System Operation**: the dialog offers only what you can reach. Log on to the LTG, then to a host on it.
+3. To move to another host on the same grid, log on to it directly. To go back up, click **Disconnect to grid**.
+
+*Tips*
+- An RTG and its LTGs share one security tally, so the RTG's sheaf is the one to fill in.
+- A PLTG inherits the public tally when you get in, and its triggers can go off at once.
+- Can't find a host? Run **Locate Access Node** on the RTG. On a success, the GM reveals its address.
+- Jacking out at the jackpoint, before logging on to anything, is free.
+- Each host's sheet lists what's **Reachable from here**.
+- More in [[The Matrix]].
+
