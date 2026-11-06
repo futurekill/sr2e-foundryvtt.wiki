@@ -518,3 +518,29 @@ pp.105–107).
 - Trace IC can't trace a smart frame. Decoy needs a dumb frame.
 - More in [[The Matrix]].
 
+## Run an SK (VR2.0)
+**Goal:** put a semi-autonomous knowbot into a run: create it, give it utilities, and move it between hosts (Virtual
+Realities 2.0 pp.140–141). This is the GM's.
+
+![The GM creates an SK, allocates its Utility Pool and logs it on to another host](images/sk.gif)
+
+**Create it**
+1. Make its native host (a Host actor).
+2. In the Actor Directory, click **New SK**. Pick the native host and a preset, or leave MPCP and the pool blank to
+   roll them.
+
+**Give it utilities**
+1. On its sheet, click **Allocate…**. Type a utility and its rating on each row (up to its MPCP), and pick Initiative
+   points.
+2. Black hammer and killjoy cost 2 points per rating point. Restore and medic points stay until it has been home.
+
+**Run it**
+- **Act…**: an operation, an attack, Scan Icon or a maneuver, with its MPCP as its skill.
+- **Graceful Logoff** to leave a host, then **Logon to Host…** to arrive elsewhere. Home needs no test.
+- Damaged? Log it on to its native host: it's repaired. Already home: **Regenerate**.
+
+*Tips*
+- Add it to a combat from its token, like IC.
+- Ten boxes crash it for good; the sheet stays as a record.
+- More in [[The Matrix]].
+

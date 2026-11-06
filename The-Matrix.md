@@ -341,6 +341,27 @@ A smart frame runs on its own, whether you're logged on or not (VR2.0 pp.105–1
 - Decoy and Redirect Datatrail aren't for smart frames: decoy frames are dumb, and it has no datatrail.
 - Step by step: [How-To Guides](How-To-Guides#run-a-smart-frame-vr20).
 
+### Semi-autonomous knowbots (system 0.139.0)
+SKs are mobile programs, "personas without cyberdecks": rare, expensive assets of the major powers, run by the GM
+(VR2.0 pp.140–141).
+
+![The GM creates an SK, allocates its Utility Pool and logs it on to another host](images/sk.gif)
+
+- **New SK** (Actor Directory, GM): its native host, MPCP 1D6 + 6, persona ratings (each up to the MPCP, together up
+  to MPCP × 3, or a preset from the book), and a Utility Pool of MPCP + 1D6.
+- **Utility Pool:** **Allocate…** on its sheet, a Free Action. One point per rating point, up to its MPCP; black
+  hammer and killjoy cost 2 a point; 1, 3 or 5 points buy 2D6, 3D6 or 4D6 Initiative. Restore and medic points can't
+  be moved until it has been home to regenerate. Allocated utilities are real programs, so every utility rule works.
+- **Acting:** **Act…**, like a smart frame: its MPCP is its Computer skill, its own tally on each host, and trace IC
+  can't trace it.
+- **Moving:** **Graceful Logoff** leaves a host (it can't jack out); **Logon to Host…** arrives, with the tally on the
+  host it logs on to. Its native host lets it in without a test (its passcode).
+- **Repair:** going home repairs it fully and unlocks the pool; **Regenerate** at home heals it at Medic or Restore
+  strength equal to its MPCP, without spending pool points.
+- At ten boxes it crashes for good; its sheet stays as your record.
+- The book's sample table says "Pool: 9 to 17" for MPCP-8: that's a misprint for 9 to 14 (MPCP + 1D6).
+- Step by step: [How-To Guides](How-To-Guides#run-an-sk-vr20).
+
 ### Satellite links (system 0.134.0)
 With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
 
