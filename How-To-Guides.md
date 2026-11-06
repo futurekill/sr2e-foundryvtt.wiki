@@ -544,3 +544,30 @@ Realities 2.0 pp.140–141). This is the GM's.
 - Ten boxes crash it for good; the sheet stays as a record.
 - More in [[The Matrix]].
 
+## Leave a command set (VR2.0)
+**Goal:** leave orders on a host that run later, like opening a security door at a set time (Virtual Realities 2.0
+pp.104–105).
+
+![A decker leaves a command set: the task's test, then settling it; the host sheet counts down](images/command-set.gif)
+
+**The decker**
+1. Log on to the host. On the Matrix tab, click **Command set…**.
+2. Name it, write the orders, and pick its tests (the GM says which: Slave for a device, Files for a file, Access for a
+   SAN, Control when in doubt).
+3. Click **Test** beside the set on the Matrix tab, roll, spend any Karma, then **Settle step** on the card. Repeat for
+   each test.
+
+**A complex set**
+1. **New command-set program** (Matrix tab) creates the program: its size rolls 1D6 × 20 Mp.
+2. In Command set…, pick it: it uploads like a frame. When the upload finishes, a Control Test loads it, then its tests.
+
+**The GM**
+- The host's sheet lists each set: its tests, its status, and how long it stays undetected (24 ÷ the host's successes,
+  in hours; 48 if none).
+- Mark it **Executed** when it runs its orders, **Purged** if security finds it early, or **Cancel** an unfinished one.
+
+*Tips*
+- Deception lowers every test's target number.
+- Finish the tests before you leave the host.
+- More in [[The Matrix]].
+

@@ -362,6 +362,24 @@ SKs are mobile programs, "personas without cyberdecks": rare, expensive assets o
 - The book's sample table says "Pool: 9 to 17" for MPCP-8: that's a misprint for 9 to 14 (MPCP + 1D6).
 - Step by step: [How-To Guides](How-To-Guides#run-an-sk-vr20).
 
+### Command sets (system 0.140.0)
+Orders a decker leaves on a host to run later: open a door at 02:00, erase a file when a signal comes (VR2.0
+pp.104–105).
+
+![A decker leaves a command set: the task's test, then settling it; the host sheet counts down](images/command-set.gif)
+
+- **Command set…** on the Matrix tab, while you're on the host: a name, the orders, and the Subsystem Tests it needs
+  (Slave for a device, Files for a file, Access for a SAN; Control when in doubt). The GM decides which.
+- **Each test** is the *Command Set* operation, lowered by Deception. Roll it from your Matrix tab, spend any Karma,
+  then click **Settle step** on its card. A failed test means the set doesn't work.
+- **Complex sets** need a program written in advance: **New command-set program** rolls its size (1D6 × 20 Mp). Pick
+  it in Command set…: it uploads like a frame, then a Control Test loads it before its tasks.
+- **How long it lasts:** 24 ÷ the host's successes against its tests, in hours (48 if the host scored none). Then
+  security finds and purges it. The host sheet shows the countdown on world time.
+- **The GM** marks it Executed or Purged, cancels an unfinished one, or changes its remaining tests.
+- Finish a set in the session you started it: leave the host and only the GM can cancel what's left.
+- Step by step: [How-To Guides](How-To-Guides#leave-a-command-set-vr20).
+
 ### Satellite links (system 0.134.0)
 With **VR2.0 grid topology** on, a decker can jack in through a communications satellite (VR2.0 p.30).
 
