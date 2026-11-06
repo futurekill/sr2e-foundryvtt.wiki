@@ -442,3 +442,13 @@ write) and its price. An option the utility can't take is shown struck through, 
 - Until it's finished the program can't be used, and its design can't be edited. The ⊘ button abandons it. A new
   project then stays unwritten; a program you already had goes back to working.
 - The sheet checks the caps: Black Hammer and Killjoy at half your Computer, rounded up, and team size.
+
+**Upgrading** (system 0.141.0, p.107): the ↑ button on a program row. Step by step: [How-To Guides](How-To-Guides#upgrade-a-program-vr20).
+- Raise its rating and/or add options. The base time is the new version's less the current one's; the Computer test
+  is against the new rating. Log days as for writing.
+- The program keeps working at its current version until the upgrade is done. Then the GM's client writes the new
+  version; a loaded copy counts as new object code (a spent one-shot is back).
+- It needs the source code. A program bought **object code only** (a checkbox on its sheet, 25% off) can't be
+  upgraded until you write it yourself. Command sets and frame cores can't be upgraded.
+- Adding Limit makes the design smaller, so there's no base time: it's done on the test, with no days to log.
+- Prices follow the design size: adding an option to a bought program on its sheet charges the difference.

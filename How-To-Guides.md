@@ -290,6 +290,32 @@ For the options, also tick **VR2.0 utility options**. Everyone's client reloads.
 
 ---
 
+## Upgrade a program (VR2.0)
+**Goal:** a decker raises a program's rating, or adds options to it, without losing the version they have
+(Virtual Realities 2.0 p.107).
+
+![The decker clicks the up arrow on Browse, sets the new rating, rolls the test, and logs days until the upgrade is applied](images/upgrade.gif)
+
+**Needs:** the Matrix ruleset on *Virtual Realities 2.0* (GM settings); for options, **VR2.0 utility options** too.
+The program must have its source code: not ticked **Object code only**, or written by the decker.
+
+**The decker**
+1. **Upgrade.** Click the **↑** button on the program's row. Set the **new rating** and tick any options to add
+   (rated ones take a rating; Limit takes its target), then **Next**.
+2. **Roll the test.** Tick any team members, then **Roll**: Computer against the **new** rating. The base time is
+   the new version's less the current one's, ÷ your successes.
+3. **Log the work** with the code button, as for writing. The row shows *upgrading to 4 3/5d*. The program still
+   works at its old rating meanwhile, and its design is locked.
+4. **Done.** When the days reach the period, the new version replaces the old one (the GM's client writes it). If the
+   row says *upgrade done: applying* for long, click **↑** again to resend it.
+
+**Good to know**
+- No money moves: you programmed it. A loaded program counts as new object code.
+- Adding Limit makes the design smaller, so there's no base time: it's done on the test.
+- Command sets and frame cores can't be upgraded. The ⊘ button abandons an upgrade; the old version stays.
+
+---
+
 ## Hit several IC with an Area attack (VR2.0)
 **Goal:** one Attack Test that hits more than one icon (Virtual Realities 2.0 p.103).
 
