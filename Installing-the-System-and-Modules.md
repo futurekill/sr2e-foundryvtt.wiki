@@ -26,7 +26,7 @@ Then enable it in your world under **Game Settings → Manage Modules**.
 | Street Samurai Catalog | `sr2e-street-samurai-catalog` | Weapons, armor, cyberware, gear |
 | Shadowtech | `sr2e-shadowtech` | Bioware, cyberware, drugs and toxins |
 | Rigger Black Book | `sr2e-rigger-black-book` | 65+ vehicles and drones |
-| Rigger 2 | `sr2e-rigger-2` | Vehicles, mods, vehicle weapons; the vehicle Design tab's tables |
+| Rigger 2 | `sr2e-rigger-2` | Vehicles, mods, vehicle weapons; the Vehicle Workshop's design tables |
 | Fields of Fire | `sr2e-fields-of-fire` | Mercenary weapons and gear |
 | Shadowrun Companion | `sr2e-shadowrun-companion` | Edges & Flaws, metahuman variants |
 | Neo-Anarchists' Guide to Real Life | `sr2e-neo-anarchists` | Street gear, lifestyles, transports |

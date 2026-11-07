@@ -3,6 +3,7 @@
 Step-by-step walkthroughs for features that take a few steps. Page numbers are the
 core rulebook's unless noted.
 
+- [Design a custom vehicle](#design-a-custom-vehicle)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
 - [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
@@ -10,6 +11,41 @@ core rulebook's unless noted.
 - [Track a character's addiction](#track-a-characters-addiction)
 - [Write a program (VR2.0)](#write-a-program-vr20)
 - [Hit several IC with an Area attack (VR2.0)](#hit-several-ic-with-an-area-attack-vr20)
+
+---
+
+## Design a custom vehicle
+**Goal:** a rigger (or anyone) designs their own vehicle by Rigger 2's rules (pp.108–146) and gets it on their
+character.
+
+![The Workshop: pick the sports car chassis and engine, buy Speed, Acceleration and Load, add drive-by-wire and armor, check the review and create the vehicle](images/workshop.gif)
+
+**GM, once:** turn on the **Rigger 2** module (it brings the design tables and the modifications). To let players
+build their own, give them **Create New Actors** in **Settings → Configure Permissions**.
+
+**The designer**
+1. **Open the Workshop.** On your character's **Vehicles** tab click **Design a vehicle** (the new vehicle is linked
+   to you), or use **Vehicle Workshop** at the top of the Actors sidebar.
+2. **Chassis.** Pick a category (bikes, cars, boats, aircraft, drones…), then a chassis. Each card shows its
+   Handling, Body, Cargo and Design Points.
+3. **Power plant.** Only the engines the book lists for that chassis are offered, grouped by fuel.
+4. **Design options.** Buy Speed, Acceleration, Load, Cargo, better Handling, Economy, fuel, Signature, smart
+   materials, amenities, engine customization and so on. **max** buys up to the plant's maximum. A + that's greyed
+   out has hit a limit (hover the row for the rule).
+5. **Modifications.** Search the catalog and click + to add. A row you can't add says why (wrong vehicle, needs
+   another mod first…). Set ratings in the Installed table. Mods that change stats (turbocharging, drive-by-wire,
+   suspension, armor…) show in the summary. Drive-by-wire asks how to split its one-time +10%.
+6. **Price.** Set the Mark-Up (luxury, security, military, unusual features). The price is Design Points × Mark-Up
+   × 100¥.
+7. **Review**, name it at the top, and click **Create vehicle**.
+
+**Good to know**
+- Anything wrong with the design (over the Load, over a maximum, a mod that doesn't fit) is listed in red in the
+  summary, and the vehicle can't be saved until it's fixed.
+- To change a design later, open the vehicle's **Design** tab → **Open the Workshop**. Mods added on the sheet after
+  the vehicle was built are *customizations*: they take space but cost no Design Points, and the Workshop leaves them
+  alone.
+- Redesigning a vehicle that wasn't built in the Workshop (one from a compendium) asks first and shows what changes.
 
 ---
 

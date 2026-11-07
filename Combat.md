@@ -69,8 +69,13 @@ Pool), ramming and escape tests, and fires mounted weapons with Gunnery. A rigge
 links to a vehicle and toggles **jacked in** for the VCR bonuses. Anti-vehicle
 warheads and APDS work against vehicle armour as on p.108.
 
-With the Rigger 2 module, the vehicle sheet's **Design** tab builds a vehicle from
-scratch (Rigger 2 p.108–123).
+With the Rigger 2 module, the **Vehicle Workshop** designs a vehicle from scratch by the book's rules (Rigger 2
+p.108–146): pick a chassis and a power plant, buy design options, add modifications, set the Mark-Up, and save. The
+summary shows the stat line, Cargo/Load left, Design Points (each from its page) and the price as you go. Open it from
+the Actors sidebar, a character's Vehicles tab (**Design a vehicle** links the new vehicle to them), or a vehicle's
+**Design** tab. See [[How-To Guides|How-To-Guides#design-a-custom-vehicle]].
+
+![The Vehicle Workshop's review step: the stat line, Load used, Design Points and the price](images/workshop-review.png)
 
 The vehicle sheet carries the full Rigger 2 stat line (system 0.142.0): an **off-road Handling** for bikes and cars,
 the **stall speed** of fixed-wing aircraft, and under *More* the entry points, fuel, economy, landing/takeoff profile,
