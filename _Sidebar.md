@@ -4,6 +4,7 @@
 - [[Creating a Character]]
 - [[Rolling Dice and Karma Pool]]
 - [[Combat]]
+- [[Vehicles and Rigging]]
 - [[Magic]]
 - [[Spirits and Conjuring]]
 - [[Astral Space]]

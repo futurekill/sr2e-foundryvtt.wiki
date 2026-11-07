@@ -10,6 +10,7 @@ Page numbers (p.123) are the SR2E core rulebook unless another book is named.
 - [[Creating a Character]]
 - [[Rolling Dice and Karma Pool]]
 - [[Combat]]
+- [[Vehicles and Rigging]]: driving, gunnery, rigging, designing your own vehicle
 - [[Magic]]
 - [[Spirits and Conjuring]]
 - [[Astral Space]]
@@ -17,7 +18,8 @@ Page numbers (p.123) are the SR2E core rulebook unless another book is named.
 - [[Gear, Buying and Drugs]]
 - [[Cyberware and Cybertechnology]]
 - [[Playing on a Phone]]
-- [[How-To Guides]]: jackpoints, rituals, elementals, addiction
+- [[How-To Guides]]: step-by-step walkthroughs: designing a vehicle, jackpoints, rituals, elementals, addiction,
+  and the VR2.0 Matrix (programming, frames, SKs, grids)
 
 ## GMs
 - [[Installing the System and Modules]]
