@@ -16,7 +16,7 @@ with the system. Each previews what it will do and asks first.
 More in [docs/MACROS.md](https://github.com/futurekill/sr2e-foundryvtt/blob/main/docs/MACROS.md).
 
 ## Token controls
-- **Sunrise / Sunset**: sends every nature spirit away (p.139).
+- **Sunrise / Sunset**: sends every summoned or placed nature spirit away (p.139); spare ones in the sidebar stay.
 
 ## World settings (Game Settings → Configure Settings → Shadowrun 2nd Edition)
 | Setting | What it does |

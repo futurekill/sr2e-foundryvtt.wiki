@@ -33,6 +33,8 @@ Nature spirits vanish at sunrise and sunset. The GM's **Sunrise / Sunset** butto
 the token controls sends every nature spirit away. With the world setting *Nature
 spirits depart at sunrise and sunset*, advancing world time past 06:00 or 18:00
 does it automatically (both hours are settings).
+Only spirits that are present go: every summoned one, and any nature spirit on a scene. A ready-made nature
+spirit the GM keeps in the sidebar (never summoned, no token) is left alone.
 
 ## Banishing
 The **Banish** action on the spirit's sheet runs the banishing test.
