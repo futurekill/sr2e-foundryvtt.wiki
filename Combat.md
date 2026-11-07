@@ -71,3 +71,8 @@ warheads and APDS work against vehicle armour as on p.108.
 
 With the Rigger 2 module, the vehicle sheet's **Design** tab builds a vehicle from
 scratch (Rigger 2 p.108–123).
+
+The vehicle sheet carries the full Rigger 2 stat line (system 0.142.0): an **off-road Handling** for bikes and cars,
+the **stall speed** of fixed-wing aircraft, and under *More* the entry points, fuel, economy, landing/takeoff profile,
+setup time, Availability, Street Index and Design Points. **Cargo** and **Load** show what's still **free** once
+design options and every installed modification take their share (Rigger 2 p.113, p.115).
