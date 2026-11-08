@@ -4,6 +4,7 @@ Step-by-step walkthroughs for features that take a few steps. Page numbers are t
 core rulebook's unless noted.
 
 - [Design a custom vehicle](#design-a-custom-vehicle)
+- [Customize a vehicle](#customize-a-vehicle)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
 - [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
@@ -46,6 +47,31 @@ build their own, give them **Create New Actors** in **Settings → Configure Per
   the vehicle was built are *customizations*: they take space but cost no Design Points, and the Workshop leaves them
   alone.
 - Redesigning a vehicle that wasn't built in the Workshop (one from a compendium) asks first and shows what changes.
+
+---
+
+## Customize a vehicle
+**Goal:** fit a turbocharger, armor, sensors or anything else to a vehicle that already exists, by the customization
+rules (Rigger 2 pp.118–146).
+
+**GM, once:** turn on the **Rigger 2** module. For a production vehicle, check its **Fuel type** (under More): engine
+modifications need it. For engine customization on a production vehicle, enter its **power plant cost** there too.
+
+**The player**
+1. **Open Customize** on the vehicle's sheet (Modifications header).
+2. **Pick the modification.** Each row shows the parts price (with the Street Index), Availability, the Installation
+   Test (skill and Target Number), the base time and the room it takes. A row you can't buy says why. Set the levels
+   (or the rating) and **Paid by**, then **Buy**.
+3. **Wait for the GM's client** to approve it (it checks the vehicle as it is right now). Your character pays; the
+   parts appear on the vehicle as *parts bought*.
+4. **Test.** On the vehicle's sheet, **Test** on that row: pick who does the work and roll. The card gives the time:
+   base time ÷ successes.
+5. **Finish** when that time has passed in play: the modification works from now on.
+
+**Good to know**
+- Levels are fixed while a modification is being installed; the GM can change them (the test is then needed again).
+- A test that fails keeps the parts; try again.
+- Removing a bought modification can't be undone (no refund unless the GM gives one).
 
 ---
 

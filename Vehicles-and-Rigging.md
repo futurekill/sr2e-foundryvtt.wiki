@@ -54,3 +54,16 @@ the Design Points (each line with its page) and the price, and lists anything th
   Redesigning a vehicle that wasn't built in the Workshop asks first and shows what changes.
 
 Step by step: [[How-To Guides|How-To-Guides#design-a-custom-vehicle]].
+
+## Customizing a vehicle
+A vehicle that already exists — bought, inherited or designed — takes modifications by the customization rules
+(Rigger 2 p.118). On its sheet, **Customize** lists everything it can take with the parts price (Street Index
+included), Availability, the Installation Test and its base time, and the room it needs. **Buy** sends the purchase to
+the GM's client for approval; the payer's nuyen is taken and the parts arrive on the vehicle ("parts bought": they
+don't work yet). **Test** rolls the Installation Test (the vehicle's Build/Repair skill, sometimes Computers or
+Electronics too); the card says how long the work takes. When that time has passed in play, **Finish**: the
+modification works from then on. Removing a bought modification is final.
+
+The maximum counts what the vehicle already has (a design's levels too), tires matter for suspensions (p.146), and
+military-only parts need the GM. See [[How-To Guides|How-To-Guides#customize-a-vehicle]].
+
