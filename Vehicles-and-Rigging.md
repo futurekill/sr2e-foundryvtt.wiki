@@ -18,8 +18,11 @@ it. Page numbers are the SR2E core rulebook unless Rigger 2 is named.
   Points and other features (Rigger 2 p.148 format).
 - **Cargo** and **Load** show what's still **free** once design options and every installed modification take their
   share (Rigger 2 p.113, p.115).
-- **Modifications** sit on the vehicle as items. Armor and signature mods add to the vehicle's Armor and Signature
-  (ablative armor 2 × its level, up to the Body).
+- **Modifications** sit on the vehicle as items and change its stats as Rigger 2 prints (p.120–146): turbocharging
+  raises Speed and Acceleration, drive-by-wire and suspensions improve Handling, armor adds Armor (and +1 Handling per
+  6 points), baffles and RAM raise Signature, ablative armor adds 2 × its level up to the Body. The boxes hold the
+  vehicle's own stats; the number after the arrow is the stat with its modifications, and that's what every test
+  uses.
 - Damage: a 10-box track; Light, Moderate and Serious damage add to the driver's target numbers, slow Initiative and
   cut speed (p.109).
 
