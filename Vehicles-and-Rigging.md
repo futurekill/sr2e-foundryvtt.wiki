@@ -6,6 +6,13 @@ it. Page numbers are the SR2E core rulebook unless Rigger 2 is named.
 ## Getting a vehicle
 - **From a compendium:** the core book's vehicles and drones (and, with the modules, Rigger Black Book, Rigger 2,
   Fields of Fire and others).
+- **Rigger 2 stats:** with the Rigger 2 module, every vehicle in its **Vehicle List** (Rigger 2 p.148–166, 169
+  vehicles and variants) uses the list's stats, which the book says supersede earlier ones. A covered vehicle you
+  bring in from *any* compendium gets the list's stat line, and its built-in equipment (turbocharging, thermal baffles,
+  turrets, hardpoints…) arrives as **factory** items: already in the stats, and counted when you customize it (you
+  can't buy past a maximum it already reaches) and against its weapon mount points.
+  Vehicles already in the world: the GM clicks **Rigger 2 stats** in the Actors sidebar, checks the list of changes and
+  updates the ticked ones. Designed vehicles are never changed.
 - **Design your own** with the Rigger 2 module: see [The Vehicle Workshop](#the-vehicle-workshop) below.
 - **Link it to a character:** drag the vehicle (from the Actors sidebar or a compendium) onto the character's sheet.
   It shows on their **Vehicles** tab, where they roll its tests and fire its weapons. Linking a compendium vehicle or
