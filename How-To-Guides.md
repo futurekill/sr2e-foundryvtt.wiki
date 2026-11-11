@@ -54,6 +54,8 @@ build their own, give them **Create New Actors** in **Settings → Configure Per
 **Goal:** fit a turbocharger, armor, sensors or anything else to a vehicle that already exists, by the customization
 rules (Rigger 2 pp.118–146).
 
+![Buying turbocharging, testing the installation and finishing it: Speed 210 → 225](images/customize-vehicle.gif)
+
 **GM, once:** turn on the **Rigger 2** module. For a production vehicle, check its **Fuel type** (under More): engine
 modifications need it. For engine customization on a production vehicle, enter its **power plant cost** there too.
 

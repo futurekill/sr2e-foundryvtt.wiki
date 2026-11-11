@@ -49,6 +49,9 @@ the Design Points (each line with its page) and the price, and lists anything th
   the new vehicle to them), or a vehicle's **Design** tab (**Open the Workshop**).
 - **Modifications change the stats** as Rigger 2 prints: turbocharging, drive-by-wire, suspensions, armor (+1
   Handling per 6 points), baffles, RAM, turrets, aircraft floats, sidecars.
+- **Artwork:** a new vehicle gets its chassis' picture as portrait and token (the closest Rigger 2 or core vehicle, or
+  a picture made for that chassis), sized by its Body, rotation locked. Redesigning swaps it only while it's still a
+  default, so a picture you chose stays.
 - **Redesigning:** an owner can reopen the Workshop on their vehicle and change the design. Mods added on the sheet
   afterwards are *customizations*: they take space but cost no Design Points, and the Workshop never touches them.
   Redesigning a vehicle that wasn't built in the Workshop asks first and shows what changes.
@@ -66,4 +69,6 @@ modification works from then on. Removing a bought modification is final.
 
 The maximum counts what the vehicle already has (a design's levels too), tires matter for suspensions (p.146), and
 military-only parts need the GM. See [[How-To Guides|How-To-Guides#customize-a-vehicle]].
+
+![The Customize window beside a vehicle with turbocharging installed](images/customize-vehicle.png)
 
