@@ -65,6 +65,31 @@ Core rulebook pp.104–109 and p.183. Everything here is on the **Vehicles tab**
   mods count. A called shot lets a Light weapon hurt a vehicle. Damaging manipulation spells skip those reductions
   (p.109). The vehicle's driver can resist for it even when the GM owns the vehicle.
 
+## Rigger 2 rules (setting)
+**Settings → Vehicle ruleset → Rigger 2** switches to Rigger 2's standard vehicle operations (p.20–26), which supersede
+the core chapter. Every client reloads. Vehicles keep their stats; with the Rigger 2 module on, imports use its
+Vehicle List. Vehicle combat (Position, Ram, Escape, Crash) stays the core rules for now, and says so.
+
+- **Speed Rating** (p.22): the stored speed, read as the speed the vehicle can sustain. It can go up to ×1.5 at a
+  cost: **Exceed speed** adds 1 Stress. Off-road halves it unless the vehicle has off-road suspension.
+- **Drive** (Vehicles tab) is the **Driving Test**, for any maneuver that needs a test, in or out of combat:
+  - Control: *manual*, *datajack* (−1, a datajack and a vehicle with a datajack port or rigger adaptation) or
+    *rigged* (−2 per rig level and the Control Pool; you must be jacked in and in control of a rigger-adapted
+    vehicle).
+  - The TN is Handling plus the Driving Test Modifiers Table (unfamiliar, stressful, size, weather, terrain, during
+    combat). The vehicle's Autonav adds dice.
+  - **Push it:** extra dice at 2 Stress each, at most the vehicle's Body in Stress.
+  - After any Karma, press **Resolve**: a failed test gets the GM's Stress Test (2D6 under the Stress Rating = a
+    system fails), and a test with as many 1s as your skill adds 1D6 Stress (twice the Body = a system fails). A
+    system failure asks for a Crash Test.
+  - A drone nobody controls drives itself on its Pilot: vehicle sheet → **Drive (Pilot)**.
+- **Stress** (p.25–26) shows on the vehicle sheet and the Vehicles tab. The GM can call a **Stress Test** any time.
+  A **maintenance overhaul** in a Vehicle Facility removes 1 per 2 successes, never below 1.
+- **Engine customization** (both rulesets, p.120): finishing one, or adding levels in the Workshop, gets the GM's
+  secret check. A failure adds *permanent* Stress that only a **factory engine** (GM button) removes.
+- **Repair** (p.26): quote → parts arrive → Build/Repair Test (hours = 16 per box ÷ successes) → finish. You can take
+  the vehicle back mid-repair and resume later.
+
 ## Rigging
 A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
 initiative switches to the rig's bonuses (Reaction +2 and +1D6 per level), less the worst damage among the vehicles
