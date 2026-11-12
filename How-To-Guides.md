@@ -7,6 +7,7 @@ core rulebook's unless noted.
 - [Customize a vehicle](#customize-a-vehicle)
 - [Update vehicles to the Rigger 2 Vehicle List](#update-vehicles-to-the-rigger-2-vehicle-list)
 - [Run a vehicle chase](#run-a-vehicle-chase)
+- [Drive by the Rigger 2 rules](#drive-by-the-rigger-2-rules)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
 - [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
@@ -123,6 +124,36 @@ gets the list's stats and its factory equipment (and any weapon the book include
 - Out of combat, the Handling Test uses the Vehicle Operation Table instead (p.183), including the rigger's −2 per
   rig level.
 - A vehicle destroyed by gunfire or spells crashes by itself.
+
+## Drive by the Rigger 2 rules
+**Goal:** Driving Tests, Stress and repairs by *Rigger 2* (pp.20–26) instead of the core vehicle chapter.
+
+![The vehicle sheet's Rigger 2 panel, and a resolved Driving Test that hit the Stress Rule of One](images/vehicle-r2-drive.png)
+
+**The GM, once**
+1. **Game Settings → Configure Settings → Shadowrun 2E → Vehicle ruleset: Rigger 2.** Every client reloads.
+   Vehicle combat (Position, Crash, Ram) stays the core rules for now, labelled "core".
+
+**Driving**
+1. **Vehicles tab → Drive** on the vehicle. Pick the control mode (manual, datajack −1, rigged −2 per rig level) and
+   tick the Driving Test Modifiers that apply. The vehicle's Autonav adds dice; riggers can add Control Pool.
+2. **Push it** for extra dice if you must: 2 Stress per die, at most the vehicle's Body in Stress.
+3. Spend any Karma on the roll, then click **Resolve** on the card. A failed test gets the GM's Stress Test; as many
+   1s as your skill adds 1D6 Stress; a system failure asks for a Crash Test.
+4. A drone nobody is rigging drives itself: **Drive (Pilot)** on the drone's sheet.
+
+**Wear and repair** (vehicle sheet, Rigger 2 panel)
+- **Exceed speed:** +1 Stress for going past the Speed Rating (at most ×1.5).
+- **Stress Test** (GM): 2D6 against Stress whenever the vehicle runs.
+- **Overhaul:** in a Vehicle Facility, Build/Repair against Stress + 4; every 2 successes remove 1 Stress (never below 1).
+- **Repair:** click it once per step: quote (TN boxes + 2, parts 5% of the vehicle's cost a box), parts arrive, the
+  Build/Repair Test sets the hours, then **Finish** (or take it back mid-repair and resume later).
+
+**Good to know**
+- Engine customizations can fail (p.120, both rulesets): the GM gets a secret check when one is finished or added in
+  the Workshop, and a failure adds permanent Stress. Only **Factory engine** (GM) removes it. Engines customized
+  before 0.147.0: the GM clicks **Check engine** once.
+- The Whiz Kid example on p.21 prints TN 8, but its rows add up to 7; the system uses the table.
 
 ## Set up a Matrix jackpoint
 **Goal:** the decker walks up to a terminal on the map, jacks in, and only their screen
