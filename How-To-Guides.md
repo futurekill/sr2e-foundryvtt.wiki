@@ -5,6 +5,8 @@ core rulebook's unless noted.
 
 - [Design a custom vehicle](#design-a-custom-vehicle)
 - [Customize a vehicle](#customize-a-vehicle)
+- [Update vehicles to the Rigger 2 Vehicle List](#update-vehicles-to-the-rigger-2-vehicle-list)
+- [Run a vehicle chase](#run-a-vehicle-chase)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
 - [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
@@ -97,6 +99,30 @@ gets the list's stats and its factory equipment (and any weapon the book include
 **Good to know**
 - Designed vehicles (Workshop or the old Design tab) and bought customizations are never changed.
 - A world copy you duplicated keeps its own stats; only the window changes vehicles already in the world.
+
+## Run a vehicle chase
+**Goal:** a Combat Turn of vehicle combat by the core rules (pp.105–109): who's where, who shoots, who crashes.
+
+![The Vehicles tab: the vehicle under control, with Test, Ram, Escape, Hit and Command](images/vehicle-chase.png)
+
+**Each driver, once**
+1. **Vehicles tab → Control** on the vehicle you drive. Riggers also toggle **Jacked In**.
+
+**Every Combat Turn**
+1. **Position Test:** Test → Position Test, pick the terrain, add Control Pool dice if you have them (they stay
+   spent for the turn). Decide your intention in secret; the card lists what your successes buy for each.
+2. **Shoot:** gunners fire as usual; the attack dialog adds the Moving Target modifier from the two speeds.
+3. **Crash Tests:** when a card says *Crash Test required*, the driver clicks it (the GM, for an NPC driver).
+   Failing crashes the vehicle; everyone aboard clicks **Resist (occupant)** on the crash card.
+4. **Escape:** the pursuer clicks **Escape** and picks the two Position Test cards; no success = the quarry escapes.
+
+**Ramming** (within a metre): **Ram**, then the other driver clicks **Resist ram**; the loser makes a Crash Test.
+**Hitting something:** **Hit**, with the speed and the barrier's rating.
+
+**Good to know**
+- Out of combat, the Handling Test uses the Vehicle Operation Table instead (p.183), including the rigger's −2 per
+  rig level.
+- A vehicle destroyed by gunfire or spells crashes by itself.
 
 ## Set up a Matrix jackpoint
 **Goal:** the decker walks up to a terminal on the map, jacks in, and only their screen

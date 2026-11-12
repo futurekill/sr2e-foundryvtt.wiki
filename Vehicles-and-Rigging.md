@@ -34,16 +34,42 @@ it. Page numbers are the SR2E core rulebook unless Rigger 2 is named.
   cut speed (p.109).
 
 ## Driving and fighting
-- **Handling, Position and Crash Tests** roll from the vehicle sheet, with terrain modifiers and the Control Pool
-  (p.106–110). A crash rolls its own damage.
-- **Ramming** and **escape** tests resolve both sides.
-- **Gunnery:** fire mounted weapons from the vehicle or from the linked character's sheet.
-- Vehicles resist damage as hard targets: anti-vehicle warheads and APDS work against vehicle armour as on p.108.
+Core rulebook pp.104–109 and p.183. Everything here is on the **Vehicles tab** of the driver's character.
+
+- **Take control first.** Each linked vehicle has a **Control** button: press it when you drive or rig that vehicle
+  (a rigger can control several drones). One character controls a vehicle at a time; taking control moves it to you.
+  The controller is who makes the vehicle's Crash Tests, whose Control Pool helps it resist damage, and whose rigged
+  initiative takes the vehicle's damage.
+- **Handling Test** (out of combat, p.183): Handling plus the Vehicle Operation Table — complex controls, unfamiliar
+  vehicle, large or very large vehicle of its type, bad or terrible conditions. A rigger jacked into the vehicle they
+  control gets −2 per rig level; that bonus is for out-of-combat driving only.
+- **Position Test** (each Combat Turn, p.105–106): Handling plus the terrain. The card lists what the successes buy for
+  each intention (fleeing, pursuing, fighting), since drivers choose those in secret. Control Pool dice you put into
+  it stay out of the pool for the rest of the turn.
+- **Escape** (p.107): the pursuer picks this round's two Position Test cards; the system does the rest.
+- **Crash Test** (p.107): Handling plus the Crash Test Table. A failure crashes: Power = speed ÷ 10, damage by speed,
+  resisted with Body + ½ armour. Every occupant then gets a **Resist (occupant)** button: Body against the crash, Impact
+  armour only, no Combat Pool, once each.
+- **When a Crash Test is due:** the system asks for one when the vehicle takes a Serious wound during combat (once per
+  phase), and when it loses a ram or breaks through a barrier. A vehicle destroyed by weapons or spells crashes on its
+  own, at the speed it had before the hit.
+- **Ram** (p.107): you roll; the card waits for the other driver (or the GM for an NPC) to click **Resist ram**. The
+  loser makes a Crash Test; a tie, nothing.
+- **Hit** (p.109): hitting a wall, a barrier or a mana barrier. A barrier that holds hurts the occupants one level
+  less; one that breaks means a Crash Test. A mana barrier ignores the vehicle but not an exposed rider.
+- **Command** (p.104–105): give a drone's (or any autopilot's) one-sentence order; the GM sets the TN.
+- **Gunnery:** fire mounted weapons from the vehicle or from the linked character's sheet. Shooting at or from a
+  moving vehicle adds the **Moving Target Table** (p.108): the attack dialog picks the speeds (yours = the vehicle you
+  fire from, 5 if you're standing) and you can override it.
+- **Damage:** vehicles resist as hard targets (p.108): armour as a barrier, anti-vehicle warheads and APDS, armour
+  mods count. A called shot lets a Light weapon hurt a vehicle. Damaging manipulation spells skip those reductions
+  (p.109). The vehicle's driver can resist for it even when the GM owns the vehicle.
 
 ## Rigging
-A rigger with a vehicle control rig links to the vehicle and toggles **jacked in**: initiative switches to the rig's
-bonuses (Reaction +2 and +1D6 per level). Set a manual rig level on the Vehicles tab if the character has no Vehicle
-Control Rig item.
+A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
+initiative switches to the rig's bonuses (Reaction +2 and +1D6 per level), less the worst damage among the vehicles
+under control (p.106). The Control Pool (Reaction + 2 per rig level) adds at most the skill's rating to a test
+(p.85). Set a manual rig level on the Vehicles tab if the character has no Vehicle Control Rig item.
 
 ## The Vehicle Workshop
 With the **Rigger 2** module, the Workshop designs a vehicle by the book's rules (Rigger 2 p.108–146): chassis,
