@@ -77,6 +77,27 @@ modifications need it. For engine customization on a production vehicle, enter i
 
 ---
 
+
+## Update vehicles to the Rigger 2 Vehicle List
+**Goal:** give vehicles already in your world the Rigger 2 Vehicle List stats (Rigger 2 pp.148–166), which supersede
+the core book's and the other sourcebooks' while the Rigger 2 module is on.
+
+![The Rigger 2 stats window: each vehicle with the stats and factory equipment that would change](images/vehicle-list-update.png)
+
+**New imports need nothing:** with Rigger 2 on, a vehicle dragged in from any compendium the list covers already
+gets the list's stats and its factory equipment (and any weapon the book includes).
+
+**The GM**
+1. **Open the window:** Actors sidebar → **Rigger 2 stats**.
+2. **Check each row:** every vehicle (unlinked tokens too) with the stats that would change and the factory equipment
+   that would be added or marked. Rows matched only by name, or with an older item at another rating, start
+   unticked: check them, and for the older item pick *adopt it* or *keep it as aftermarket*.
+3. **Update the ticked vehicles.** Anything edited since the window opened is skipped; open it again to review.
+
+**Good to know**
+- Designed vehicles (Workshop or the old Design tab) and bought customizations are never changed.
+- A world copy you duplicated keeps its own stats; only the window changes vehicles already in the world.
+
 ## Set up a Matrix jackpoint
 **Goal:** the decker walks up to a terminal on the map, jacks in, and only their screen
 moves to a Matrix map. Everyone else stays in meat space.
