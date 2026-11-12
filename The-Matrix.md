@@ -48,6 +48,8 @@ field, step by step, with screenshots: [How-To Guides](How-To-Guides#set-up-a-ma
 **Settings → Matrix ruleset → Virtual Realities 2.0** (the GM; every client reloads).
 Core Rulebook is the default.
 
+- **Hacking Pool** is (Intelligence + the deck's MPCP) ÷ 3, rounded down (VR2.0 p.18), instead of the core Computer +
+  Reaction. Intelligence counts its cyberware and magic boosts. (System 0.147.1; before that, VR2.0 used the core pool.)
 - **Hosts** get five subsystem ratings (Access, Control, Index, Files, Slave) and a
   Security Value (left at 0, it is the System Rating).
 - **System Operation** is a System Test: your Computer against the subsystem, minus
