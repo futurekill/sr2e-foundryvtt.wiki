@@ -127,6 +127,18 @@ These work under either ruleset: having the quality is the opt-in. The quality s
 
 Adrenaline Surge, Blind, Deaf, Night Vision and Night Blindness change only how the GM rates them for a rigger (p.14–15).
 
+### Maintenance overhead (p.18–19)
+Vehicles cost money to keep running. The GM decides when a month has passed:
+- **Month ends** (GM, Actors sidebar): each vehicle linked to a character gets its overhead for the month — 1% of its
+  cost value (the vehicle plus its accessories and modifications at listed prices) + 10¥ per Stress Point it took that
+  month. A month still unpaid when the next one ends is **missed**, and the vehicle takes 1 Stress.
+- **Overhead** (Vehicles tab): tick the months to pay. A Middle, High or Luxury Lifestyle takes 200¥, 1,500¥ or
+  3,000¥ off each month's total (shared among your vehicles), and each point of Good Karma covers 500¥. A missed month
+  is paid together with the current one.
+- **Restore** a paid missed month: 1 Good Karma and a Vehicle Build/Repair (4) Test; success removes that Stress Point.
+- **Mechanics** (p.19): repair and installation cards quote the labour — Level 1 contact 100¥ an hour (8 hours a day,
+  5 days a week; faster costs time and a half), Level 2 50¥, Level 3 25¥ or free. Outside Seattle the GM adjusts it.
+
 ### Building and repairing with several skills (p.14)
 When an installation needs more than one Build/Repair skill, every test must succeed. A passed test is kept: the
 next **Installation Test** rolls only the failed skill, at +1 TN for each time that worker failed that skill on this

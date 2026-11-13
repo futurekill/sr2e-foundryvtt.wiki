@@ -179,6 +179,25 @@ gets the list's stats and its factory equipment (and any weapon the book include
 - An encephalon runs a vehicle activesoft without skillwires, but only for rigged tests.
 - Installations needing two Build/Repair skills keep the test that passed; roll again for the other at +1.
 
+## Pay your vehicles' upkeep (Rigger 2)
+**Goal:** the monthly maintenance overhead from *Rigger 2* p.18–19.
+
+![The overhead dialog: each linked vehicle's due and missed months, Restore on a paid missed month, the Lifestyle credit and Good Karma](images/vehicle-overhead.png)
+
+**The GM, when a month of game time has passed**
+1. **Actors sidebar → Month ends** → confirm. Every vehicle linked to a character gets its bill for the month.
+
+**Each player**
+1. **Vehicles tab → Overhead.** Tick the months to pay. Leave **Use the Lifestyle credit** on (Middle 200¥, High
+   1,500¥, Luxury 3,000¥ a month), and add Good Karma if you like (500¥ a point). **Pay.**
+2. Skipped a month? It's **missed** once the next month ends, and the vehicle takes 1 Stress. Pay it together with the
+   current month, then click **Restore** on it: 1 Good Karma and a Vehicle B/R (4) Test win the Stress Point back.
+
+**Good to know**
+- The bill is 1% of the vehicle's value plus 10¥ per Stress Point it took that month: drive gently.
+- A payment stuck halfway (a disconnect) shows **Release** on its month; the GM's client settles any payment that was
+  already charged.
+
 ## Set up a Matrix jackpoint
 **Goal:** the decker walks up to a terminal on the map, jacks in, and only their screen
 moves to a Matrix map. Everyone else stays in meat space.
