@@ -155,6 +155,30 @@ gets the list's stats and its factory equipment (and any weapon the book include
   before 0.147.0: the GM clicks **Check engine** once.
 - The Whiz Kid example on p.21 prints TN 8, but its rows add up to 7; the system uses the table.
 
+## Play a rigger by the Rigger 2 rules
+**Goal:** a rigger whose Control Pool, defaulting, decking and Edges and Flaws follow *Rigger 2* (pp.12–19).
+
+![A rigger's Vehicles tab under Rigger 2: VCR 3 with move-by-wire 1 gives Control Pool 9, with the VCR switch, decker datajack and Vertigo toggles](images/rigger-r2-vehicles-tab.png)
+
+**Set up the character**
+1. Install the **Vehicle Control Rig** cyberware. Want to switch it off for decking? Tick **Reflex Trigger** on the
+   VCR item *before* installing it (+13,000¥, +0.2 Essence).
+2. A second, decker datajack? Tick **Decker datajack** on the Vehicles tab.
+3. Drag the rigger's Edges and Flaws from the Rigger 2 module (Vehicle Empathy, Simsense Vertigo…) onto the sheet.
+
+**In play**
+- **Vehicles tab:** the Control Pool already counts natural Quickness and any move-by-wire.
+- **Drive** in *Rigged* mode: a missing vehicle skill defaults at half cost; Vehicle Empathy has its own checkbox.
+- **Decking:** jack into the Matrix with the rig on and every test shows "+1 rigger decking"; tick **VCR switched
+  off** to avoid it (no rig until you switch it back).
+- **Simsense Vertigo:** tick **Using simsense** for a display link or simrig; rigging, decking and smartlinked shots
+  count by themselves.
+- **Gremlins:** the GM clicks the dice icon on the Flaw when the character picks up a gadget.
+
+**Good to know**
+- An encephalon runs a vehicle activesoft without skillwires, but only for rigged tests.
+- Installations needing two Build/Repair skills keep the test that passed; roll again for the other at +1.
+
 ## Set up a Matrix jackpoint
 **Goal:** the decker walks up to a terminal on the map, jacks in, and only their screen
 moves to a Matrix map. Everyone else stays in meat space.

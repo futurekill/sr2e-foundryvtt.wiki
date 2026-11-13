@@ -96,6 +96,43 @@ initiative switches to the rig's bonuses (Reaction +2 and +1D6 per level), less 
 under control (p.106). The Control Pool (Reaction + 2 per rig level) adds at most the skill's rating to a test
 (p.85). Set a manual rig level on the Vehicles tab if the character has no Vehicle Control Rig item.
 
+### The rigger under Rigger 2 (p.12–19)
+- **Control Pool** = Reaction from *natural* Quickness (cyberware Quickness doesn't count; Intelligence enhancers do)
+  + 2 per rig level. **Move-by-wire** fights the rig: each level takes 1 off the rig's effective level for Reaction
+  and Initiative, and 1 die off the Control Pool (VCR 3 + MBW 1: +4 Reaction, +2D6, pool 9 of 10).
+- **Gunnery through the rig:** Combat Pool dice at most the Gunnery Rating — none when defaulting.
+- **Defaulting by the rig** (rigged Driving Tests): +1 per Skill Web dot instead of +2, from Reaction or another
+  vehicle skill to a vehicle skill. Car → Motorboat is 4 dots: +4, not +8.
+- **Riggers who deck** take +1 on every test in the Matrix and lose Hacking Pool dice equal to their rig level. A
+  **decker datajack** (tick it on the Vehicles tab) avoids both, and so does a **reflex-triggered VCR switched off**.
+  The reflex trigger is an option on the VCR item (+13,000¥, +0.2 Essence) that must be set before it's installed;
+  switched off (Vehicles tab), the character has no rig at all.
+- **Encephalon:** a vehicle activesoft runs without skillwires, but only while you control the vehicle by the rig
+  (the skillsoft shows a brain icon).
+- **Reflex recorders** don't help a Driving skill used through the rig; improved datajacks' Perception dice come with
+  sensors (Part 4).
+
+### Edges and Flaws that matter to riggers (p.14–16)
+These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.
+
+| Quality | Effect |
+|---|---|
+| Vehicle Empathy (Edge 2) | −1 Handling in physical contact: manual controls or jacked into the vehicle itself, never a drone rigged remotely. |
+| Simsense Vertigo (Flaw −2) | +1 to all TNs and −1 Initiative while rigging, decking, firing through a smartlink, or with *Using simsense* ticked. |
+| Sensitive Neural Structure (−2/−4) | Willpower −1/−2 (never below 1) resisting black IC, psychotropic IC and dump shock. |
+| Spike Resistance (+2/+4) | Willpower +1/+2 against the same. |
+| Computer Illiterate (−3) | +1 TN on Computer and Electronics (B/R too), Matrix tests, and Driving Tests by datajack or rig. |
+| Gremlins (−1 to −4) | GM clicks the dice icon when the character handles equipment: 2D6, a 2 breaks it per the tier. |
+| Bio-Rejection | Can't run a VCR: the Bio tab warns. |
+
+Adrenaline Surge, Blind, Deaf, Night Vision and Night Blindness change only how the GM rates them for a rigger (p.14–15).
+
+### Building and repairing with several skills (p.14)
+When an installation needs more than one Build/Repair skill, every test must succeed. A passed test is kept: the
+next **Installation Test** rolls only the failed skill, at +1 TN for each time that worker failed that skill on this
+item (until the skill rises). If every test fails, it's just a failed attempt. A test that comes up all 1s is a
+disastrous failure, and the GM decides what broke.
+
 ## The Vehicle Workshop
 With the **Rigger 2** module, the Workshop designs a vehicle by the book's rules (Rigger 2 p.108–146): chassis,
 power plant, design options, modifications, Mark-Up, review. A live summary shows the stats, Cargo and Load left,
