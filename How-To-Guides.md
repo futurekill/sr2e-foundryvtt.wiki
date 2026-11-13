@@ -147,7 +147,9 @@ gets the list's stats and its factory equipment (and any weapon the book include
 **Good to know**
 - A sports car is quicker in a chase than a van: set each vehicle's **Class** on its sheet if the design doesn't say.
 - Above the Speed Rating the row turns orange: 1 Stress each turn you stay there.
-- Ramming and crashing are still the core rules (Vehicles tab → Ram; Crash Test cards) until the next release.
+- **Ram** is on the pursuit row: close in (within your Acceleration) or change speed by twice the distance first.
+- Took a Serious hit? Click **Crash Test** on the card, then **Apply the result**. If you crash, resist for the vehicle,
+  then everyone aboard clicks their own **Resist** on the crash card (and says whether they wore a seat belt).
 
 ## Drive by the Rigger 2 rules
 **Goal:** Driving Tests, Stress and repairs by *Rigger 2* (pp.20–26) instead of the core vehicle chapter.

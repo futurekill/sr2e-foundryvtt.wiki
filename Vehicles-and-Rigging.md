@@ -68,8 +68,7 @@ Core rulebook pp.104–109 and p.183. Everything here is on the **Vehicles tab**
 ## Rigger 2 rules (setting)
 **Settings → Vehicle ruleset → Rigger 2** switches to Rigger 2's standard vehicle operations (p.20–26), which supersede
 the core chapter. Every client reloads. Vehicles keep their stats; with the Rigger 2 module on, imports use its
-Vehicle List. Vehicle combat becomes the Rigger 2 **chase** (below); ramming and crashing stay the core rules until
-the next release, and say so.
+Vehicle List. Vehicle combat becomes the Rigger 2 **chase** and its damage rules (below).
 
 - **Speed Rating** (p.22): the stored speed, read as the speed the vehicle can sustain. It can go up to ×1.5 at a
   cost: **Exceed speed** adds 1 Stress. Off-road halves it unless the vehicle has off-road suspension.
@@ -119,6 +118,22 @@ speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Sc
   Reaction + 1D6 for Initiative.
 - **NPC groups:** give NPC vehicles the same **Group** name and they roll once, with the fastest one's statistics and
   +1 TN per extra vehicle.
+
+### Vehicle damage (Rigger 2 p.49–53)
+- **Shooting a vehicle:** the weapon's level drops one step (D→S, S→M, M→L; anti-vehicle weapons don't), armour cuts the
+  Power (anti-vehicle and APDS: half), and a weapon whose standard Power doesn't beat the armour bounces off. A Light
+  weapon needs special ammunition. The vehicle rolls its Body (an NPC driver adds their Professional Rating) plus
+  Control Pool dice up to the driving skill. *Optional rule (settings):* tighter terrain lowers that Control Pool limit.
+- **Called shots** at a tire, an antenna or a weapon ask which component; the GM may give it its own Body and Armor.
+- **Rigger feedback:** Serious damage to a vehicle you're jacked into → you resist 6M; destroyed → 6S.
+- **Crashes:** Serious damage from one attack, or any damage from a ram, means a **Crash Test**; destroyed by an attack
+  means it crashes outright. Press **Apply the result** on each roll (after Karma). A crash stops the vehicle; it resists
+  impact at its speed (Power = speed ÷ 10 rounded up), then every occupant resists once from the crash card — answer
+  the seat-belt question; APPS and a crash cage count automatically.
+- **Ramming:** on the Chase window's pursuit row. You must be closer than your Acceleration, or ram on the action after
+  changing speed by twice the distance. Both vehicles and both crews resist; damaged vehicles make Crash Tests.
+- **Walls, barrier spells and pedestrians:** the Vehicles tab's **Hit**.
+- **Shooting at passengers** instead of the vehicle: the vehicle soaks the higher of its Armor and Body from the Power.
 
 ## Rigging
 A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
