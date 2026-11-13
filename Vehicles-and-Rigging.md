@@ -135,6 +135,17 @@ speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Sc
 - **Walls, barrier spells and pedestrians:** the Vehicles tab's **Hit**.
 - **Shooting at passengers** instead of the vehicle: the vehicle soaks the higher of its Armor and Body from the Power.
 
+### Vehicles and magic (Rigger 2 p.53–55)
+- Only physical spells touch vehicles. A **damaging manipulation** is like any weapon (one level less, armour cuts its
+  Power — it can bounce off). A **physical combat spell** gets through more: only half the armour counts and the TN is
+  never below 2. The vehicle rolls Body, and the caster needs MORE successes than it.
+- **People inside**: you need to see them. Bikes and open tops are fine; inside a closed car only a damaging
+  manipulation reaches them — unless the windows are blown out (campers' small windows: +4). An area spell gets
+  everyone in the vehicle.
+- **Casting from a moving vehicle** at something outside: +2 in restricted terrain, +4 in tight, +2 in a fight. In a
+  chase it's automatic; otherwise pick "From a moving vehicle" in the spell dialog.
+- **Astral travel**: getting back into a body in a moving vehicle takes an Intelligence (8) Test (try again on a miss).
+
 ## Rigging
 A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
 initiative switches to the rig's bonuses (Reaction +2 and +1D6 per level), less the worst damage among the vehicles
