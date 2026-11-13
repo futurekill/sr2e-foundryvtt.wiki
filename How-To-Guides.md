@@ -125,6 +125,30 @@ gets the list's stats and its factory equipment (and any weapon the book include
   rig level.
 - A vehicle destroyed by gunfire or spells crashes by itself.
 
+## Run a Rigger 2 chase
+**Goal:** a vehicle chase by *Rigger 2* (pp.41–49): speeds, distances, Maneuver Scores and who can act when.
+
+![The Chase window: two cars, their Maneuver Scores, the action buttons and the pursuit](images/vehicle-r2-chase.png)
+
+**The GM, before the first Combat Turn**
+1. Settings → Vehicle ruleset → **Rigger 2**. Make a combat as usual.
+2. Combat tracker → **Chase** → **Set up a chase**. **Add** each vehicle with its driver, speed and terrain, and each
+   pedestrian. **Pursuit:** who chases whom, and how far apart. Tick passengers in each vehicle's **Aboard** list.
+3. Players tell you their starting speeds; you set the NPCs'. Then **Begin Combat**.
+
+**Every Combat Turn**
+1. Each driver: **Driver Points**, adding any Control Pool dice. The Maneuver Score appears.
+2. On your action: **Accelerate**, **Brake**, **Position**, **Stop at…** or **Hide** — the dialog shows the dice and
+   the TN with every modifier. Use Karma if you like, then **Apply to the chase** on the card.
+3. Passengers shoot and cast as usual, but only in Combat Phases up to the vehicle's Driver Points.
+4. Lost them? Anyone aboard the pursuer clicks **Relocate** on the pursuit row.
+5. **Next Turn** as usual: distances change and pools refresh on their own.
+
+**Good to know**
+- A sports car is quicker in a chase than a van: set each vehicle's **Class** on its sheet if the design doesn't say.
+- Above the Speed Rating the row turns orange: 1 Stress each turn you stay there.
+- Ramming and crashing are still the core rules (Vehicles tab → Ram; Crash Test cards) until the next release.
+
 ## Drive by the Rigger 2 rules
 **Goal:** Driving Tests, Stress and repairs by *Rigger 2* (pp.20–26) instead of the core vehicle chapter.
 

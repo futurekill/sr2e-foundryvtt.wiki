@@ -68,7 +68,8 @@ Core rulebook pp.104–109 and p.183. Everything here is on the **Vehicles tab**
 ## Rigger 2 rules (setting)
 **Settings → Vehicle ruleset → Rigger 2** switches to Rigger 2's standard vehicle operations (p.20–26), which supersede
 the core chapter. Every client reloads. Vehicles keep their stats; with the Rigger 2 module on, imports use its
-Vehicle List. Vehicle combat (Position, Ram, Escape, Crash) stays the core rules for now, and says so.
+Vehicle List. Vehicle combat becomes the Rigger 2 **chase** (below); ramming and crashing stay the core rules until
+the next release, and say so.
 
 - **Speed Rating** (p.22): the stored speed, read as the speed the vehicle can sustain. It can go up to ×1.5 at a
   cost: **Exceed speed** adds 1 Stress. Off-road halves it unless the vehicle has off-road suspension.
@@ -89,6 +90,35 @@ Vehicle List. Vehicle combat (Position, Ram, Escape, Crash) stays the core rules
   secret check. A failure adds *permanent* Stress that only a **factory engine** (GM button) removes.
 - **Repair** (p.26): quote → parts arrive → Build/Repair Test (hours = 16 per box ÷ successes) → finish. You can take
   the vehicle back mid-repair and resume later.
+
+### The chase (Rigger 2 p.41–49)
+Under Rigger 2, vehicle combat is mapless: the **Chase** window (combat tracker → **Chase**) tracks every vehicle's
+speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Score** for the Combat Turn.
+
+- **Maneuver Score** = Vehicle Points + Terrain Points + Speed Points + Driver Points (p.42).
+  - *Vehicle Points* come from the vehicle's **Class** (vehicle sheet; the 20-row table: a sports car +3, a motorcycle
+    +5, a fighter jet +20…). Left blank, the class comes from the vehicle's design or type. Drones have none yet.
+  - *Terrain Points*: open 0, normal −2, restricted −4, tight −10. *Speed Points*: speed ÷ 10.
+  - *Driver Points*: an **Open Test** — vehicle skill dice plus the Control Pool dice you allocate (they stay out of
+    the pool for the turn); keep the highest die, and sixes are re-rolled and added. NPC drivers add their
+    Professional Rating. A pedestrian's Maneuver Score is their Quickness.
+- **Actions** (each a Complex Action; the dialog lists every modifier before you roll): **Accelerate / Brake**
+  (Acceleration × successes; at most Speed Rating × 1.5), **Position** (successes add to next turn's Driver Points; or
+  **Stop at…** a point), **Hide** (break contact; the successes become an Escape Bonus to your Driver Points until
+  they find you), and **Relocate** (anyone aboard the pursuer: Intelligence vs the hiding vehicle's Signature).
+  **Autonav** on/off is a Simple Action (Free for a rigger jacked in) and adds its rating to the TN.
+- Press **Apply to the chase** on the card when you're done with Karma. If the vehicle changed in between (it was shot,
+  the driver changed) the roll doesn't count — roll again.
+- **End of the turn:** the distance between each pursuer and its quarry changes by the difference in their speeds,
+  everyone's pools refresh, NPC pursuers give up after 5 turns of searching. If a roll is still unapplied the turn
+  waits, and the window lists it with a **Cancel**.
+- **Speeding** above the Speed Rating costs 1 Stress per Combat Turn (also when damage lowers the rating under the
+  vehicle's speed).
+- **Passengers** can't shoot or cast spells in a Combat Phase higher than the vehicle's Driver Points (🚫 in the
+  tracker), nor before they're rolled. Only the rigger jacked in is exempt. A driver who isn't jacked in rolls natural
+  Reaction + 1D6 for Initiative.
+- **NPC groups:** give NPC vehicles the same **Group** name and they roll once, with the fastest one's statistics and
+  +1 TN per extra vehicle.
 
 ## Rigging
 A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
