@@ -146,6 +146,25 @@ speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Sc
   chase it's automatic; otherwise pick "From a moving vehicle" in the spell dialog.
 - **Astral travel**: getting back into a body in a moving vehicle takes an Intelligence (8) Test (try again on a miss).
 
+### Sensors and electronic warfare (Rigger 2 p.27–32)
+![The Sensors panel: transmitters with their Flux and range, ECCM switched on, the sensor components](images/vehicle-r2-sensors.png)
+
+- **Sensors** on the vehicle sheet's Rigger 2 panel opens the vehicle's Sensors window.
+- **Sensor Test**: target a token, click **Sensor Test**, tick what applies (direct line of sight, urban, fog, terrain,
+  a spirit's concealment). It rolls the Sensor Rating against the target's Signature (a person: 6; critters: enter
+  it) and prints what the sensors learned. Any success **locks on** — until contact is lost: the target gets out of
+  range (even briefly), hides from you in a chase, your sensors stop working, or the GM clears it.
+- **Flux and range**: every transmitter shows its Flux and how far it reaches. Tick high elevation, an electrical storm,
+  encryption (radios and decks), humid air or urban and **Apply**; running ECCM or ECD costs the vehicle's transmitters
+  Flux too. The GM sets **Flux boosts**: engine power through an Electronics Port (up to half the Body each, the Body in
+  all) and Power Amplifiers (up to their rating).
+- **ECM / ECCM**: switch them on or off (a Simple Action). A vehicle inside someone else's ECM field gets that jammer's
+  successes added to the Signature its sensors see; ECCM fights back. The game rolls these for you and posts the cards.
+- **ED / ECD** (optional setting): ED makes your vehicle look bigger to each enemy sensor, secretly — the other side's
+  Sensor Test hides its target number. ECD cancels it.
+- **Better sensors**: buy a **Sensor Upgrade** (magnification, thermographic imaging, flare compensation…) in the
+  vehicle's **Customize** window. It costs a tenth of what the sensors cost per level and installs like the sensors do.
+
 ## Rigging
 A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
 initiative switches to the rig's bonuses (Reaction +2 and +1D6 per level), less the worst damage among the vehicles

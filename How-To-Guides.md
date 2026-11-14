@@ -151,6 +151,20 @@ gets the list's stats and its factory equipment (and any weapon the book include
 - Took a Serious hit? Click **Crash Test** on the card, then **Apply the result**. If you crash, resist for the vehicle,
   then everyone aboard clicks their own **Resist** on the crash card (and says whether they wore a seat belt).
 
+## Use a vehicle's sensors (Rigger 2)
+**Goal:** spot and lock on to a target with a vehicle's sensors, and jam or be jammed (*Rigger 2* pp.27–32).
+
+![The Sensors panel and a Sensor Test card](images/vehicle-r2-sensors.png)
+
+1. On the vehicle's sheet (Rigger 2 panel) click **Sensors**.
+2. Target the token you want to find, then **Sensor Test**. Tick the conditions that apply and **Roll**. The card says
+   what you found; any success locks on until you lose contact.
+3. Out of range? The panel shows each transmitter's range. Tick the conditions around you (urban, high elevation…)
+   and **Apply**; ask the GM for a Flux boost if the vehicle has an Electronics Port or amplifiers.
+4. Being jammed? Switch on your **ECCM** (a Simple Action) before the next Sensor Test. Jamming them? Switch on your
+   **ECM**: anyone whose sensors are inside its range sees your vehicle as harder to spot.
+5. Want sharper eyes? **Customize** → buy a **Sensor Upgrade** (magnification, thermographic, flare compensation…).
+
 ## Drive by the Rigger 2 rules
 **Goal:** Driving Tests, Stress and repairs by *Rigger 2* (pp.20–26) instead of the core vehicle chapter.
 
