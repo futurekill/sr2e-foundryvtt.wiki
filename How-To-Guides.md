@@ -165,6 +165,21 @@ gets the list's stats and its factory equipment (and any weapon the book include
    **ECM**: anyone whose sensors are inside its range sees your vehicle as harder to spot.
 5. Want sharper eyes? **Customize** → buy a **Sensor Upgrade** (magnification, thermographic, flare compensation…).
 
+## Fire missiles and indirect fire (Rigger 2)
+**Goal:** launch a guided missile, and call it in on a spotter's lock (*Rigger 2* pp.56–61).
+
+![The attack dialog's Rigger 2 gunnery section, and a missile's Phase 0 card](images/vehicle-r2-gunnery.png)
+
+1. Lock on first: the vehicle's **Sensors → Sensor Test** against the targeted token.
+2. Fire the missile weapon (or launcher) as usual. On the attack dialog's **Tactics** tab pick **Launch missile —
+   continuous lock** (stay on it: no other targets, +2 on Driving Tests) or **fire-and-forget**, then **Attack**.
+3. Keep playing the Turn. When the GM ends it, each missile posts a **Phase 0** card: the gunner clicks **Missile
+   Attack Test** and resolves damage as usual. The next Turn starts once every missile has struck.
+4. **Indirect:** the spotter targets the enemy and clicks 🎯 (Combat tab, or the Sensors panel for a vehicle), picks
+   the missile and rolls. The firer then picks **Launch missile — indirect** and that spotter's lock. If the spotter
+   loses the target, use the card's **Area-effect attack** button: pick the device and range, roll, and the card gives
+   the scatter.
+
 ## Drive by the Rigger 2 rules
 **Goal:** Driving Tests, Stress and repairs by *Rigger 2* (pp.20–26) instead of the core vehicle chapter.
 

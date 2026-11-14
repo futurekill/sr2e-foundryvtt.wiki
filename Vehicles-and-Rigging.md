@@ -165,6 +165,25 @@ speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Sc
 - **Better sensors**: buy a **Sensor Upgrade** (magnification, thermographic imaging, flare compensation…) in the
   vehicle's **Customize** window. It costs a tenth of what the sensors cost per level and installs like the sensors do.
 
+### Gunnery, missiles and indirect fire (Rigger 2 p.56–61)
+![The attack dialog's Rigger 2 gunnery section, and a missile's Phase 0 card](images/vehicle-r2-gunnery.png)
+
+- Firing a vehicle weapon (or firing from a vehicle) opens the usual attack dialog; its **Tactics** tab has a **Rigger 2
+  gunnery** section. **Manual gunnery** is the default: fill in what applies (speeds, relative motion, Maneuver Scores,
+  target size, the mount). Standard ranged combat is used instead when both of you are crawling (under 5 m/turn).
+- **Sensor-enhanced**: after a Sensor Test locks on, pick it: Gunnery plus half the Sensor Rating against the target's
+  Signature, with ECM/ED and the terrain rows.
+- **Missiles**: with a guided missile loaded, pick **Launch missile** — continuous lock (you stay on that target; your
+  vehicle takes +2 on Driving Tests) or fire-and-forget. Nothing is rolled yet. At the end of the Combat Turn a **Phase 0**
+  card appears for each missile; the gunner clicks **Missile Attack Test** (the Turn waits for every missile). A lock lost
+  by then means the missile doesn't hit; the GM can use the 📡 button to add or strike ECM fields the missile flew
+  through.
+- **Indirect fire**: the spotter clicks 🎯 (Combat tab, or the vehicle's Sensors panel) with the target targeted and rolls
+  the **Indirect Fire Test** (needs a BattleTac FDDM on the spotter, the weapon and the deck — or a target designator).
+  The firer then picks **Launch missile — indirect** and the spotter's lock. The spotter is at +2 on everything else
+  until it strikes. If the spotter loses the target, the card offers an **area-effect attack** with its scatter.
+- Under Rigger 2 every shot and reload goes through the GM, so two players can't spend the same rounds.
+
 ## Rigging
 A rigger with a vehicle control rig links to the vehicle, takes **Control** of it, and toggles **jacked in**:
 initiative switches to the rig's bonuses (Reaction +2 and +1D6 per level), less the worst damage among the vehicles
