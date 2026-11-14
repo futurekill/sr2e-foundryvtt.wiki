@@ -165,6 +165,16 @@ speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Sc
 - **Better sensors**: buy a **Sensor Upgrade** (magnification, thermographic imaging, flare compensation…) in the
   vehicle's **Customize** window. It costs a tenth of what the sensors cost per level and installs like the sensors do.
 
+### Quality Factors (Rigger 2 p.84–85, optional)
+With **Game Settings → Rigger 2: Quality Factors** on, the Workshop's **Price** step lists the Quality Factors (Master
+Workmanship, Lemon, Ruggedness, Fragility, Streamlined Layout, Complex Chassis, Custom Built, Prototype Model/Used
+Vehicle, Safety Certified, Passenger Trap). They change the Mark-Up before the special-design multipliers (at most two;
+never below .1) and then work in play: Maintenance, the GM's Stress Tests, every Build/Repair Test on the vehicle,
+Custom Built customizations (double parts and time), and the driver's and passengers' resistance to collision damage.
+A Prototype Model hides 1D6 Stress that only the GM sees; when the vehicle is pushed with Stress dice or hits a Stress
+Rule of One, the GM is asked whether to reveal some or all of it. With the option off, saved factors stay on the design
+(read-only) but do nothing.
+
 ### Gunnery, missiles and indirect fire (Rigger 2 p.56–61)
 ![The attack dialog's Rigger 2 gunnery section, and a missile's Phase 0 card](images/vehicle-r2-gunnery.png)
 
