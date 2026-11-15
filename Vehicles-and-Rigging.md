@@ -188,14 +188,16 @@ book's Economy Rating Table: half the Economy above the Speed Rating), refuel, o
 Turn on their own. Drones burn fuel the whole time they operate: set the drone's mode (off, stationary, moving) and
 idle time is billed as game time passes, 3 seconds per Combat Turn in a fight. A vehicle that runs dry coasts to a stop
 over the Turns that follow (the driver may try one Vehicle Test to coax a little more); an aircraft must make a Crash
-Test when it slows to its Stall Speed — passing it is an emergency landing. **Aircraft maneuver fuel** adds STOL/VSTOL/
+Test when it slows to its Stall Speed — passing it means an emergency landing once it has slowed to a stop (6L to the
+aircraft, 1D6 Stress, nobody aboard hurt); failing it is a crash. **Aircraft maneuver fuel** adds STOL/VSTOL/
 VTOL takeoffs and landings to the Fuel dialog; **fuel grades** let you pick cheap, premium or custom fuel.
 
 ### Subsystem damage (Rigger 2 p.85–87, optional)
 With **Rigger 2: subsystem damage** on, a vehicle that takes Moderate or worse damage from one hit gets a **Roll subsystem
 damage** card. Whatever it hits — a sensor, the engine, the fuel tank, the handling, the body, the armor — stays damaged
-until repaired: its bonuses shrink or stop, the vehicle handles worse or slows down, a tank leaks, and the worst hits crash
-the vehicle. The **Repair** button lists damaged parts next to the vehicle's own damage. Destroyed parts must be replaced.
+until repaired: its bonuses shrink or stop (a destroyed ECM or sensor stops working; a damaged weapon is harder to aim or
+can't fire), the vehicle handles worse or slows down, a tank leaks, a destroyed engine leaves the vehicle coasting to a
+stop until the engine is replaced, and the worst hits crash the vehicle. The **Repair** button lists damaged parts next to the vehicle's own damage. Destroyed parts must be replaced.
 
 ### Gunnery, missiles and indirect fire (Rigger 2 p.56–61)
 ![The attack dialog's Rigger 2 gunnery section, and a missile's Phase 0 card](images/vehicle-r2-gunnery.png)
