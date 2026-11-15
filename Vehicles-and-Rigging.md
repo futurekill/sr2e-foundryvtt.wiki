@@ -165,6 +165,13 @@ speed, the distance between pursuer and quarry, and each vehicle's **Maneuver Sc
 - **Better sensors**: buy a **Sensor Upgrade** (magnification, thermographic imaging, flare compensation…) in the
   vehicle's **Customize** window. It costs a tenth of what the sensors cost per level and installs like the sensors do.
 
+### Optempo (Rigger 2 p.83–84, optional)
+**Rigger 2: optempo** prices a vehicle's upkeep by how far it travels on each adventure. The GM uses **Adventures** (Actors
+tab, next to Month ends) to start an adventure and, at its end, to enter each vehicle's kilometres. Each vehicle on optempo
+then owes kilometres × (its list price ÷ 20,000); its player pays it from the vehicle overhead dialog like the monthly
+overhead. Depending on the mode it replaces the monthly overhead (already-paid months are refunded), halves both, applies
+only to vehicles used on every adventure, or only to vehicles over a mileage threshold.
+
 ### Quality Factors (Rigger 2 p.84–85, optional)
 With **Game Settings → Rigger 2: Quality Factors** on, the Workshop's **Price** step lists the Quality Factors (Master
 Workmanship, Lemon, Ruggedness, Fragility, Streamlined Layout, Complex Chassis, Custom Built, Prototype Model/Used
