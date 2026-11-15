@@ -240,6 +240,47 @@ under control (p.106). The Control Pool (Reaction + 2 per rig level) adds at mos
 - **Reflex recorders** don't help a Driving skill used through the rig; improved datajacks' Perception dice come with
   sensors (Part 4).
 
+### Remote-control networks and drones (Rigger 2 p.62–67)
+Under the Rigger 2 ruleset an **RC deck** (gear or cyberware carrying the `rc-deck` rule — the Rigger 2 module's decks
+do) opens a **deck panel** from the Vehicles tab. One deck = one network.
+
+- **Subscribe** up to 2 × the deck's Rating vehicles (editing the list is not an action) and **Affiliate** up to its
+  Rating of them (a Simple Action each; a drone affiliated this Combat Turn sits out the rest of the Turn). A vehicle
+  needs rigger adaptation and a Pilot Rating, belongs to one network at most, and can't be both affiliated and under a
+  crew's Control. Drones out of the deck's Flux range (recorded whenever a token moves) can't be commanded: they act on
+  their last order or hold.
+- **Connect** makes you the network's operator; **Disconnect** jacks out (never a dump). Every affiliated drone then
+  runs in one of three modes:
+  - **Captain's chair** (nobody jumped in): each drone uses its **Pilot** in place of your skill, with no Combat or
+    Control Pool; you keep your Task Pool and your Initiative bonuses.
+  - **Primary** (Jump in: a Simple Action, needs a VCR and jacking in): you drive it rigged, with your pools and rigger
+    bonuses. One primary across all your networks; Return to the captain's chair to leave it. Jacking out returns you.
+  - **Secondary**: your other drones while you're jumped in — Pilot only, and your commands to them are at +2.
+- **Command** (a Complex Action): the GM rates the command on the Skill Success Table; the drone rolls its
+  Comprehension Test (Pilot + your Non-Matrix Programming specialization dice, at most its Pilot). The successes become
+  its standing order. **Group command** gives several drones (up to the deck's Rating) one order from ONE test at the
+  group's lowest Pilot.
+- **BattleTac IVIS**: with the IVIS master unit on the deck and a receiver module in every drone of the group, a group
+  command first rolls the **IVIS Test** (Vehicle Tactics vs TN 5). Put any of its successes on the Comprehension Test;
+  the rest become the group's shared **IVIS Pool**, drawn on any group drone's own test, refreshed each Combat Turn until
+  you **End task** (or give a drone another order, which takes it out of the group). Never on a drone you're jumped into.
+- **In a chase** a network drone has no crew driver: its operator acts for it, on the drone's Pilot unless it's the
+  primary. Jumping in, returning or disconnecting before a reserved roll is applied makes that roll "not counted".
+- **Weapons**: the operator fires their primary rigged; any other drone fires on its own Pilot — your "Fire a weapon
+  system" in the captain's chair, or a secondary carrying out its command.
+- **Hardwiring** (p.64): a deck installed in a rigger-adapted vehicle and connected through one of its Electronics Ports
+  can be **Hardwired** from the panel: that vehicle is permanently affiliated (it counts against both limits), takes
+  engine Flux boosts for the deck, and its operator aboard drives it with datajack or manual controls — or rigs it by
+  jumping in. The GM can un-hardwire it.
+- **Dump shock** (p.64): deleting a connected deck dumps its operator — +2 on all Success Tests for 10 Combat Turns, a
+  card to resist (deck Rating + 4)S Stun with Willpower (Sensitive Neural Structure / Spike Resistance apply), and a
+  Willpower (4) Test that shortens the disorientation to ⌈⌈30 ÷ successes⌉ ÷ 3⌉ Turns.
+- **Robots** (vehicles with the `robot` design trait) roll their own Initiative: Reaction 2 × Pilot, Learning Pool + 1
+  dice (max 4). Any other network drone has no Initiative: it acts in its operator's phases (players can't add one to
+  the tracker). A **Learning Pool** (a robot's = its Pilot; printed ones like the MK-Guyver's "2 (for Search & Rescue)"
+  are on the sheet data) adds dice to the vehicle's own Driving Test; a scoped pool needs the "within its scope" tick
+  and the GM can veto it on the card. It refreshes each Combat Turn and each phase the vehicle acts.
+
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.
 
