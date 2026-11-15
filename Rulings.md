@@ -1,0 +1,255 @@
+# Rulings: where the books needed a call
+
+The system and its modules follow the books as written. Sometimes that isn't possible: two pages print different
+numbers, an example contradicts the rule it illustrates, a sentence can be read two ways, or the book simply never
+says. This page lists every place we had to decide, what we chose and why, so you can see what is the book and what
+is ours, and overrule us at your table.
+
+Each entry names the book page(s), what the problem was (**conflict**, **ambiguous**, **misprint** or **gap**), and
+what the software does. Most were decided by the project owner after reading the printed page; the date is when.
+
+Disagree with one, or found a call that isn't listed? Open an issue with the page number: the
+[system tracker](https://github.com/futurekill/sr2e-foundryvtt/issues/new/choose), or the module's own tracker
+(choose **Wrong or missing book content**).
+
+**Contents:** [SR2E system](#sr2e-system) · [Rigger 2](#rigger-2) · [Cybertechnology](#cybertechnology) ·
+[The Grimoire](#the-grimoire) · [Queen Euphoria](#queen-euphoria) · [Cyberpirates!](#cyberpirates) ·
+[Rigger Black Book](#rigger-black-book) · [Corporate Security Handbook](#corporate-security-handbook) ·
+[Paranormal Animals of Europe](#paranormal-animals-of-europe) · [Fields of Fire](#fields-of-fire) ·
+[Street Samurai Catalog](#street-samurai-catalog) · [Open questions](#open-questions)
+
+---
+
+## SR2E system
+
+### Core rulebook (SR2, corrected 11th printing)
+
+- **Gear prices: the Street Gear list wins** (conflict; p.254+ vs the rules chapters). The core book prints most gear
+  twice and the two disagree (Remington 950: 1,300¥ in the combat chapter, 800¥ in Street Gear; Defiance T-250:
+  1,400¥ vs 500¥, both still in the 11th printing). Street Gear is the buying table and the only one with Street
+  Index and Availability, so its prices are used everywhere.
+- **Karma Pool share of an award rounds up** (conflict; p.190 vs p.191). p.190 says to round "in favor of Good
+  Karma"; the Karma Pool's own section (p.191) says the Pool gets one-tenth "(round up)". The Pool's own section is
+  followed: an award of 5 is 4 Good Karma and 1 Pool.
+- **NPC and critter Essence has no upper limit** (gap; p.217). Critters print values like 2D6 or 8, and Essence
+  Drain's cap is per creature type, so nothing caps an NPC's Essence; the GM decides.
+- **Spell modifiers** (re-read, 2026-10-24). A whole-book search for what else modifies a Spell Success Test found:
+  movement (p.83: walking +1, rough ground +2, running +4) applies to spellcasting; barriers use twice their rating
+  against combat spells (p.98), so a combat spell's Ram is compared with 2 × the Barrier Rating; the Moving Target
+  Table (p.108) is worded for shooting, so it isn't applied to spells (the GM's "other TN" covers a ruling).
+  Grimoire special spells post a "GM resolves" card.
+
+### Rigger 2 rules in the system
+
+**Vehicle design** (ruled 2026-11-07):
+
+1. **Acceleration Increase costs 2 Design Points per +1** (misprint; p.113, p.115). The option entry and Rich's
+   example both say 2; Steffi's "25 per point" (p.113) is the Handling Improvement price.
+2. **With the Rigger 2 module on, the Rigger 2 Vehicle List supersedes earlier vehicle stats** (p.148+, p.108). The
+   system's own compendium keeps the core-book stats.
+3. **The Handling floor binds everything** (ambiguous; p.116–117). Smart Materials' −1 counts toward it, the final
+   rating never goes below half the chassis' original (rounded up), and the Workshop won't sell a point the floor would
+   take away (Rich's example pays for 4 → 2 on top of Smart Materials; only 1 point is buyable).
+4. **Cargo Factor stays fractional** (conflict between example and rule; p.113, p.115). Steffi's "rounded up to 2"
+   is that example's choice, not a rule; Rich's example ends at 0.5 CF.
+
+**Customizing a vehicle** (ruled 2026-11-07):
+
+5. **Installation time is reported, not clocked** (p.118): the mod waits until its owner clicks Finish.
+6. **"Original power plant cost" for engine customization** (gap; p.120) = the plant's Design Points × the vehicle's
+   Mark-Up × 100¥ for a Workshop design; the GM enters it once for a production vehicle.
+7. **Several skills with no printed way to combine them** (gap): base time ÷ the lowest success count among the
+   tests, each of which must succeed. Drive-by-wire sums its successes, as p.124 prints.
+8. **Level-8 ECM / ECCM / Sensor costs printed "7.5¥", "2.5¥", "1.25¥" are millions** (misprint).
+9. **ECCM levels 1 and 3 (110,000¥, 350,000¥) stay as printed**, although they sit above their neighbours.
+10. **Rigger adaptation's parts cost is 2,800¥** (misprint): the stray second "2,500¥" line is ignored.
+11. **Tires** (p.146): a vehicle's tire type is modelled. Unset means what the book assumes (dual-purpose with
+    drive-by-wire or improved suspension, off-road tires with off-road suspension, otherwise standard). Standard tires
+    halve (round down) suspension and Handling mods; performance tires negate off-road suspension off-road; off-road
+    tires negate improved suspension and drive-by-wire on-road and halve them off-road.
+
+**Driving, chases and damage** (ruled 2026-11-12/13):
+
+- **R3-1** A driver defaulting on the Driver Points Open Test rolls the default's dice, with no extra penalty (gap).
+- **R3-2** Speeding costs 1 Stress once per Combat Turn spent above the Speed Rating (ambiguous).
+- **R3-3** Rigger feedback is resisted with Body, no armour, Combat Pool allowed (gap).
+- **R3-4** Passengers resist the collision's damage code (after the rammer's Body × successes cut), even when the
+  vehicle staged it away; "vehicle-related reductions" means seat belt / restraint, APPS and crash cage (ambiguous).
+- **R4-1** The ECM Test uses the ECM suite's Flux from the p.30 table (rating × 1.5, round up: ECM 3 → 5 dice); the
+  p.32 example's "Flux 10" is a misprint.
+- **R4-2** A sensor lock and an ECM / electronic-deception result hold until contact is lost (the target hides,
+  leaves the transmitter's range, the equipment stops, or the GM clears it), not just to the end of the Turn (gap).
+- **R6-1** The Damage Severity Table's Light row (p.86, Table 8), clipped in the scan, reads "+1 target modifier"
+  (read from a photo of the printed book).
+- **R6-2** Barrage-jamming range = every standard range ÷ 20 (500 + Flux × 100 m at Flux 10+); the restated "× 200"
+  is a misprint.
+- **R6-3** Engine repair costs 40% of (the vehicle's original cost + engine customization spending); the ".6" is a
+  misprint.
+- **R6-4** Coasting extends by Acceleration per 2 successes (the rule), not per success (the Gray Ghost example).
+- **R6-5** VSTOL takeoff fuel is ×.7 per the table; the Wu Pi example's .8 is the STOL row.
+- **R6-6** A Footprint reduction lasts until the GM clears it (gap: no expiry is printed).
+- **R6-7** An extended-range missile's collision does its warhead damage, not ram damage (ambiguous).
+- **R6-8** An extended-range missile in a chase uses the chase formulas with its Intelligence as the driver's skill,
+  no pools, and may Ram once its fixed speed covers the remaining distance (gap).
+- **R6-9** Coasting distance is split across Turns in proportion to each Turn's speed (gap).
+
+**Drones and remote-control networks** (ruled 2026-11-13 / 15):
+
+- **R5-1** A drone affiliated this Combat Turn sits out the rest of the Turn (the rule, p.64; the example is not
+  followed).
+- **R5-2** Breaking deck encryption needs MORE successes than half the deck rating, rounded up (the rule; the p.69
+  example's "at least 3" is not followed).
+- **R5-3** Reconnecting a lost carrier: base TN 4 plus degradation and damage modifiers (gap; p.72 gives no TN).
+- **R5-4** Task Pool dice from an encephalon and a cerebral booster add together (ambiguous).
+- **R5-5** Regenerating a channel degraded by several intruders: each Regenerate action targets one intruder's boxes,
+  at that intruder's TN; the rigger picks which (gap).
+- **R5-6** Blocking an intrusion uses p.31's ECCM Test with the intruder's protocol emulation rating in place of the
+  ECM rating; cancelling all its net successes ends the bogus object (gap).
+- **R5-7** Task Pool dice on an equipment-rolled test (interception, MIJI, regeneration, footprint) are capped at the
+  character's Electronics (or the Control Systems / Electronic Warfare concentration in use) (gap; R2 p.16).
+- **R5-8** A group command is ONE Comprehension Test at the lowest Pilot in the group, its result for every drone;
+  IVIS successes add to that one test (ambiguous; p.66–67).
+- **IVIS Test defaults** (conflict; R2 p.66 vs Shadowrun Companion p.48; 2026-11-15). R2 says Skill Web modifiers
+  apply when a rigger defaults to the Tactics Concentration or Military Theory; the Companion also says using your own
+  general skill for a specialization's task carries no modifier. R2's specific instruction wins: Vehicle Tactics at
+  TN 5, the Tactics Concentration at TN 6 (+1), Military Theory at TN 8 (+3).
+
+### Virtual Realities 2.0 (optional Matrix)
+
+- **Damaged utilities**: filled boxes map 1 = Light, 2 = Moderate, 3+ = Serious, using the Condition Monitor Table's
+  counts; Deadly also uses 6 (gap).
+- **Grids** (ruled 2026-11-04): console access halves Access Rating and Security Value in Access Tests, rounded up
+  (gap); leaving a network counts as a Graceful Logoff, in both directions (ambiguous); the jackpoint trace modifier is
+  read literally, as `max(2, Detection Factor − trace)` (ambiguous).
+- **Frames** (ruled 2026-11-05): the Loading Rating (sum of ratings ÷ 2) rounds up, and so does the loading test's TN
+  (the average rating) (gap). A smart frame keeps its own security tally on its host, and Trace IC can't trace it
+  (it has no jackpoint of its own); a basic order needs the decker logged on to the frame's host (gap).
+- **Command sets** (ruled 2026-11-06): a complex set's program is created with no test (the book gives it no rating,
+  so a test would need an invented TN); its upload is timed like a frame's (gap).
+
+### Cybertechnology rules in the system
+
+- **CCSS table** rounds down to a row: 6+ → DL1, 4–5 → DL2, 1–3 → DL3, 0 → DL4 (gap; ruled 2026-10-22).
+- **Incompatible move-by-wire combinations**: the adrenal pump and suprathyroid stop working with move-by-wire; every
+  other combination is warned but still counts (ambiguous).
+- **TLE-x episodes** are switched on by the GM per scene (Initiative −2, Reaction −1D6); its Perception and social
+  effects are reminders (gap). **Seizure damage** is 6M Stun, resisted with Body only.
+- **Social TN from Essence loss**: a loss of .5 or less is +0, otherwise half the loss rounded up (1 → +1, 2.4 → +2)
+  (gap); applying it is a world setting.
+- **Muscle replacement / augmentation discounts** count only FULL cyberarms and cyberlegs, 20% each (ambiguous).
+- **Adrenal pump + reaction enhancer reductions add**, floor 0% (a cyberleg and an enhancer give 65% off).
+- **Suprathyroid** is reduced only by major replacements (full cyberarms/legs −15%, cybertorso −20%); its +1s round
+  to 0, so one such replacement makes it useless (ambiguous).
+- **Several enhancement types on one limb**: the first type pays list price, every later type +10%, and types bought
+  together both pay +10% (gap; ruled 2026-10-21).
+- **Body enhancement** is one item per limb pair, priced once (75,000¥ a point), counting only while the pair is
+  complete (gap).
+- **Unarmed Power**: the cyberhand/foot bonus and bone lacing don't stack; the higher applies.
+- **Trolls get no free Strength points**: every point above the troll base 8 costs .4 Essence (ambiguous).
+- **Secondary wound effects** (cyberware damage) are recorded as reminders and change no rolls; dermal sheathing uses
+  plating's degradation check, only on Deadly wounds, with sealer within 12 hours as its "bonder" (gap; 2026-10-22).
+
+### Shadowtech rules in the system
+
+- **Bioware damage** (ambiguous; Shadowtech p.6; ruled 2026-10-28): only Serious or worse switches bioware off (until
+  healed below Serious); Light and Moderate leave it working. It is an optional world setting, off by default.
+- **Addiction rest is measured in weeks** (gap; Shadowtech p.85–88; ruled 2026-09-26). The rest period equals the
+  Addiction Rating, but the book gives no unit; weeks fits the context best.
+
+---
+
+## Rigger 2
+
+- **The Vehicle List supersedes the core stats** while the module is on (see the system's design ruling 2).
+- **Ambiguous Vehicle List templates**: where a row's template could be several chassis, a per-row choice is recorded
+  in the generator (e.g. the Hughes "Utility" is the utility helicopter).
+- **Folding Bench Seat**: no design load is printed; it uses the standard bench seat's 150 kg (gap; p.143).
+- **Unprinted customization fields** (Secondary Controls, Life Support, Ejection Seats, Sidecars, Tires: some Max,
+  Availability or Street Index cells) are left blank, never invented (gap).
+- **Robots: none of the Vehicle List is marked a robot.** p.67 says a robot's Learning Pool equals its Pilot; the
+  MK-Guyver "Search and Rescue Robot" (Pilot 3) and the Wolfhound print a Learning Pool of 2 for a named task, so both
+  are treated as drones with a printed pool (ambiguous; see [Open questions](#open-questions)).
+
+## Cybertechnology
+
+Rulings on printed conflicts live in the module's `data/rulings.tsv` (ruled 2026-10-20/21) and in each item's notes:
+
+- **Optical Scanning Emitter**: the description page's Cost 2,500¥, Availability 8/2 weeks, Street Index 2; the
+  master table prints those columns swapped (misprint).
+- **Laser Designator**: range 4,000 m, as both tables print; the text's "maximum range 1,000 meters" is treated as
+  the misprint (conflict).
+- **Eye Dataport levels** (gap): Level 1 is .25 Essence / 2,200¥ (DFR 25), then each level adds .05 Essence and
+  doubles the price, to Level 4 at DFR 100.
+- **Tactical Computer Levels 3 and 4** ship with the printed "Estimated" Essence (4.5, 5) and 0¥; the price is
+  CLASSIFIED in the book, so the GM sets price, Availability and Street Index (gap).
+- **Automatic-Medication System**: the row's stray "3P-CC" (an extra column) is its legality; 15,000¥ a refill;
+  Availability and Street Index NA as printed (misprint).
+
+## The Grimoire
+
+Where a spell's entry and the Table of Spells disagree (ruled 2026-10-18):
+
+- **Stun Bolt** keeps the entry's drain, [(F ÷ 2) − 1]S (the table prints D).
+- **Spell Barrier** takes the table's drain, [(F ÷ 2) + 1]M (the entry prints +2M; p.125 says the anti-spell barrier
+  drains less).
+- **Stabilize** is reprinted revised, so it ships as "Stabilize (Grimoire)" beside the core spell.
+
+## Queen Euphoria
+
+- **Vehicles use the SR2 compendium entries** (ruled twice, 2026-08-02 then 2026-08-03). The adventure prints 1st
+  edition vehicles. The first ruling applied core p.283's conversion (armour × 3); the second, which supersedes it,
+  uses the existing SR2 entries for the Nightsky, Americar and PRC-42B Wasp, as every weapon in the module was
+  converted. The Americar keeps the catalogue's 20,000¥ and stats, not the adventure's.
+- **Insect spirit forms** (conflict between the printed stats and common assumptions): armour is Force × 1 and only
+  on True Forms; Immunity to Normal Weapons is not a printed power; Flesh Soldiers fight with Unarmed Combat 3.
+- **Gaps filled and labelled**: the exterior map is original (the book prints no exterior plan); an NPC whose gear the
+  book doesn't list takes the archetype's gear the adventure tells you to use; a petrifying spell's drain and target are
+  modelled on SR2's Control Thoughts (the nearest Manipulation spell in power), resisted with Body, and its notes say
+  so.
+
+## Cyberpirates!
+
+- **The ancestor spirit's attack** rolls Force dice (gap; p.152 names no attack skill): the core water elemental's
+  unarmed Stun attack uses Force too.
+- **Ship rules** stay as reference journals in the book's own terms (Hull, Bulwark, Sonar, Accommodation, Depth); they
+  aren't converted into vehicle stats.
+- **Token sizes** are estimates: the book prints no dimensions.
+
+## Rigger Black Book
+
+- A 1st-edition book, converted with the core book's official conversion (SR2 pp.277–284): armour × 3 (0.5.0).
+- **Bergen (Cargo Module)**: the book prints no Pilot; the cost sits under that column, checked against a photo of
+  p.36.
+
+## Corporate Security Handbook
+
+- **Legality isn't printed** in the catalog, and the items say so rather than guessing.
+- **Tilt-wing Acceleration isn't printed**; the sheet holds the cruise speed of the printed 170/350.
+
+## Paranormal Animals of Europe
+
+Notation the book uses without defining (conventions, in the module's docs/NEEDS-CAPTURE.md): Quickness "N×M" is
+Quickness N with a ×M movement multiplier; Body "N/A" is Body N with Hardened Armor A; an "N/M" attribute uses the
+first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essence means dual-natured.
+
+## Fields of Fire
+
+- The vehicle "B/A" column is Body/Armor (confirmed); firearm ranges follow the FF Weapon Range Table (p.87).
+
+## Street Samurai Catalog
+
+- Unreadable or missing cells were resolved from photos of the printed book (docs/NEEDS-CAPTURE.md lists each); where
+  the book prints nothing (e.g. a riot shield's Impact), nothing is invented.
+
+---
+
+## Open questions
+
+Calls not yet made; until then the software does what's described.
+
+- **Robots in Rigger 2's Vehicle List** (R2 p.67): should the MK-Guyver count as a robot (own Initiative, Reaction
+  2 × Pilot) despite its printed Learning Pool of 2 ≠ Pilot 3? Today it's a drone with a printed pool.
+- **Three system entries with no page in any book on hand**: Subsonic ammunition, and the Launch Weapons and Pilot
+  skills. Today they carry no citation.
+- **Smoke grenades** aren't printed in the core book, the Street Samurai Catalog or Fields of Fire; they cite the
+  rule they implement (core p.89, the Visibility Table).

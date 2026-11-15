@@ -25,6 +25,7 @@ Page numbers (p.123) are the SR2E core rulebook unless another book is named.
 - [[Installing the System and Modules]]
 - [[GM Tools and Settings]]
 - [[Troubleshooting]]
+- [[Rulings]]: every place the books conflict, are ambiguous or say nothing, and what we chose
 
 Found a mistake, or a rule that doesn't match the book? Open an
 [issue](https://github.com/futurekill/sr2e-foundryvtt/issues) with the page number.

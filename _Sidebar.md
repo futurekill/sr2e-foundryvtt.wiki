@@ -18,3 +18,4 @@
 - [[Installing the System and Modules]]
 - [[GM Tools and Settings]]
 - [[Troubleshooting]]
+- [[Rulings]]
