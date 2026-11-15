@@ -261,7 +261,9 @@ do) opens a **deck panel** from the Vehicles tab. One deck = one network.
   its standing order. **Group command** gives several drones (up to the deck's Rating) one order from ONE test at the
   group's lowest Pilot.
 - **BattleTac IVIS**: with the IVIS master unit on the deck and a receiver module in every drone of the group, a group
-  command first rolls the **IVIS Test** (Vehicle Tactics vs TN 5). Put any of its successes on the Comprehension Test;
+  command first rolls the **IVIS Test**: Vehicle Tactics vs TN 5, or a Skill Web default to the Tactics Concentration
+  (TN 6) or Military Theory (TN 8) — the dialog offers only the paths you have (Rigger 2 p.66, Companion p.48). Put any
+  of its successes on the Comprehension Test;
   the rest become the group's shared **IVIS Pool**, drawn on any group drone's own test, refreshed each Combat Turn until
   you **End task** (or give a drone another order, which takes it out of the group). Never on a drone you're jumped into.
 - **In a chase** a network drone has no crew driver: its operator acts for it, on the drone's Pilot unless it's the
@@ -278,8 +280,9 @@ do) opens a **deck panel** from the Vehicles tab. One deck = one network.
 - **Robots** (vehicles with the `robot` design trait) roll their own Initiative: Reaction 2 × Pilot, Learning Pool + 1
   dice (max 4). Any other network drone has no Initiative: it acts in its operator's phases (players can't add one to
   the tracker). A **Learning Pool** (a robot's = its Pilot; printed ones like the MK-Guyver's "2 (for Search & Rescue)"
-  are on the sheet data) adds dice to the vehicle's own Driving Test; a scoped pool needs the "within its scope" tick
-  and the GM can veto it on the card. It refreshes each Combat Turn and each phase the vehicle acts.
+  are on the sheet data) adds dice to the vehicle's own tests; a scoped pool needs the "within its scope" tick and the
+  GM can veto it on the card. A chase roll is applied the moment it's rolled, so there a scoped pool is offered only
+  when the GM rolls it (ask the GM). It refreshes each Combat Turn and each phase the vehicle acts.
 
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.

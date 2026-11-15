@@ -225,7 +225,8 @@ jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67).
 - **Command** a drone: describe the order; the GM rates it (Skill Success Table); the drone rolls its Comprehension
   Test. The successes show as its standing order.
 - **Group command**: tick the drones and give one order. With an IVIS master unit on the deck (and receivers in the
-  drones) you roll the IVIS Test first and split its successes between the test and the group's IVIS Pool.
+  drones) you roll the IVIS Test first (pick Vehicle Tactics, or a Tactics / Military Theory default at a higher TN)
+  and split its successes between the test and the group's IVIS Pool.
 - **Jump in** (jacked in, with a VCR) to drive one drone rigged with your pools; **Return to the captain's chair** to
   leave it. Your other drones become secondaries meanwhile.
 - **Fire a drone's weapon** from its sheet: the primary uses your Gunnery; any other drone rolls its Pilot.
