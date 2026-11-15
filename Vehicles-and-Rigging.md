@@ -291,6 +291,8 @@ A connected network transmits on three **channels** — command (orders), simsen
 (position, damage, indirect fire) — each with a 10-box **Signal Monitor** (Light from 1 box, +1 TN; Moderate from 3,
 +2; Serious from 6, +3; 10 = the carrier is lost). Everything is on the deck panel's **Electronic warfare** section.
 
+![Electronic warfare: the target deck (left) lists the intruder's boxes per channel with Regenerate; the intruder's deck (right) shows the intercepted channels with Read, MIJI and Intercept](images/rc-ew-panels.png)
+
 - **Intercept** another network (Complex Action): your deck's rating in dice vs their deck rating + 3 (+2 for every time
   they've been alerted). Each success intercepts a channel — the ones you name first; the GM picks the rest. An
   **encrypted** network must be broken first: Electronic Warfare + your decryption module vs the encryption rating + 4,

@@ -244,6 +244,8 @@ jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67).
 **Goal:** a rigger listens in on, confuses or jams another rigger's drone network, and the other rigger fights back
 (Rigger 2 pp.68–72). Both need a connected remote-control deck; jamming also needs an ECM suite on a vehicle.
 
+![Electronic warfare: the target deck (left) lists the intruder's boxes per channel with Regenerate; the intruder's deck (right) shows the intercepted channels with Read, MIJI and Intercept](images/rc-ew-panels.png)
+
 **Attack**
 1. Open your deck's panel. Under **Electronic warfare → Other networks** pick their network. If it shows a lock, click
    **Break encryption** first.
