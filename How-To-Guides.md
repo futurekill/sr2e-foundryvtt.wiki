@@ -215,6 +215,8 @@ gets the list's stats and its factory equipment (and any weapon the book include
 **Goal:** a rigger controls several drones through a remote-control deck — commanding them from the captain's chair,
 jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67). Needs the Rigger 2 vehicle ruleset.
 
+![The deck panel: connected, jumped into the Roto-Drone as primary, the Doberman holding a standing order; drones affiliated during a running combat sit out that Turn (Rigger 2 p.64)](images/rc-deck-panel.png)
+
 **Set up**
 1. Give the rigger an RC deck (Rigger 2 module) and link the drones on the **Vehicles** tab.
 2. Open the deck's panel from the Vehicles tab. Pick each drone and click **Subscribe**, then **Affiliate** (a Simple

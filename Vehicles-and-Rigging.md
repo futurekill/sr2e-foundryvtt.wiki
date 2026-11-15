@@ -244,6 +244,8 @@ under control (p.106). The Control Pool (Reaction + 2 per rig level) adds at mos
 Under the Rigger 2 ruleset an **RC deck** (gear or cyberware carrying the `rc-deck` rule — the Rigger 2 module's decks
 do) opens a **deck panel** from the Vehicles tab. One deck = one network.
 
+![The deck panel: connected, jumped into the Roto-Drone as primary, the Doberman holding a standing order; drones affiliated during a running combat sit out that Turn (Rigger 2 p.64)](images/rc-deck-panel.png)
+
 - **Subscribe** up to 2 × the deck's Rating vehicles (editing the list is not an action) and **Affiliate** up to its
   Rating of them (a Simple Action each; a drone affiliated this Combat Turn sits out the rest of the Turn). A vehicle
   needs rigger adaptation and a Pilot Rating, belongs to one network at most, and can't be both affiliated and under a
