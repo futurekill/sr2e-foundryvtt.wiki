@@ -8,6 +8,7 @@ core rulebook's unless noted.
 - [Update vehicles to the Rigger 2 Vehicle List](#update-vehicles-to-the-rigger-2-vehicle-list)
 - [Run a vehicle chase](#run-a-vehicle-chase)
 - [Drive by the Rigger 2 rules](#drive-by-the-rigger-2-rules)
+- [Run a drone network (Rigger 2)](#run-a-drone-network-rigger-2)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
 - [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
@@ -209,6 +210,31 @@ gets the list's stats and its factory equipment (and any weapon the book include
   the Workshop, and a failure adds permanent Stress. Only **Factory engine** (GM) removes it. Engines customized
   before 0.147.0: the GM clicks **Check engine** once.
 - The Whiz Kid example on p.21 prints TN 8, but its rows add up to 7; the system uses the table.
+
+## Run a drone network (Rigger 2)
+**Goal:** a rigger controls several drones through a remote-control deck — commanding them from the captain's chair,
+jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67). Needs the Rigger 2 vehicle ruleset.
+
+**Set up**
+1. Give the rigger an RC deck (Rigger 2 module) and link the drones on the **Vehicles** tab.
+2. Open the deck's panel from the Vehicles tab. Pick each drone and click **Subscribe**, then **Affiliate** (a Simple
+   Action each; at most the deck's Rating at once).
+3. Click **Connect**. Your drones are now in the **captain's chair**.
+
+**Run it**
+- **Command** a drone: describe the order; the GM rates it (Skill Success Table); the drone rolls its Comprehension
+  Test. The successes show as its standing order.
+- **Group command**: tick the drones and give one order. With an IVIS master unit on the deck (and receivers in the
+  drones) you roll the IVIS Test first and split its successes between the test and the group's IVIS Pool.
+- **Jump in** (jacked in, with a VCR) to drive one drone rigged with your pools; **Return to the captain's chair** to
+  leave it. Your other drones become secondaries meanwhile.
+- **Fire a drone's weapon** from its sheet: the primary uses your Gunnery; any other drone rolls its Pilot.
+
+*Tips*
+- In a chase, add the drone without a driver: you act for it.
+- A deck installed in a vehicle can be **Hardwired** to it from the panel.
+- Deleting a connected deck dumps you: resist the Stun and roll Willpower from the card.
+- More in [[Vehicles and Rigging]].
 
 ## Play a rigger by the Rigger 2 rules
 **Goal:** a rigger whose Control Pool, defaulting, decking and Edges and Flaws follow *Rigger 2* (pp.12–19).
