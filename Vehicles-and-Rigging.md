@@ -286,6 +286,32 @@ do) opens a **deck panel** from the Vehicles tab. One deck = one network.
   GM can veto it on the card. A chase roll is applied the moment it's rolled, so there a scoped pool is offered only
   when the GM rolls it (ask the GM). It refreshes each Combat Turn and each phase the vehicle acts.
 
+### Electronic warfare against networks (Rigger 2 p.68–72)
+A connected network transmits on three **channels** — command (orders), simsense (what the drones sense) and system
+(position, damage, indirect fire) — each with a 10-box **Signal Monitor** (Light from 1 box, +1 TN; Moderate from 3,
++2; Serious from 6, +3; 10 = the carrier is lost). Everything is on the deck panel's **Electronic warfare** section.
+
+- **Intercept** another network (Complex Action): your deck's rating in dice vs their deck rating + 3 (+2 for every time
+  they've been alerted). Each success intercepts a channel — the ones you name first; the GM picks the rest. An
+  **encrypted** network must be broken first: Electronic Warfare + your decryption module vs the encryption rating + 4,
+  needing more successes than half their deck rating (failure alerts them).
+- **Read** an intercepted channel (Complex Action): you learn its traffic, but the network rolls to detect you; if it
+  does, it switches frequencies and every intercept of it is lost.
+- **MIJI** (Complex Action, an intercepted channel): **meaconing** (protocol emulation; command or system) throws off the
+  drones' own Driving, Gunnery and IVIS tests; **intrusion** (protocol emulation; any channel) plants a bogus object the
+  drones believe; **jamming** (ECM; any channel) degrades Comprehension and IVIS Tests (command), the rigger's own tests
+  and Initiative through a remotely rigged drone (simsense), or indirect fire (system). You roll your device's Flux vs
+  their deck rating; they get a **Resist** card (their deck's Flux vs your protocol emulation or ECM rating). Your net
+  successes are boxes on the channel. A full command channel cuts the drones off (they keep their last orders); a full
+  simsense channel dumps a rigger jumped into one of its drones.
+- **Defending**: **Regenerate** (ECCM module: its rating vs the intruder's rating + 3; every 2 successes clear one of
+  that intruder's boxes), **Reconnect** a lost carrier (Control Systems vs 4 + the channel's modifier + your damage;
+  needs more successes than filled boxes and at least one clear box), **Block** a bogus object (ECCM vs their protocol
+  emulation, cumulative).
+- Every roll is a card on your own client; the GM's client checks it against these rules and counts it once. Task
+  Pool dice are offered, up to your Electronics. Taking over a channel and the interference contest arrive in a later
+  release.
+
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.
 

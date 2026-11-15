@@ -9,6 +9,7 @@ core rulebook's unless noted.
 - [Run a vehicle chase](#run-a-vehicle-chase)
 - [Drive by the Rigger 2 rules](#drive-by-the-rigger-2-rules)
 - [Run a drone network (Rigger 2)](#run-a-drone-network-rigger-2)
+- [Jam or hack a drone network (Rigger 2)](#jam-or-hack-a-drone-network-rigger-2)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
 - [Set up a fat-bacteria zone](#set-up-a-fat-bacteria-zone)
 - [Run a ritual](#run-a-ritual)
@@ -238,6 +239,26 @@ jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67).
 - A deck installed in a vehicle can be **Hardwired** to it from the panel.
 - Deleting a connected deck dumps you: resist the Stun and roll Willpower from the card.
 - More in [[Vehicles and Rigging]].
+
+## Jam or hack a drone network (Rigger 2)
+**Goal:** a rigger listens in on, confuses or jams another rigger's drone network, and the other rigger fights back
+(Rigger 2 pp.68–72). Both need a connected remote-control deck; jamming also needs an ECM suite on a vehicle.
+
+**Attack**
+1. Open your deck's panel. Under **Electronic warfare → Other networks** pick their network. If it shows a lock, click
+   **Break encryption** first.
+2. Click **Intercept**, tick the channels you want and roll. Each success is one channel; the GM chooses any you
+   didn't name.
+3. **Read** a channel to learn its traffic (they may notice and switch frequencies), or click **MIJI…** and pick an
+   attack and a channel: meaconing, intrusion or jamming. Roll your Flux; the defender gets a Resist card.
+
+**Defend**
+1. Click **Resist** on the card and roll your deck's Flux. The result card shows the boxes.
+2. On your panel, **Regenerate** a channel against one intruder, **Block** a bogus object, and **Reconnect** a lost
+   carrier once at least one box is clear.
+
+**Good to know:** the degradation applies to the tests the book names — your drones' own tests (meaconing), commands
+and IVIS (command jamming), and everything you do while remotely rigged into a jammed drone (simsense jamming).
 
 ## Play a rigger by the Rigger 2 rules
 **Goal:** a rigger whose Control Pool, defaulting, decking and Edges and Flaws follow *Rigger 2* (pp.12–19).
