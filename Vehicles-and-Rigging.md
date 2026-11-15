@@ -309,8 +309,12 @@ A connected network transmits on three **channels** — command (orders), simsen
   needs more successes than filled boxes and at least one clear box), **Block** a bogus object (ECCM vs their protocol
   emulation, cumulative).
 - Every roll is a card on your own client; the GM's client checks it against these rules and counts it once. Task
-  Pool dice are offered, up to your Electronics. Taking over a channel and the interference contest arrive in a later
-  release.
+  Pool dice are offered, up to your Electronics.
+- **Taking over a channel** (p.70): meaconing or intrusion that fills a channel hands it to the intruder. Holding the
+  **command** channel, they command the network's drones from their own deck panel (the drone's Comprehension Test,
+  their skills) while the owner can't; the **system** channel feeds them its data with no detection roll; the
+  **simsense** channel shuts the owner out. It ends when the owner reconnects the carrier, the frequencies switch, or
+  the intruder disconnects. The interference contest (taking a whole network) arrives in a later release.
 
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.
