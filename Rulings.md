@@ -53,6 +53,16 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   spirits.
 - **Contact archetypes** (gap): Arms Dealer, Fence, Decker and the other "custom" contacts are invented for the system
   and say so; they once cited p.41, which is a full-page illustration.
+- **Removed: entries no book prints** (2026-11-15). The **Launch Weapons** and **Pilot** skills and **Subsonic**
+  ammunition came from the system's first scaffold (March 2026; Subsonic's "SR2E p.241" was made up: p.240–241 has
+  silencers and suppressors but no subsonic rounds). Searched: every text-layer book, and all twelve scanned books
+  OCR'd page by page (Rigger 2, Cybertechnology, CSH, VR2.0, Neo-Anarchists, Missions, Cyberpirates, Rigger Black
+  Book, Street Samurai Catalog, Paranormal Animals, Double Exposure, Queen Euphoria). None prints them; "launch
+  weapons" appears only as prose (Cyberpirates p.174). So they're gone: grenade launchers use Firearms and missile /
+  rocket launchers and mortars Gunnery (core p.75), and the vehicle skills are SR2's own (core p.72). **If a book
+  turns up that prints any of them, they come back** — tell us the page.
+- **Mortars use Gunnery** (gap): core p.75 gives Gunnery "heavy weapons … on tripods, vehicle mounts … or fixed
+  emplacements"; a man-portable mortar is fired from its bipod as one.
 - **Learning a spell** (ambiguous; p.132–133; ruled 2026-09-25): "dice from the character's Sorcery and Magical
   Theory Skills" means both, added; the days (Force ÷ successes, at least 1) round up.
 - **An elemental's Spell Defense dice** (ambiguous; p.141): they protect only against spells of the elemental's own
@@ -282,6 +292,9 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
 
 ## Fields of Fire
 
+- **Smoke grenades** are printed on p.48 (Smoke and Smoke (IR)) with their rules on p.85: a grenade's cloud has a
+  10 m radius for 2 minutes in still air. (They were listed as unprinted until 2026-11-15: the table's row just says
+  "Smoke".)
 - The vehicle "B/A" column is Body/Armor (confirmed); firearm ranges follow the FF Weapon Range Table (p.87).
 - **Tracer rounds, the −1 TN per tracer** (p.51; **ambiguous**, 2026-11-15): "cumulative with every third round fired
   (−1 after first three, −2 after six…)" doesn't say over what span. We count the tracers in the burst being fired: a
@@ -309,7 +322,5 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
 
 Calls not yet made; until then the software does what's described.
 
-- **Three system entries with no page in any book on hand**: Subsonic ammunition, and the Launch Weapons and Pilot
-  skills. Today they carry no citation.
-- **Smoke grenades** aren't printed in the core book, the Street Samurai Catalog or Fields of Fire; they cite the
-  rule they implement (core p.89, the Visibility Table).
+_None open right now._
+
