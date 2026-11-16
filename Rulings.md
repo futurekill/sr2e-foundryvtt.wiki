@@ -38,6 +38,21 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   against combat spells (p.98), so a combat spell's Ram is compared with 2 × the Barrier Rating; the Moving Target
   Table (p.108) is worded for shooting, so it isn't applied to spells (the GM's "other TN" covers a ruling).
   Grimoire special spells post a "GM resolves" card.
+- **Treat and Heal drain** (ambiguous and gap; p.155): the Drain Level follows the subject's PHYSICAL Wound Level only
+  (both spells heal physical damage, so a merely stunned subject presents nothing to heal); an uninjured subject
+  counts as Light, since the book gives no drain for one.
+- **Language skills get two +2s** (ambiguous; p.70, p.74; ruled 0.77.0): every language gets the structural +2 of a
+  specialization (a LinguaSoft too, p.248), and one taken at character creation gets a further +2 for a native
+  speaker; its family is 4 below the language, at least 1. The other reading (one +2, family at rating − 2) was
+  weighed and rejected.
+- **An elemental sustaining a spell** (gap; p.142): the Combat Turn in which it takes the spell over is free, then each
+  Combat Turn costs 1 Force (a Force 3 elemental holds it for 3 full Turns).
+- **A re-called elemental** (ambiguous; p.141): calling a vanished elemental back costs 1 service, and starting aid or
+  sustaining again costs another, as every service does.
+- **Fast astral movement** (gap; p.146) is offered to astral projections only: the book gives no fast rate for
+  spirits.
+- **Contact archetypes** (gap): Arms Dealer, Fence, Decker and the other "custom" contacts are invented for the system
+  and say so; they once cited p.41, which is a full-page illustration.
 
 ### Rigger 2 rules in the system
 
@@ -69,6 +84,9 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
     tires negate improved suspension and drive-by-wire on-road and halve them off-road.
 
 **Driving, chases and damage** (ruled 2026-11-12/13):
+
+- **The Whiz Kid example** (misprint; p.21): its Driving Test rows (5 +1 −1 +2 +2 −2) sum to 7, not the printed 8;
+  the rows are followed.
 
 - **R3-1** A driver defaulting on the Driver Points Open Test rolls the default's dice, with no extra penalty (gap).
 - **R3-2** Speeding costs 1 Stress once per Combat Turn spent above the Speed Rating (ambiguous).
@@ -126,6 +144,13 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   (it has no jackpoint of its own); a basic order needs the decker logged on to the frame's host (gap).
 - **Command sets** (ruled 2026-11-06): a complex set's program is created with no test (the book gives it no rating,
   so a test would need an invented TN); its upload is timed like a frame's (gap).
+- **Crashing a construct** adds its highest program rating to the decker's security tally (gap: the book doesn't
+  say).
+- **Cascading IC** (gap; p.51): the table's percentage limits round down.
+- **Penetration** defeats a decker's Shield as well as an icon's (ambiguous; p.104); shield and shift add +2 to the
+  attack's TN, a chaser negates shift and adds +2 against shield, penetration defeats shield and adds +2 against
+  shift (p.50, p.103–104).
+- **An SK's sample pool** (misprint; p.141): "Pool: 9 to 17" for MPCP-8 is 9 to 14 (MPCP + 1D6).
 
 ### Cybertechnology rules in the system
 
@@ -148,6 +173,8 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 - **Trolls get no free Strength points**: every point above the troll base 8 costs .4 Essence (ambiguous).
 - **Secondary wound effects** (cyberware damage) are recorded as reminders and change no rolls; dermal sheathing uses
   plating's degradation check, only on Deadly wounds, with sealer within 12 hours as its "bonder" (gap; 2026-10-22).
+- **Cybermancy's social modifier replaces the cyberware social penalty** (conflict; p.83 vs p.58): a cybermantic
+  character takes p.83's Charisma modifier whatever the cyberSocial setting, never both (none when intimidating).
 
 ### Shadowtech rules in the system
 
@@ -155,6 +182,8 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   healed below Serious); Light and Moderate leave it working. It is an optional world setting, off by default.
 - **Addiction rest is measured in weeks** (gap; Shadowtech p.85–88; ruled 2026-09-26). The rest period equals the
   Addiction Rating, but the book gives no unit; weeks fits the context best.
+- **Hyper and MAO durations** (gap; Shadowtech pp.99–100): the Body Success Test that shortens them prints no TN; it
+  uses SR2's default, 4.
 
 ---
 
@@ -246,6 +275,9 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
   book's ammunition table we read them as per 10 rounds.
 
 ## Street Samurai Catalog
+
+- **Netguns** (gap; p.72): escaping the net is the same test once per turn, its TN falling by 1 for every turn
+  entangled (read as a TN modifier). The astral FAB-NG (Corporate Security Handbook p.103) works the same way.
 
 - Unreadable or missing cells were resolved from photos of the printed book (docs/NEEDS-CAPTURE.md lists each); where
   the book prints nothing (e.g. a riot shield's Impact), nothing is invented.
