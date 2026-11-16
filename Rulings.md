@@ -53,6 +53,12 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   spirits.
 - **Contact archetypes** (gap): Arms Dealer, Fence, Decker and the other "custom" contacts are invented for the system
   and say so; they once cited p.41, which is a full-page illustration.
+- **Learning a spell** (ambiguous; p.132–133; ruled 2026-09-25): "dice from the character's Sorcery and Magical
+  Theory Skills" means both, added; the days (Force ÷ successes, at least 1) round up.
+- **An elemental's Spell Defense dice** (ambiguous; p.141): they protect only against spells of the elemental's own
+  category.
+- **DataSoft price** (gap): the core book prints none ("varies with value of data"); Fields of Fire's Mp × 100¥ is used
+  as a floor, and a price the GM enters wins.
 
 ### Rigger 2 rules in the system
 
@@ -148,8 +154,8 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   say).
 - **Cascading IC** (gap; p.51): the table's percentage limits round down.
 - **Penetration** defeats a decker's Shield as well as an icon's (ambiguous; p.104); shield and shift add +2 to the
-  attack's TN, a chaser negates shift and adds +2 against shield, penetration defeats shield and adds +2 against
-  shift (p.50, p.103–104).
+  attack's TN; a chaser negates shift and adds +2 against shield (+4 in all); penetration defeats shield and adds +2
+  against shift (+4 in all) (p.50, p.103–104; ruled 2026-10-30).
 - **An SK's sample pool** (misprint; p.141): "Pool: 9 to 17" for MPCP-8 is 9 to 14 (MPCP + 1D6).
 
 ### Cybertechnology rules in the system
@@ -161,7 +167,8 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   effects are reminders (gap). **Seizure damage** is 6M Stun, resisted with Body only.
 - **Social TN from Essence loss**: a loss of .5 or less is +0, otherwise half the loss rounded up (1 → +1, 2.4 → +2)
   (gap); applying it is a world setting.
-- **Muscle replacement / augmentation discounts** count only FULL cyberarms and cyberlegs, 20% each (ambiguous).
+- **Muscle replacement / augmentation discounts** count only FULL cyberarms and cyberlegs, 20% each; for muscle
+  augmentation (bioware) the discount comes off its Body Cost (ambiguous; p.57).
 - **Adrenal pump + reaction enhancer reductions add**, floor 0% (a cyberleg and an enhancer give 65% off).
 - **Suprathyroid** is reduced only by major replacements (full cyberarms/legs −15%, cybertorso −20%); its +1s round
   to 0, so one such replacement makes it useless (ambiguous).
@@ -184,6 +191,15 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   Addiction Rating, but the book gives no unit; weeks fits the context best.
 - **Hyper and MAO durations** (gap; Shadowtech pp.99–100): the Body Success Test that shortens them prints no TN; it
   uses SR2's default, 4.
+- **Enhanced Articulation's +1 die** applies to every Active Skill test, Sorcery, Conjuring, Etiquette and
+  Negotiation included (ambiguous; the book says "any Success Test involving an Active Skill"; read as written).
+
+### Shadowrun Companion rules in the system
+
+- **Shapeshifter regeneration** heals Stun as well as Physical damage (conflict; Companion p.37 says "Damage boxes",
+  core p.227 "wounds"; ruled 2026-10-29).
+- **Shifting to animal form removes installed cyberware** automatically (Companion p.38: the body "rejects all
+  cyberware as soon as they shift").
 
 ---
 
@@ -279,8 +295,9 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
 ## Street Samurai Catalog
 
 - **Scramble Breaker HD** has no Levels 8–9: the book prints none, so none are offered (gap).
-- **Netguns** (gap; p.72): escaping the net is the same test once per turn, its TN falling by 1 for every turn
-  entangled (read as a TN modifier). The astral FAB-NG (Corporate Security Handbook p.103) works the same way.
+- **Netguns** (p.72): escaping the net is the same test once per turn, its TN falling by 1 for every turn entangled
+  (ambiguous: read as a TN modifier); the victim must beat twice ALL the attacker's successes (ambiguous: "extra
+  successes"; ruled 2026-10-16). The astral FAB-NG (Corporate Security Handbook p.103) works the same way.
 
 - Unreadable or missing cells were resolved from photos of the printed book (docs/NEEDS-CAPTURE.md lists each); where
   the book prints nothing (e.g. a riot shield's Impact), nothing is invented.
