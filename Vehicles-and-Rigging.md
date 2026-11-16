@@ -199,6 +199,14 @@ until repaired: its bonuses shrink or stop (a destroyed ECM or sensor stops work
 can't fire), the vehicle handles worse or slows down, a tank leaks, a destroyed engine leaves the vehicle coasting to a
 stop until the engine is replaced, and the worst hits crash the vehicle. The **Repair** button lists damaged parts next to the vehicle's own damage. Destroyed parts must be replaced.
 
+### Special vehicle operations (Rigger 2 p.33–36)
+The vehicle sheet's Rigger 2 panel: **Pull / lift** (a Pull Test against the weight over the Load Rating, with its
+speed and Stress side effects), **Arm Test**, **Arm skill** and **Arm melee** for a vehicle with mechanical arms (arm
+Strength = Body × Body + Strength bought up), and **Takeoff / landing** for aircraft (the runway, and the Driving Test at
+base TN 3 / 4 on an unusual surface). Legged vehicles show walk/run speed and stay out of chases; hovercraft refuse
+significant slopes and cap crash damage at Serious; the GM can mark a **Rail vehicle**. Step by step: [How-To
+Guides](How-To-Guides#pull-lift-use-arms-and-fly-rigger-2).
+
 ### Gunnery, missiles and indirect fire (Rigger 2 p.56–61)
 ![The attack dialog's Rigger 2 gunnery section, and a missile's Phase 0 card](images/vehicle-r2-gunnery.png)
 

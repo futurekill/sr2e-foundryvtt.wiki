@@ -8,6 +8,7 @@ core rulebook's unless noted.
 - [Update vehicles to the Rigger 2 Vehicle List](#update-vehicles-to-the-rigger-2-vehicle-list)
 - [Run a vehicle chase](#run-a-vehicle-chase)
 - [Drive by the Rigger 2 rules](#drive-by-the-rigger-2-rules)
+- [Pull, lift, use arms and fly (Rigger 2)](#pull-lift-use-arms-and-fly-rigger-2)
 - [Run a drone network (Rigger 2)](#run-a-drone-network-rigger-2)
 - [Jam or hack a drone network (Rigger 2)](#jam-or-hack-a-drone-network-rigger-2)
 - [Set up a Matrix jackpoint](#set-up-a-matrix-jackpoint)
@@ -211,6 +212,38 @@ gets the list's stats and its factory equipment (and any weapon the book include
   the Workshop, and a failure adds permanent Stress. Only **Factory engine** (GM) removes it. Engines customized
   before 0.147.0: the GM clicks **Check engine** once.
 - The Whiz Kid example on p.21 prints TN 8, but its rows add up to 7; the system uses the table.
+
+## Pull, lift, use arms and fly (Rigger 2)
+**Goal:** *Rigger 2*'s special vehicle operations (pp.33–36) from the vehicle sheet's Rigger 2 panel.
+
+![The Rigger 2 panel of a drone with mechanical arms: its arm Strength, and the Pull / lift, Arm Test, Arm skill and Arm melee buttons](images/vehicle-r2-special-ops.png)
+
+**Pull or lift a load**
+1. **Pull / lift**: enter the weight (and the Load of any other vehicles pulling with it), the conditions, how stuck it
+   is (the GM's +1 to +4), rollers and bracing. Within the Load Rating no test is needed; up to twice it, the vehicle
+   rolls its Body (you can push for Stress dice).
+2. Over the Load Rating it moves at half or a quarter of its Speed and takes Stress every hour or minute, even if the
+   test failed: click **+1 Stress** on the card each time. Over 1.5 × Load it also rolls Body (4) once, or takes 1 Stress.
+
+**Mechanical arms**
+1. **Arm Test** for anything the arm does: the controller's Quickness (a rigger may add Control Pool up to Quickness;
+   a drone on its own uses its Pilot) against the vehicle's Handling; the GM may raise or lower it.
+2. **Arm skill** for a skill used through the arm (defusing a bomb with Demolitions): the skill's TN + 1 per Handling
+   point above 3.
+3. **Arm melee**: the controlling character attacks with the arm's Strength (Body × Body, plus Strength bought for it)
+   through the usual melee dialog, +1 TN per Handling point above 3.
+
+**Fly**
+1. **Takeoff / landing** shows the runway it needs. From an irregular surface, in bad weather or under fire, choose the
+   takeoff or landing test: a Driving Test at TN 3 (takeoff) or 4 (landing) plus the modifiers you tick. A rough
+   surface also opens a 6L damage resistance for the aircraft.
+
+**Good to know**
+- A vehicle on legs walks and runs by the character rules (the sheet shows both speeds) and can't join a chase.
+- A hovercraft's Driving Test refuses a significant slope and shows the hovercraft terrain table; its crash damage
+  never goes past Serious.
+- For a monorail or train, the GM ticks **Rail vehicle**: its Driving Test is speeding up or slowing down to throw off
+  an attacker.
 
 ## Run a drone network (Rigger 2)
 **Goal:** a rigger controls several drones through a remote-control deck — commanding them from the captain's chair,
