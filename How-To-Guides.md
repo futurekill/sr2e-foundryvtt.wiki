@@ -261,6 +261,9 @@ jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67).
    carrier once at least one box is clear.
 
 **Take their whole network (interference, p.72)**
+
+![An interference contest: the target deck (left) shows the intruder's 7 boxes on its system channel; the intruder's deck (right) lists the contest with both sides' boxes and an Interfere button](images/rc-contest-panels.png)
+
 1. With a protocol emulation module and their **system** channel intercepted, click **Interfere** beside MIJI…; roll
    your deck's Flux. They roll a **Resist** card.
 2. The loser of each exchange takes the net successes as boxes on its own system channel. The **Interference contest**

@@ -328,6 +328,8 @@ A connected network transmits on three **channels** — command (orders), simsen
   deleted or (an implant) is uninstalled, its contests are void. Each step is recorded before it's applied, so a
   crash mid-takeover finishes on the next network action.
 
+  ![An interference contest: the target deck (left) shows the intruder's 7 boxes on its system channel; the intruder's deck (right) lists the contest with both sides' boxes and an Interfere button](images/rc-contest-panels.png)
+
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.
 
