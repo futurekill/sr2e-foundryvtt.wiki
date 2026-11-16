@@ -213,9 +213,10 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   (concealed armor, p.127).
 - **Unprinted customization fields** (Secondary Controls, Life Support, Ejection Seats, Sidecars, Tires: some Max,
   Availability or Street Index cells) are left blank, never invented (gap).
-- **Robots: none of the Vehicle List is marked a robot.** p.67 says a robot's Learning Pool equals its Pilot; the
-  MK-Guyver "Search and Rescue Robot" (Pilot 3) and the Wolfhound print a Learning Pool of 2 for a named task, so both
-  are treated as drones with a printed pool (ambiguous; see [Open questions](#open-questions)).
+- **Robots** (ambiguous; p.67): the Vehicle List marks no vehicle a robot, so each is ruled. The **MK-Guyver Search
+  and Rescue Robot is a robot** (ruled 2026-11-15): Reaction 2 × Pilot (6), its own Initiative (Learning Pool + 1 dice),
+  and its printed Learning Pool of 2 for Search & Rescue stands although p.67 says a robot's pool equals its Pilot (3).
+  The Wolfhound, which also prints a scoped pool, stays a drone with a printed pool.
 
 ## Cybertechnology
 
@@ -308,8 +309,6 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
 
 Calls not yet made; until then the software does what's described.
 
-- **Robots in Rigger 2's Vehicle List** (R2 p.67): should the MK-Guyver count as a robot (own Initiative, Reaction
-  2 × Pilot) despite its printed Learning Pool of 2 ≠ Pilot 3? Today it's a drone with a printed pool.
 - **Three system entries with no page in any book on hand**: Subsonic ammunition, and the Launch Weapons and Pilot
   skills. Today they carry no citation.
 - **Smoke grenades** aren't printed in the core book, the Street Samurai Catalog or Fields of Fire; they cite the
