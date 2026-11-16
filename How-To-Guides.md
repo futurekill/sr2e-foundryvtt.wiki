@@ -251,7 +251,8 @@ jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67).
    **Break encryption** first.
 2. Click **Intercept**, tick the channels you want and roll. Each success is one channel; the GM chooses any you
    didn't name.
-3. **Read** a channel to learn its traffic (they may notice and switch frequencies), or click **MIJI…** and pick an
+3. **Read** a channel to learn its traffic — the system channel reports one drone you pick: position, heading,
+   ammunition and damage (they may notice and switch frequencies) — or click **MIJI…** and pick an
    attack and a channel: meaconing, intrusion or jamming. Roll your Flux; the defender gets a Resist card.
 
 **Defend**
