@@ -316,7 +316,17 @@ A connected network transmits on three **channels** — command (orders), simsen
   **command** channel, they command the network's drones from their own deck panel (the drone's Comprehension Test,
   their skills) while the owner can't; the **system** channel feeds them its data with no detection roll; the
   **simsense** channel shuts the owner out. It ends when the owner reconnects the carrier, the frequencies switch, or
-  the intruder disconnects. The interference contest (taking a whole network) arrives in a later release.
+  the intruder disconnects.
+- **Interference: taking a whole network** (p.72). With a protocol emulation module and their **system** channel
+  intercepted, click **Interfere** on your deck panel. It's an opposed test: your deck's Flux vs their deck rating;
+  they resist with their deck's Flux vs your protocol emulation rating. Whoever LOSES takes the net successes as boxes
+  on their OWN system channel. Both panels then show an **Interference contest** row with each side's boxes, and either
+  side may start the next exchange with its own **Interfere**. When one side's system channel reaches 10, or one side
+  disconnects while the other stays, the loser's network belongs to the winner: its drones obey the winner, who starts
+  in the captain's chair; a loser jumped into a drone is dumped. A taken network answers only to its taker (and the GM)
+  until the taker disconnects it. If both sides leave, the contest is withdrawn; if a deck gets a new operator, is
+  deleted or (an implant) is uninstalled, its contests are void. Each step is recorded before it's applied, so a
+  crash mid-takeover finishes on the next network action.
 
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.

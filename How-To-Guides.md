@@ -260,6 +260,14 @@ jumping into one, and running a group with BattleTac IVIS (Rigger 2 pp.62–67).
 2. On your panel, **Regenerate** a channel against one intruder, **Block** a bogus object, and **Reconnect** a lost
    carrier once at least one box is clear.
 
+**Take their whole network (interference, p.72)**
+1. With a protocol emulation module and their **system** channel intercepted, click **Interfere** beside MIJI…; roll
+   your deck's Flux. They roll a **Resist** card.
+2. The loser of each exchange takes the net successes as boxes on its own system channel. The **Interference contest**
+   row on both panels shows the count; either side clicks **Interfere** for the next exchange.
+3. At 10 boxes (or if they disconnect while you stay) their network is yours: their drones obey you, starting from the
+   captain's chair. Disconnect it to give it back.
+
 **Good to know:** the degradation applies to the tests the book names — your drones' own tests (meaconing), commands
 and IVIS (command jamming), and everything you do while remotely rigged into a jammed drone (simsense jamming).
 
