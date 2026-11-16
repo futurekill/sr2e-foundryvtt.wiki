@@ -235,6 +235,15 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
 ## Fields of Fire
 
 - The vehicle "B/A" column is Body/Armor (confirmed); firearm ranges follow the FF Weapon Range Table (p.87).
+- **Tracer rounds, the −1 TN per tracer** (p.51; **ambiguous**, 2026-11-15): "cumulative with every third round fired
+  (−1 after first three, −2 after six…)" doesn't say over what span. We count the tracers in the burst being fired: a
+  10-round burst beyond Short range is −3 for a shooter without a smartgun link.
+- **Tracer rounds, the clip** (p.51; **gap**, 2026-11-15): the book loads a tracer every third round of a clip but
+  doesn't say how the 75¥ price splits between tracers and the ordinary rounds around them. The Tracers item stands
+  for tracer-LOADED rounds, priced per 10 and loaded like any other ammo; every third round fired from it counts as a
+  tracer.
+- **Tracer and EX Explosive prices** (p.51; **gap**): the table prints 75¥ and 100¥ without a unit; like the core
+  book's ammunition table we read them as per 10 rounds.
 
 ## Street Samurai Catalog
 
