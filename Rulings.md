@@ -193,6 +193,8 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 - **Ambiguous Vehicle List templates**: where a row's template could be several chassis, a per-row choice is recorded
   in the generator (e.g. the Hughes "Utility" is the utility helicopter).
 - **Folding Bench Seat**: no design load is printed; it uses the standard bench seat's 150 kg (gap; p.143).
+- **Customization TNs that divide** (gap): where the book prints no rounding, the TN rounds up like its neighbour's
+  (concealed armor, p.127).
 - **Unprinted customization fields** (Secondary Controls, Life Support, Ejection Seats, Sidecars, Tires: some Max,
   Availability or Street Index cells) are left blank, never invented (gap).
 - **Robots: none of the Vehicle List is marked a robot.** p.67 says a robot's Learning Pool equals its Pilot; the
@@ -276,6 +278,7 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
 
 ## Street Samurai Catalog
 
+- **Scramble Breaker HD** has no Levels 8–9: the book prints none, so none are offered (gap).
 - **Netguns** (gap; p.72): escaping the net is the same test once per turn, its TN falling by 1 for every turn
   entangled (read as a TN modifier). The astral FAB-NG (Corporate Security Handbook p.103) works the same way.
 
