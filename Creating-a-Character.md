@@ -30,6 +30,10 @@ walkthrough, plus the Priority Table.
 7. **Resources** (Gear tab): tick **Creation in progress** on the Bio tab first, so
    purchases charge list price. Then drag gear, cyberware, weapons and a lifestyle
    onto the sheet. Each drop opens a Buy dialog (see [[Gear, Buying and Drugs]]).
+   **Vehicles and drones** (p.264): drop one on the character and choose **Buy at creation**
+   (its list price comes out of Resources and is listed under the Resources row, with a ✕ to
+   undo) or **Link only** (someone else's vehicle). A vehicle the book lists as "Restricted"
+   has no price and can only be linked.
 8. **Finish:** you start with two free contacts (drag them from **SR2E Contacts**),
    Karma Pool 1, and a lifestyle.
 9. **Lock it in:** when every budget row is at or under its allotment, untick
