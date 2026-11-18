@@ -24,7 +24,9 @@ walkthrough, plus the Priority Table.
    **Free at creation** so the budget doesn't charge it.
 6. **Magic** (Magic tab): with Magic priority A–C, set your magician type and
    tradition (drag one from **SR2E Traditions**). Buy spells with Force Points.
-   Adepts spend Power Points on adept powers.
+   Adepts spend Power Points on adept powers. Only magicians get Force Points (p.46);
+   an adept is a magician (p.124), so a physical adept gets them too and can bond a
+   weapon focus, the only focus it can use. A character with no magic gets none.
 7. **Resources** (Gear tab): tick **Creation in progress** on the Bio tab first, so
    purchases charge list price. Then drag gear, cyberware, weapons and a lifestyle
    onto the sheet. Each drop opens a Buy dialog (see [[Gear, Buying and Drugs]]).
