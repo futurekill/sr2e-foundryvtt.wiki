@@ -13,7 +13,14 @@ walkthrough, plus the Priority Table.
    p.20) on the Bio tab: A=4 … E=0, grades may repeat, total no more than 10.
 3. **Race:** drag your metatype from the **SR2E Metatypes** compendium onto the
    sheet. Racial modifiers and maximums apply at once. Only Race priority A allows
-   a metahuman.
+   a metahuman. With the Shadowrun Companion module, you can drop a **metavariant**
+   instead (Cyclops, Fomori, Giant, Minotaur, Koborokuru, Menehune, Gnome, Hobgoblin,
+   Ogre, Oni, Satyr, Wakyambi, Dryad, Night One; Companion p.39–44). It takes the base
+   metatype's priority and maximums, with its own modifiers and abilities: the header
+   shows "Troll (Cyclops)" and the variant's notes. A Cyclops has no depth perception
+   (+2 TN on ranged attacks, applied automatically); a Cyclops, Fomori or Giant has no
+   dermal armor. A magical Oni may take Race B with Resources A and Magic C, if the GM
+   allows (p.42). Dropping a core metatype removes the variant.
 4. **Attributes** (Attributes tab): spend Attribute Points on Body, Quickness,
    Strength, Charisma, Intelligence and Willpower. Reaction, Essence and Magic are
    calculated for you.
