@@ -58,6 +58,16 @@ the Bio tab.
 
 ![The nuyen window](images/nuyen-edit.jpg)
 
+## Other creation methods (Shadowrun Companion)
+The creation panel's **Method** offers, besides Standard:
+
+- **Sum-to-10** (p.20): A counts 4, B 3, C 2, D 1, E 0; letters may repeat; the five add up to at most 10.
+- **Point-based** (p.20–21): no letters. Set the GM's **Building Points** (100 by default) and a **nuyen tier**; a
+  magician may trade Force Points (+1 buys 2, −1 sells 2, at most his 30). The panel shows the Building Points spent:
+  metahuman 10, magician 20 (with 30 Force Points), physical adept 15 (no Force Points), 2 per Attribute Point, 1 per
+  Skill Point, the tier (0¥ gives 5 back … 1,000,000¥ costs 30). Tick **Edges/Flaws in BP** if the GM lets Edges cost
+  Building Points and Flaws add them. A shapeshifter uses Standard.
+
 ## Edges & Flaws
 With the Shadowrun Companion module, drag edges and flaws from **SC Edges & Flaws**
 (Companion p.22–35). Set each one's value on its sheet where the book allows several
