@@ -313,6 +313,13 @@ first value; Reaction "N*" / "N**" means 2D6 / 3D6 Initiative dice; "(A)" Essenc
   (ambiguous: read as a TN modifier); the victim must beat twice ALL the attacker's successes (ambiguous: "extra
   successes"; ruled 2026-10-16). The astral FAB-NG (Corporate Security Handbook p.103) works the same way.
 
+- **Selling gear** (p.188): the GM picks, with the *Selling gear* world setting, between refunding what was paid (the
+  table's long-standing house rule, the default) and the book's fence: 30% of the list value, 5% per extra Negotiation
+  success, between 10% and 50% (ruled 2026-11-19).
+
+- **Karma awards** (p.190–191): one-tenth of Total Karma, rounded up, is the Karma Pool (p.191 over p.190's "round in
+  favor of Good Karma"); an award adds the rest to Good Karma (the Award Karma macros used to add the whole award).
+
 - Unreadable or missing cells were resolved from photos of the printed book (docs/NEEDS-CAPTURE.md lists each); where
   the book prints nothing (e.g. a riot shield's Impact), nothing is invented.
 
