@@ -210,6 +210,14 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   core p.227 "wounds"; ruled 2026-10-29).
 - **Shifting to animal form removes installed cyberware** automatically (Companion p.38: the body "rejects all
   cyberware as soon as they shift").
+- **A shapeshifter starts with a Karma Pool of 1** (gap; core p.47 gives the second point to metahumans, and a
+  shapeshifter is not one — Companion p.38; ruled 2026-11-19, it was 2 before). It also gets **no free contacts** at
+  creation (Companion p.38): the creation budget charges 5,000¥ for the first one.
+- **Metavariants keep the base metatype's priority and maximums** (gap; Companion p.39 lists only exceptions to "the
+  standard … racial modifications"; ruled 2026-11-19). Their Hostile reaction and allergies are notes on the sheet,
+  not automated; the Cyclops' +2 TN on ranged attacks is automated.
+- **A shapeshifter's human-form modifiers count as racial** when pricing Improved Physical Attributes (gap; adept
+  powers work only in human form; ruled 2026-11-19).
 
 ---
 
