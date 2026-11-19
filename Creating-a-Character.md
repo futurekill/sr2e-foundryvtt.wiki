@@ -59,8 +59,25 @@ the Bio tab.
 ![The nuyen window](images/nuyen-edit.jpg)
 
 ## Edges & Flaws
-With the Shadowrun Companion module, drag edges and flaws from **SC Edges & Flaws**.
-Their attribute, skill and cost effects apply automatically.
+With the Shadowrun Companion module, drag edges and flaws from **SC Edges & Flaws**
+(Companion p.22–35). Set each one's value on its sheet where the book allows several
+(Allergy −1 to −4, Lightning Reflexes 2, 4 or 6…), and its attribute for Bonus
+Attribute Point or Exceptional Attribute. The creation panel checks them the
+Companion's way:
+
+- Edges and Flaws must add up to **0**.
+- Each value must be one the Edges/Flaws Table allows. Blind, Bio-Rejection and
+  Sensitive System are worth −2 for a magically active character (adepts too).
+- Each is taken once: the attribute Edges once per attribute; Aptitude, Allergy,
+  Phobia and the like once per subject (name it in the notes).
+- A Bonus Attribute Point past the racial maximum costs 2 points (and needs
+  Exceptional Attribute).
+
+What applies automatically: Bonus Attribute Point and Exceptional Attribute;
+**Bonus Skill Point** adds skill points, **Bonus Force Point** 2 Force Points per
+point (magicians only), **Extra Contact** one more free contact; **Lightning
+Reflexes** +1 Reaction per 2 points (riggers too); **Will to Live** one more overflow
+box before death per point. The rest are played at the table.
 
 ## Giving the character to a player
 Set the player as **Owner** (right-click the actor → Ownership), and set them as

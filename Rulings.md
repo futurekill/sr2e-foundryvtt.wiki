@@ -218,6 +218,10 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   not automated; the Cyclops' +2 TN on ranged attacks is automated.
 - **A shapeshifter's human-form modifiers count as racial** when pricing Improved Physical Attributes (gap; adept
   powers work only in human form; ruled 2026-11-19).
+- **Edges and Flaws: Addiction is worth −1 to −4** (conflict; the p.35 table lists components −1/−1/−2, the text says
+  "−1 or −2"; the table wins; ruled 2026-11-19). "Variable" Edges and Flaws take any whole value from 1 to 6 or −1 to
+  −6 (p.23's limits). Each quality is taken once (per attribute or per subject where the book allows more; p.23
+  "cannot be combined").
 
 ---
 
