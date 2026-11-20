@@ -203,6 +203,11 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   uses SR2's default, 4.
 - **Enhanced Articulation's +1 die** applies to every Active Skill test, Sorcery, Conjuring, Etiquette and
   Negotiation included (ambiguous; the book says "any Success Test involving an Active Skill"; read as written).
+- **The Reflex Recorder's die joins a defaulted test too** (ambiguous; Shadowtech p.27; ruled 2026-11-20). The book
+  gives the learned skill "+1 die to all future Success Tests" and sets no minimum rating, so the die is added however
+  the test is rolled (trained, a concentration, or defaulted), but never to a skill a chip supplies. It sits with the
+  other passive dice (Improved Ability, Enhanced Articulation). Not yet on Matrix, electronic warfare, First Aid or
+  spell-learning tests, which don't take those passive dice either (a known gap).
 
 ### Shadowrun Companion rules in the system
 

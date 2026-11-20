@@ -70,6 +70,12 @@ reflex ware.
   seizures, treatment) are GM clicks on the card or the panel; anything recorded by
   mistake can be voided there.
 
+## The Reflex Recorder (Shadowtech p.27)
+Set the skill on the bioware item (**Recorded skill**; for the Concentration size also **Recorded concentration**). Once
+it is set, only the GM can change it (the book's "surgical reprogramming"). The skill then shows a **◉+1** badge, and
+its rolls (weapon attacks, melee defense, vehicle tests, Conjuring and Centering included) get the die. A skill a chip
+supplies never gets it.
+
 ## Cyberware damage and scarring (optional; pp.44–49, 56)
 World setting **Cyberware damage and scarring**. When it's on, a Serious or Deadly
 physical wound whispers the GM one card:
