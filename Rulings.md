@@ -206,8 +206,9 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 - **The Reflex Recorder's die joins a defaulted test too** (ambiguous; Shadowtech p.27; ruled 2026-11-20). The book
   gives the learned skill "+1 die to all future Success Tests" and sets no minimum rating, so the die is added however
   the test is rolled (trained, a concentration, or defaulted), but never to a skill a chip supplies. It sits with the
-  other passive dice (Improved Ability, Enhanced Articulation). Not yet on Matrix, electronic warfare, First Aid or
-  spell-learning tests, which don't take those passive dice either (a known gap).
+  other passive dice (Improved Ability, Enhanced Articulation), which every skill test takes, Matrix (Computer),
+  electronic warfare (its dice limit), First Aid (Biotech) and spell learning included; a skill used as a target
+  number or a pool's cap stays its rating. Spell learning is one test of two skills: the larger of their passive dice.
 
 ### Shadowrun Companion rules in the system
 
