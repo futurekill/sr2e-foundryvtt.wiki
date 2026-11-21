@@ -209,6 +209,12 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   other passive dice (Improved Ability, Enhanced Articulation), which every skill test takes, Matrix (Computer),
   electronic warfare (its dice limit), First Aid (Biotech) and spell learning included; a skill used as a target
   number or a pool's cap stays its rating. Spell learning is one test of two skills: the larger of their passive dice.
+- **The synaptic accelerator beside wired or boosted reflexes** (ambiguous; Shadowtech p.28; ruled 2026-11-20). The
+  book says they are incompatible and "cannot be combined with either to produce greater effects", but not which one
+  works. The system keeps the cyber reflexes: while any wired or boosted reflexes work, the accelerator adds no
+  Initiative dice (the move-by-wire panel says so). A reflex trigger that switches the wired reflexes off lets the
+  accelerator work again. With move-by-wire, Level 1 is still only a warning ("triple cost", Cybertechnology p.57): the
+  GM charges the difference. The chargen app refuses the combination at creation.
 
 ### Shadowrun Companion rules in the system
 
