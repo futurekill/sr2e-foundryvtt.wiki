@@ -283,7 +283,18 @@ The new adept powers (p.34; ruled 2026-11-25, sr2e 0.162.0):
   1 is reported and counts as 1. Its effect (Centering against penalties on skill tests) is not built yet.
 - **Body Control's dice** are added to the Body test on a toxin or drug card. Gas from a weapon is rolled as normal
   damage resistance: the GM adds the dice there (Misc Dice).
-- **Attribute Boost, Missile Parry and Suspended State** are priced and listed; their rolls are made by hand for now.
+- **Attribute Boost and Suspended State** have buttons on the power's chat card (0.163.0). Missile Parry is rolled by
+  hand for now.
+- **An adept's Centering on skill tests** (p.44; ruled 2026-11-25, 0.163.0) is declared in the roll dialog ("Center
+  first"), not automatic: it costs a Free Action, which the system doesn't track. It covers the sheet's skill rolls
+  ("Roll a Skill…" and chipped skills included). Weapon attacks, vehicle tests, First Aid and the other specialised
+  rolls don't offer it: the GM applies Centering by hand there. It reduces the modifiers the system adds (wounds,
+  sustaining, drugs…) and a defaulting penalty; reduction left over is printed for the GM's own situational modifiers,
+  which are part of the TN typed in the dialog and which the system can't tell apart.
+- **Attribute Boost's duration** is counted in Combat Turns (Foundry rounds) from the turn it starts; out of combat,
+  the card's End button ends it. Its "not compatible" rule refuses the boost while working cyberware or bioware, or a
+  spell, raises that attribute.
+- **Suspended State** doesn't slow the healing clock's bleeding: its card gives the factor and the GM applies it.
 - Adept powers on an **NPC** do nothing automatically (NPC stat blocks are printed), as with the core powers.
 
 ## Queen Euphoria

@@ -58,9 +58,12 @@ With the Grimoire or the Corporate Security Handbook module, a physical adept ca
 - **Enhanced Perception** adds dice to Perception Tests. On an Intelligence roll, tick **Perception Test** in the
   dialog to add them.
 - **Body Control** adds dice to the Body test on a toxin or drug card.
-- **Attribute Boost** (choose the attribute on the power) and **Enhanced Centering** (choose the category) are priced
-  in the power points; their rolls, and Missile Parry and Suspended State, are made by hand for now. The power's chat
-  card says which.
+- **Attribute Boost** (choose the attribute on the power): post the power's card and press **Activate**. It lasts as
+  many Combat Turns as successes; when it ends, the card asks for the Drain test.
+- **Suspended State**: the power's card has a button for the Willpower test.
+- **Centering on skill tests**: an initiated adept with the Centering metamagic can tick **Center first** in a skill
+  roll dialog (Athletics and Stealth always; other skills through **Enhanced Centering**, chosen by category).
+- Missile Parry is rolled by hand for now.
 
 ## Foci, quickening, initiation
 - Drag foci from **SR2E Magical Foci**, then bond them. Spell foci add dice.
