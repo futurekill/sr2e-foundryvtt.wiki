@@ -50,6 +50,18 @@ and your library or lodge rating. You can accept a restriction:
 - **Fetish-required**: +1 Force with a reusable fetish, +2 with an expendable one.
   Pick the fetish (a gear item) when you learn; the 🔗 button restocks it.
 
+## Sourcebook adept powers
+
+With the Grimoire or the Corporate Security Handbook module, a physical adept can take their powers:
+
+- **Mystic Armor** adds its level to Impact armor (at most the Magic Rating).
+- **Enhanced Perception** adds dice to Perception Tests. On an Intelligence roll, tick **Perception Test** in the
+  dialog to add them.
+- **Body Control** adds dice to the Body test on a toxin or drug card.
+- **Attribute Boost** (choose the attribute on the power) and **Enhanced Centering** (choose the category) are priced
+  in the power points; their rolls, and Missile Parry and Suspended State, are made by hand for now. The power's chat
+  card says which.
+
 ## Foci, quickening, initiation
 - Drag foci from **SR2E Magical Foci**, then bond them. Spell foci add dice.
 - **Quicken** makes a sustained spell permanent for Karma.

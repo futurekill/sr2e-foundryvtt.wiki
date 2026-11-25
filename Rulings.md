@@ -276,6 +276,16 @@ Where a spell's entry and the Table of Spells disagree (ruled 2026-10-18):
   drains less).
 - **Stabilize** is reprinted revised, so it ships as "Stabilize (Grimoire)" beside the core spell.
 
+The new adept powers (p.34; ruled 2026-11-25, sr2e 0.162.0):
+
+- **Enhanced Centering is one purchase per category.** p.34 prices it "per Skill Category" (1 per Special Skill), so
+  each item covers ONE category or Special Skill, chosen on the power; a second category is a second item. A level above
+  1 is reported and counts as 1. Its effect (Centering against penalties on skill tests) is not built yet.
+- **Body Control's dice** are added to the Body test on a toxin or drug card. Gas from a weapon is rolled as normal
+  damage resistance: the GM adds the dice there (Misc Dice).
+- **Attribute Boost, Missile Parry and Suspended State** are priced and listed; their rolls are made by hand for now.
+- Adept powers on an **NPC** do nothing automatically (NPC stat blocks are printed), as with the core powers.
+
 ## Queen Euphoria
 
 - **Vehicles use the SR2 compendium entries** (ruled twice, 2026-08-02 then 2026-08-03). The adventure prints 1st
@@ -307,6 +317,11 @@ Where a spell's entry and the Table of Spells disagree (ruled 2026-10-18):
 
 - **Legality isn't printed** in the catalog, and the items say so rather than guessing.
 - **Tilt-wing Acceleration isn't printed**; the sheet holds the cruise speed of the printed 170/350.
+- **Enhanced Perception's three tier items are priced together** (p.104; ruled 2026-11-25). The book prices each +1
+  by the bonus against the racial maximum Intelligence; the module ships it as three tier items. The system sums the
+  levels on all of them and prices that total by the table, so it doesn't matter which tier item holds a level. The dice
+  go only to Perception Tests: an Intelligence roll marked "Perception Test", the reflex check, the fat-bacteria search
+  and a chase relocation.
 
 ## Paranormal Animals of Europe
 
