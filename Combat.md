@@ -32,6 +32,12 @@ Click the weapon on the Combat tab.
 - The attack spends ammo. **Reload** reloads from the ammo item the weapon is set
   to use; loaded rounds bring their effects (APDS, gel, explosive, flechette).
 
+- **Range** (p.88): base target number 4 at short, 5 at medium, 6 at long and 9 at extreme (0.163.2 fixed these;
+  they were 4/6/8/10).
+- **Bows, crossbows and thrown weapons** (knives, shuriken) are ranged attacks too (p.87, p.96; thrown weapons since
+  0.164.0): one shot each, no recoil, ranges by Strength (p.88), and the target's **Impact** armor counts against them
+  (guns meet Ballistic). A physical adept with **Missile Parry** can catch them from the damage card.
+
 The target's owner clicks **Resist** on the damage card.
 
 ## Melee

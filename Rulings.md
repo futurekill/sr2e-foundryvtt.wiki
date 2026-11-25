@@ -24,6 +24,12 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ### Core rulebook (SR2, corrected 11th printing)
 
+- **Armor against bows, crossbows and thrown weapons is Impact** (ambiguous; p.87, p.238; ruled with the GM
+  2026-11-25, 0.164.0). The ranged procedure says only "the target's Armor Rating"; the book calls these weapons
+  "Impact Projectile Weapons" (p.238) and melee uses Impact (p.100). Firearms and heavy weapons meet Ballistic.
+- **Thrown weapons are ranged attacks** (p.87, p.96 — the book, not a ruling; fixed in 0.164.0): they used the
+  opposed melee test before. Their ranges are their own Weapon Range Table rows (p.88), not the grenade table.
+
 - **Gear prices: the Street Gear list wins** (conflict; p.254+ vs the rules chapters). The core book prints most gear
   twice and the two disagree (Remington 950: 1,300¥ in the combat chapter, 800¥ in Street Gear; Defiance T-250:
   1,400¥ vs 500¥, both still in the 11th printing). Street Gear is the buying table and the only one with Street
@@ -283,8 +289,12 @@ The new adept powers (p.34; ruled 2026-11-25, sr2e 0.162.0):
   1 is reported and counts as 1. Its effect (Centering against penalties on skill tests) is not built yet.
 - **Body Control's dice** are added to the Body test on a toxin or drug card. Gas from a weapon is rolled as normal
   damage resistance: the GM adds the dice there (Misc Dice).
-- **Attribute Boost and Suspended State** have buttons on the power's chat card (0.163.0). Missile Parry is rolled by
-  hand for now.
+- **Attribute Boost and Suspended State** have buttons on the power's chat card (0.163.0); **Missile Parry** a button on a
+  bow's or a thrown weapon's damage card (0.164.0).
+- **Missile Parry's target number** (0.164.0): 10 − the attack's base range target number from the core table (4/5/6/9,
+  p.88). The Grimoire's own example (long range = 8) follows an older table; the core table wins. A catch needs MORE
+  successes than the attack (ties to the attacker) and closes the attack to Karma. A protector's 3 m (Extended) is the
+  distance between token centres on the attack's scene.
 - **An adept's Centering on skill tests** (p.44; ruled 2026-11-25, 0.163.0) is declared in the roll dialog ("Center
   first"), not automatic: it costs a Free Action, which the system doesn't track. It covers the sheet's skill rolls
   ("Roll a Skill…" and chipped skills included). Weapon attacks, vehicle tests, First Aid and the other specialised

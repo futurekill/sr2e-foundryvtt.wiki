@@ -63,7 +63,9 @@ With the Grimoire or the Corporate Security Handbook module, a physical adept ca
 - **Suspended State**: the power's card has a button for the Willpower test.
 - **Centering on skill tests**: an initiated adept with the Centering metamagic can tick **Center first** in a skill
   roll dialog (Athletics and Stealth always; other skills through **Enhanced Centering**, chosen by category).
-- Missile Parry is rolled by hand for now.
+- **Missile Parry**: a bow's or a thrown weapon's damage card has a **Missile Parry** button. Select the adept's token
+  (the target, or a protector with Extended Missile Parry within 3 m) and press it: Reaction plus Combat Pool dice
+  against 10 − the range target number; more successes than the attacker's catch it.
 
 ## Foci, quickening, initiation
 - Drag foci from **SR2E Magical Foci**, then bond them. Spell foci add dice.
