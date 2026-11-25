@@ -32,6 +32,8 @@ Click the weapon on the Combat tab.
 - The attack spends ammo. **Reload** reloads from the ammo item the weapon is set
   to use; loaded rounds bring their effects (APDS, gel, explosive, flechette).
 
+- **Shots per phase** (p.92, in combat, 0.164.2): a single-shot weapon fires once per Combat Phase; semi-auto and burst
+  fire at most twice. **Reset recoil** starts a fresh phase if the GM needs one.
 - **Range** (p.88): base target number 4 at short, 5 at medium, 6 at long and 9 at extreme (0.163.2 fixed these;
   they were 4/6/8/10).
 - **Bows, crossbows and thrown weapons** (knives, shuriken) are ranged attacks too (p.87, p.96; thrown weapons since
