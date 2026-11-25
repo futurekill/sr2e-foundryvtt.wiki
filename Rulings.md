@@ -67,6 +67,13 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   weapons" appears only as prose (Cyberpirates p.174). So they're gone: grenade launchers use Firearms and missile /
   rocket launchers and mortars Gunnery (core p.75), and the vehicle skills are SR2's own (core p.72). **If a book
   turns up that prints any of them, they come back** — tell us the page.
+- **Removed (2026-11-25, 0.164.3): the H&K VP225, a Combat Knife and a Baseball Bat** from the core weapons. Same
+  search (every text-layer book; the twelve scanned books OCR'd page by page): no book prints them — a "combat knife"
+  and "baseball bats" appear only in prose. A knife for melee is the core **Knife** ((STR)L, p.254). Also from the
+  scaffold: an "Ares Light Fire 75", replaced by the printed **Ares Light Fire 70** (p.278).
+- **Pole Arm damage: the Equipment Table's (STR)S** (conflict: p.254 prints (STR)S, the melee table on p.101 prints
+  (Str + 3)S; ruled 2026-11-25). The Equipment Table is the gear reference the system follows for every weapon stat
+  and price; a GM who prefers p.101 edits the item.
 - **Mortars use Gunnery** (gap): core p.75 gives Gunnery "heavy weapons … on tripods, vehicle mounts … or fixed
   emplacements"; a man-portable mortar is fired from its bipod as one.
 - **Learning a spell** (ambiguous; p.132–133; ruled 2026-09-25): "dice from the character's Sorcery and Magical
