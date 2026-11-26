@@ -293,7 +293,8 @@ The new adept powers (p.34; ruled 2026-11-25, sr2e 0.162.0):
 
 - **Enhanced Centering is one purchase per category.** p.34 prices it "per Skill Category" (1 per Special Skill), so
   each item covers ONE category or Special Skill, chosen on the power; a second category is a second item. A level above
-  1 is reported and counts as 1. Its effect (Centering against penalties on skill tests) is not built yet.
+  1 is reported and counts as 1. Its effect is Centering against penalties on that category's tests (0.163.0; weapon
+  attacks 0.165.0).
 - **Body Control's dice** are added to the Body test on a toxin or drug card. Gas from a weapon is rolled as normal
   damage resistance: the GM adds the dice there (Misc Dice).
 - **Attribute Boost and Suspended State** have buttons on the power's chat card (0.163.0); **Missile Parry** a button on a
@@ -304,10 +305,15 @@ The new adept powers (p.34; ruled 2026-11-25, sr2e 0.162.0):
   distance between token centres on the attack's scene.
 - **An adept's Centering on skill tests** (p.44; ruled 2026-11-25, 0.163.0) is declared in the roll dialog ("Center
   first"), not automatic: it costs a Free Action, which the system doesn't track. It covers the sheet's skill rolls
-  ("Roll a Skill…" and chipped skills included). Weapon attacks, vehicle tests, First Aid and the other specialised
-  rolls don't offer it: the GM applies Centering by hand there. It reduces the modifiers the system adds (wounds,
+  ("Roll a Skill…" and chipped skills included) and, since 0.165.0, weapon attacks. Vehicle tests, First Aid and the
+  other specialised rolls don't offer it: the GM applies Centering by hand there. It reduces the modifiers the system adds (wounds,
   sustaining, drugs…) and a defaulting penalty; reduction left over is printed for the GM's own situational modifiers,
   which are part of the TN typed in the dialog and which the system can't tell apart.
+- **Centering on a weapon attack** (p.44; ruled 2026-11-25, 0.165.0): "it does not reduce the actual target number
+  itself". The range bracket SETS the base target number (core p.88: 4/5/6/9), so range is never reduced; every other
+  positive modifier is a penalty and is: recoil, visibility, cover, movement, a called shot, multiple targets,
+  defaulting, a damaged weapon, an accessory's penalty, the character's own modifiers. A bonus (aim, a smartlink, a
+  laser sight) doesn't offset a penalty first. Friends in melee (p.101) is ONE modifier: only its net is a penalty.
 - **Attribute Boost's duration** is counted in Combat Turns (Foundry rounds) from the turn it starts; out of combat,
   the card's End button ends it. Its "not compatible" rule refuses the boost while working cyberware or bioware, or a
   spell, raises that attribute.

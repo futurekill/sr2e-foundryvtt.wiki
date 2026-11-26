@@ -63,6 +63,9 @@ With the Grimoire or the Corporate Security Handbook module, a physical adept ca
 - **Suspended State**: the power's card has a button for the Willpower test.
 - **Centering on skill tests**: an initiated adept with the Centering metamagic can tick **Center first** in a skill
   roll dialog (Athletics and Stealth always; other skills through **Enhanced Centering**, chosen by category).
+- **Centering on weapon attacks** (0.165.0): the attack dialog's **Tactics** tab has **Center first**. It lowers the
+  attack's penalties (recoil, visibility, cover, a called shot, wounds…), never the range's base target number. Weapon
+  skills are Combat Skills: the adept needs **Enhanced Centering (Combat)**.
 - **Missile Parry**: a bow's or a thrown weapon's damage card has a **Missile Parry** button. Select the adept's token
   (the target, or a protector with Extended Missile Parry within 3 m) and press it: Reaction plus Combat Pool dice
   against 10 − the range target number; more successes than the attacker's catch it.
