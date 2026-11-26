@@ -91,7 +91,16 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   takes the heavy weapons that fire from a mount (MMG, HMG, Panther Assault Cannon, Missile/Rocket Launcher); the
   missiles and rockets are the launcher's ammunition (cargo), and the under-barrel grenade launcher is an accessory. A
   firmpoint takes "any firearm smaller than a heavy weapon", the Ingram Valiant LMG included (a Firearms weapon in the
-  core book). The p.253 Vehicle Weapons (Autocannon, Launcher, Water Cannon) aren't in the catalog yet.
+  core book).
+- **The core Vehicle Weapons** (p.253, p.265; ruled 2026-11-26, 0.167.0): the Autocannon, the Launcher (shipped as
+  "Vehicle Launcher") and the Water Cannon are the "special weapons designed for vehicles" a hardpoint accepts
+  (p.251). Being designed for vehicles they need no adaptation, so a mount does not double their price. The core book
+  prints no range, weight or concealability for them: ranges and weights come from Fields of Fire p.110, which types
+  the Autocannon "Cannon" (Assault Cannon ranges) and the Water Cannon "Shotgun" (Shotgun ranges); the Launcher uses the
+  Missile Launcher ranges (p.253: "the same missiles as a shoulder-fired launcher"). Where Fields of Fire disagrees with
+  the core book on firing mode (it lists the Autocannon SA), the core book wins: "Single-shot firing only". The Water
+  Cannon's "no recoil penalty" is recoil compensation 10 (its burst is always 10 shots); its knockdown Strength Test
+  (TN 5) is not automated.
 
 ### Rigger 2 rules in the system
 
