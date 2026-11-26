@@ -104,6 +104,18 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ### Rigger 2 rules in the system
 
+- **Weapons on Rigger 2 mounts** (R2 p.131–135; ruled 2026-11-26, 0.169.0):
+  - A fixed **hardpoint** takes a small arm too. The book says what must go on hardpoints and what can go on
+    firmpoints; it never refuses a small arm on a hardpoint.
+  - **Pistols and shotguns** don't go in turrets: the Weapon Values Table gives them no value. Tasers count as pistols.
+  - **Remote mini, small and medium turrets** (HOUSE RULING): the book prints only the micro's Weapon Value (1); they
+    take the plain turrets' values (2, 3, 6).
+  - **No doubled price under Rigger 2**: core p.251 doubles a weapon's cost for adapting it to a mount; Rigger 2 p.131
+    prices the same adaptation as a Firearm Conversion Kit. A Rigger 2 design pays the kit, never both. Weapons built
+    for vehicles need neither.
+  - The R2 **Man-Portable Missile Launcher** is a personal heavy weapon: it needs the Heavy kit (p.131: "from pistols to
+    man-portable heavy weapons"); Weapon Value 2 (AVM/AVR launcher).
+
 - **A design can't end below 0** (R2 p.115–117; ruled 2026-11-26, 0.168.0): the book prices raising Speed,
   Acceleration, Load and Cargo up to the power plant's or chassis' maximum, and the Workshop also lets you set them
   below the table's start. The book prints no lower limit; a vehicle with a negative rating is impossible, so Speed,
