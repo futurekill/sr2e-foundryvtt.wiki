@@ -83,6 +83,16 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 - **DataSoft price** (gap): the core book prints none ("varies with value of data"); Fields of Fire's Mp × 100¥ is used
   as a floor, and a price the GM enters wins.
 
+- **Vehicle weapon mounts** (p.251–253; ruled 2026-11-26, 0.166.0, used by the chargen app's Garage): a
+  description that says a vehicle "can mount" or "can carry up to" N points, or "one or two", allows up to N
+  (optional); "has" / "carries" N means it comes with N. Only the Harley Scorpion prints a price per point (1,000¥ per
+  firmpoint); every other vehicle's points are in its list price. The Hughes WK-2 Stallion's "armed (two hardpoints,
+  two firmpoints) military variants" are a different vehicle: the Stallion the catalog sells has none. A hardpoint
+  takes the heavy weapons that fire from a mount (MMG, HMG, Panther Assault Cannon, Missile/Rocket Launcher); the
+  missiles and rockets are the launcher's ammunition (cargo), and the under-barrel grenade launcher is an accessory. A
+  firmpoint takes "any firearm smaller than a heavy weapon", the Ingram Valiant LMG included (a Firearms weapon in the
+  core book). The p.253 Vehicle Weapons (Autocannon, Launcher, Water Cannon) aren't in the catalog yet.
+
 ### Rigger 2 rules in the system
 
 **Vehicle design** (ruled 2026-11-07):
