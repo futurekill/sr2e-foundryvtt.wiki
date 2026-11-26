@@ -104,6 +104,11 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ### Rigger 2 rules in the system
 
+- **A design can't end below 0** (R2 p.115–117; ruled 2026-11-26, 0.168.0): the book prices raising Speed,
+  Acceleration, Load and Cargo up to the power plant's or chassis' maximum, and the Workshop also lets you set them
+  below the table's start. The book prints no lower limit; a vehicle with a negative rating is impossible, so Speed,
+  Acceleration, Load and Cargo may not end below 0.
+
 **Vehicle design** (ruled 2026-11-07):
 
 1. **Acceleration Increase costs 2 Design Points per +1** (misprint; p.113, p.115). The option entry and Rich's
