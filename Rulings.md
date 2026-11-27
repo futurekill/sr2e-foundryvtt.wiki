@@ -45,6 +45,16 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
     bonus stays as it is.
   - **Combat Pool bonus**: an NPC field `combatPoolBonus` adds dice to the Combat Pool, for a bonus baked into a stat
     block (an adept's Combat Sense on an NPC made from an archetype). It is 0 for every existing NPC.
+- **NPC Threat Ratings in play** (core p.187; ruled 2026-11-27, 0.172.0):
+  - **Opt-in per NPC** (p.187 "If using Threat Ratings"): the sheet's "Roll Threat dice" box. Off by default, because
+    the schema's default Threat Rating is 1 and an old default can't be told from a deliberate 1.
+  - **Every test, every time** (p.187 "any tests" and "always available and need not refresh"): the Threat dice go on
+    every test the NPC rolls, in and out of combat — the same reading the system uses for robots. The phrase "available
+    for multiple tests within a Combat Phase" is read as "not used up", not as one shared allotment per phase.
+  - **Full Defense** (gap): p.103 trades the Combat Pool on the defender's own Attack Success Test for the clean miss.
+    A Threat-dice NPC pays the same price with its Threat dice: that test is rolled without them, and the Threat
+    successes on its resistance test count toward the clean miss. The same holds in astral combat.
+  - Not added to Initiative (p.187). No Karma Pool for NPCs, so Karma dice are unaffected.
 - **NPC and critter Essence has no upper limit** (gap; p.217). Critters print values like 2D6 or 8, and Essence
   Drain's cap is per creature type, so nothing caps an NPC's Essence; the GM decides.
 - **Spell modifiers** (re-read, 2026-10-24). A whole-book search for what else modifies a Spell Success Test found:

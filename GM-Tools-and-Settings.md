@@ -18,6 +18,21 @@ More in [docs/MACROS.md](https://github.com/futurekill/sr2e-foundryvtt/blob/main
 ## Token controls
 - **Sunrise / Sunset**: sends every summoned or placed nature spirit away (p.139); spare ones in the sidebar stay.
 
+## NPC Threat Ratings (core p.187)
+On an NPC sheet, tick **Roll Threat dice** beside Threat Rating to run that NPC by the Threat Rating rule:
+- It adds its Threat Rating in dice to **every** test it rolls: skills, attacks, defence, damage and Drain
+  resistance, spells. The dice show as their own "Threat" run on the card. They are never spent and never refresh.
+- It uses **no standard Dice Pools**: its Combat, Astral and Magic Pools are 0 and no dialog offers them. The sheet's
+  Combat Pool line reads "not used — Threat Rating N".
+- Threat successes count as **Combat Pool successes for a clean miss** (p.91), and as Astral Pool successes in astral
+  combat.
+- **Full Defense** is still offered in melee and astral combat. The NPC then rolls its own defence test without its
+  Threat dice (see Rulings).
+- Threat dice are **not** added to Initiative.
+
+The box is off for every NPC until you tick it, so existing NPCs roll as before. A Threat Rating of 0 with the box
+ticked is the same as off. The chargen app's NPC builder exports NPCs with the box ticked when they have a Threat Rating.
+
 ## World settings (Game Settings → Configure Settings → Shadowrun 2nd Edition)
 | Setting | What it does |
 |---|---|
