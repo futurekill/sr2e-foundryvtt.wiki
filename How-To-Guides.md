@@ -3,6 +3,7 @@
 Step-by-step walkthroughs for features that take a few steps. Page numbers are the
 core rulebook's unless noted.
 
+- [Treat a wounded runner](#treat-a-wounded-runner)
 - [Design a custom vehicle](#design-a-custom-vehicle)
 - [Customize a vehicle](#customize-a-vehicle)
 - [Update vehicles to the Rigger 2 Vehicle List](#update-vehicles-to-the-rigger-2-vehicle-list)
@@ -18,6 +19,52 @@ core rulebook's unless noted.
 - [Track a character's addiction](#track-a-characters-addiction)
 - [Write a program (VR2.0)](#write-a-program-vr20)
 - [Hit several IC with an Area attack (VR2.0)](#hit-several-ic-with-an-area-attack-vr20)
+
+---
+
+## Treat a wounded runner
+**Goal:** a character with **Biotech** (or a medkit) gives First Aid to another player's runner — or any wounded
+character on the scene (p.115).
+
+![Treat: pick the patient, roll Biotech, Apply on the card, and the wound drops a level](images/treat-flow.gif)
+
+![The sheet: Recover is your own healing; Treat… treats someone else; Ask for treatment posts a card](images/treat-buttons.jpg)
+
+**The medic**
+1. On your sheet, under the Condition Monitor, click **Treat…**. (Or click **Treat** on a patient's *needs
+   treatment* card in chat.)
+2. **Pick the patient.** Everyone on the scene with Physical damage is listed, with their wound — no targeting
+   needed. Notes under the list say if first aid was already given, if the wound is over an hour old, or if the
+   patient is already healing.
+3. Set the **conditions** and the **medkit** (your own medkits are offered; without one the TN is +4). With no
+   Biotech, a medkit lets you roll its expert system's **3 dice**. Click **Treat**: your Biotech test is rolled.
+4. Spend **Karma** on the test now if you want to, then click **Apply** on the treatment card. The GM's client heals
+   the patient: you don't need to own their character.
+
+![The treatment dialog](images/treat-dialog.jpg)
+
+![The card before and after Apply](images/treat-applied.jpg)
+
+**A dying patient (Deadly wound)**
+- First aid can only **stabilize** (stop the box every 10 minutes). If the test fails, the patient gets a natural
+  Body test against 10.
+- After a failed attempt, only **professional help** may try again: a medic with a higher Biotech, or the GM ticks
+  **Better equipped** (a hospital, a DocWagon™ crew).
+- A **trauma patch** in your gear gives the patient another Body test (TN 4 + dermal armor + blood filter).
+
+**The patient**
+- **Ask for treatment** posts a card with a **Treat** button for anyone with Biotech or a medkit.
+- **Recover** is *your own* healing: natural Body tests to heal a stage, with a doctor or clinic if one is involved.
+  A runner's Biotech is not a doctor (p.113).
+
+**Good to know**
+- First aid helps a set of injuries once, within the first hour, one level at most. Tick **These are new
+  injuries** when the GM agrees it's a new set.
+- If the wound changes between the roll and **Apply** (more damage, or another medic got there first), the card
+  says **Refused** and nothing changes; spent Karma is not refunded. A medkit or patch it used is given back.
+- A medkit's supplies can run out (a 1 on 1D6 after a treatment). Its item sheet shows **Supplies: used up** with
+  **Restock**, which uses one **Medkit Supplies** (50¥).
+- With the healing clock on, the wound drops a level when the treatment time has passed.
 
 ---
 

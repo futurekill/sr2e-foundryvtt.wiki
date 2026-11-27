@@ -41,13 +41,14 @@ new Combat Turn re-rolls everyone (p.100–101).
   successes (p.112). Wounds land on the condition monitor and show as token
   markers.
 - The + and − buttons on the condition monitors adjust damage by hand.
-- **Healing** (p.112–115): **Recover Stun** (rest), **Heal Physical** and **First
-  Aid** (Biotech) are on the sheet.
-  - **Heal Physical** heals one Damage Level and tells you how long it takes. Without a
+- **Healing** (p.112–115): **Recover Stun** (rest), **Recover** (your own Physical healing) and **Treat…** (First
+  Aid on someone else, with your Biotech) are on the sheet. See [Treat a wounded runner](How-To-Guides#treat-a-wounded-runner).
+  - **Recover** heals one Damage Level of *your own* wound and tells you how long it takes. Without a
     doctor, a natural Body test first decides whether the wound can heal on its own. A
-    Deadly wound always needs a doctor. Tick **A doctor is involved** to use the Doctoring
-    Table.
-  - **First Aid** lowers a wound by one level at most. On a Deadly wound it can only
+    Deadly wound always needs a doctor. Tick **A doctor or clinic is involved** to use the Doctoring
+    Table — a professional, not a runner's Biotech (p.113).
+  - **Treat…** is First Aid: the medic rolls Biotech, then **Apply** on the card; the GM's client heals the patient,
+    so you can treat another player's runner. It lowers a wound by one level at most; on a Deadly wound it can only
     stabilize the patient.
   - A magician treated without the +2, or healed of a Deadly wound, checks for Magic loss.
   - **Treat** and **Heal** (p.155) heal overflow first, and each casting's card applies once.

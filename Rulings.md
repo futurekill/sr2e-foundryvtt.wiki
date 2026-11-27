@@ -45,6 +45,18 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
     bonus stays as it is.
   - **Combat Pool bonus**: an NPC field `combatPoolBonus` adds dice to the Combat Pool, for a bonus baked into a stat
     block (an adept's Combat Sense on an NPC made from an archetype). It is 0 for every existing NPC.
+- **Treating the wounded** (core p.113, p.115, p.250; ruled 2026-11-27 with the user, 0.173.0):
+  - **A runner's Biotech is not a "doctor"** (RAW p.113: "a real medical degree, not just Biotech Skill"). Biotech is
+    First Aid and continuous care for organ damage; the Doctoring Table needs a professional.
+  - **A medkit for an untrained user** (gap): p.250 says the kit's expert system (Biotech 3) "will advise the user".
+    A character with no Biotech who uses a medkit rolls its **3 dice** with no defaulting penalty.
+  - **Professional help** (p.115: "better equipped … or with a better Biotech Skill Rating"): after a failed
+    stabilization, another attempt needs a higher Biotech than every earlier attempt's, or the GM's "better
+    equipped". A failed trauma patch never counts as a medic's attempt.
+  - **Karma before Apply**: the medic may reroll or buy successes, then applies; after Apply the test is closed. A
+    treatment refused because the wound changed in between refunds its medkit/patch but not the Karma.
+  - **The golden hour** (with the healing clock): a wound over an hour old is refused; one with a newer injury inside
+    the hour only with the GM's "new injuries" ruling.
 - **NPC Threat Ratings in play** (core p.187; ruled 2026-11-27, 0.172.0):
   - **Opt-in per NPC** (p.187 "If using Threat Ratings"): the sheet's "Roll Threat dice" box. Off by default, because
     the schema's default Threat Rating is 1 and an old default can't be told from a deliberate 1.
