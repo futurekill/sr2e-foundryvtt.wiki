@@ -37,6 +37,14 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 - **Karma Pool share of an award rounds up** (conflict; p.190 vs p.191). p.190 says to round "in favor of Good
   Karma"; the Karma Pool's own section (p.191) says the Pool gets one-tenth "(round up)". The Pool's own section is
   followed: an award of 5 is 4 Good Karma and 1 Pool.
+- **NPC experience and Threat Rating helpers** (core p.187, p.68; ruled 2026-11-27, 0.171.0; used by the chargen app's
+  NPC builder):
+  - **Rounding** (gap): p.187's "+10 percent" per two years prints no rounding. Each value is rounded to the nearest
+    whole number, halves up — p.68's "Taking the Time" rounds fractions to the nearest whole unit.
+  - **Which value grows**: the NPC's own value (an attribute's base, a skill's rating, nuyen); a cyberware or effect
+    bonus stays as it is.
+  - **Combat Pool bonus**: an NPC field `combatPoolBonus` adds dice to the Combat Pool, for a bonus baked into a stat
+    block (an adept's Combat Sense on an NPC made from an archetype). It is 0 for every existing NPC.
 - **NPC and critter Essence has no upper limit** (gap; p.217). Critters print values like 2D6 or 8, and Essence
   Drain's cap is per creature type, so nothing caps an NPC's Essence; the GM decides.
 - **Spell modifiers** (re-read, 2026-10-24). A whole-book search for what else modifies a Spell Success Test found:
