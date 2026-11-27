@@ -20,6 +20,10 @@ More in [docs/MACROS.md](https://github.com/futurekill/sr2e-foundryvtt/blob/main
 
 ## NPC Threat Ratings (core p.187)
 On an NPC sheet, tick **Roll Threat dice** beside Threat Rating to run that NPC by the Threat Rating rule:
+
+![An NPC sheet with Threat Rating 3 and Roll Threat dice ticked](images/npc-threat-dice.jpg)
+
+
 - It adds its Threat Rating in dice to **every** test it rolls: skills, attacks, defence, damage and Drain
   resistance, spells. The dice show as their own "Threat" run on the card. They are never spent and never refresh.
 - It uses **no standard Dice Pools**: its Combat, Astral and Magic Pools are 0 and no dialog offers them. The sheet's
