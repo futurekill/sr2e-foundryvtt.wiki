@@ -338,6 +338,47 @@ A connected network transmits on three **channels** — command (orders), simsen
 
   ![An interference contest: the target deck (left) shows the intruder's 7 boxes on its system channel; the intruder's deck (right) lists the contest with both sides' boxes and an Interfere button](images/rc-contest-panels.png)
 
+### The security rigger (Rigger 2 p.77–80)
+A **security system (CCSS)** is an item (type *CCSS*) on whoever holds the site: Technical Rating, Vigilance Code
+(Blue/Green/Amber/Red = 1/2/3/4 successes per access step), encryption (Amber and Red always), its radio decryption
+rating, the deck rating that limits drone commands, and its **components** (rooms, corridor sections, device groups,
+with their size and devices). It is its own remote-control deck: open it from the item to get the deck panel. It is
+hardwired, so no Signal Interception or MIJI reaches it.
+
+![A security system's deck panel: the rigger assuming the body, the components it can jump into](images/ccss-panel.jpg)
+
+**The security rigger**
+- Connect to the CCSS like any deck. **Assuming the body** (the whole system), you have the **Karma Pool only**; jump
+  into a drone, or **Control a Room** (a room under 100 m², a corridor under 25 m, or a device group — Complex
+  Action) and your pools return (p.78).
+- The GM's **Perception Test** button rolls your Intelligence secretly against the Rigger Perception Tests Table
+  (door 5, attempted tampering 3, successful tampering 3 × successes, device destroyed 4, carefully deactivated 6;
+  −2 on alert); a triggered alarm needs no test.
+
+**Breaking in (the intruder)** — your remote-control deck's panel lists every security system with its next step:
+1. **Find a hardwire access point**: the GM's narration. At an open slave port the GM ticks **Slave port** (no tap).
+2. **Tap into a dataline**: dataline tap rating + Electronics (+ Task Pool) vs the Technical Rating.
+3. **Defeat encryption** (encrypted systems): decryption module + Intelligence (+ Task Pool). A failure puts the
+   system **on alert**.
+4. **Adjust to system protocols**: only once the GM ticks **Protocols known**; protocol emulation module +
+   Intelligence (+ Task Pool). A failure puts the system on alert.
+5. **Rigger combat**: **Engage**. If nobody is jacked in, the system is yours at once.
+
+Each step needs as many successes as the Vigilance Code.
+
+![An intruder's deck panel: the next access step and the GM's marks](images/ccss-access.jpg)
+
+**Rigger combat (p.80)** — the system rolls both riggers' Initiative; each acts at their score and every ten phases
+lower. **Attack** is opposed Willpower Tests (against the other's Willpower). The side with more successes deals
+(Willpower)L Stun, +1 level per 2 net successes, and the loser **Resists** with Body. An intruding rigger, and a
+security rigger assuming the body, have the Karma Pool only (p.78). Passing out, or **Disengaging** (Free Action),
+hands the system to the other side.
+
+**A decker** (Matrix tab → **Rigged system**): a cyberdeck with a rigger protocol emulation module, the software
+confirmed by the GM; steps 1–3 only; in combat no Matrix programs, +2 TN on all tests, Initiative −2 and no Response
+Increase dice, a Control Pool of half the emulation module (rounded up) each Combat Turn, damage as non-lethal black IC
+(Body; Hardening lowers the Power).
+
 ### Edges and Flaws that matter to riggers (p.14–16)
 These work under either ruleset: having the quality is the opt-in. The quality sheet shows which rule it carries.
 

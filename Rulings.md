@@ -318,6 +318,20 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ## Rigger 2
 
+- **The security rigger** (R2 p.77–80; ruled 2026-11-27):
+  - **Access steps in order** (p.80): tap (skipped at an open slave port, the GM's mark), decrypt (only an encrypted
+    system; Amber/Red are always encrypted per the Vigilance table), protocols (only once the GM marks them known). A
+    failed TAP has no stated consequence, so none is applied; a failed decrypt or protocol test puts the system on alert.
+  - **Opposed Willpower Tests** in rigger combat use the opponent's Willpower as the TN (the core book's opposed-test
+    rule); a tie deals nothing.
+  - **Initiative**: rigger combat keeps its own order (both riggers' rigged Initiative, every tenth phase as
+    standard; a tie acts the defender first). A used-up Combat Turn re-rolls on the next attack.
+  - **A decker's software** (p.80: "the software to run it"): no program item exists for it, so the GM confirms it's
+    running (a mark per system) before the decker's access steps and combat.
+  - **A decker's Control Pool** (⌈emulation ÷ 2⌉) is kept on the combat record per Combat Turn (a decker's sheet has
+    none); it can be added to the Willpower and the Body test.
+  - **The CCSS's own radio decryption** is equipment shown on the system for the security rigger's standard radio
+    tests (core p.184); nothing automates radio traffic.
 - **The Vehicle List supersedes the core stats** while the module is on (see the system's design ruling 2).
 - **Ambiguous Vehicle List templates**: where a row's template could be several chassis, a per-row choice is recorded
   in the generator (e.g. the Hughes "Utility" is the utility helicopter).
