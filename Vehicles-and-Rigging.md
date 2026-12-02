@@ -225,6 +225,13 @@ Each rule has its own **Game Settings → Rigger 2: …** switch.
 - **MIJI on several channels** (p.90): with two or three channels intercepted, the MIJI dialog offers them together —
   one test, +3 per extra channel, the result on each.
 - **Hot mike jamming** (p.90): a deck with no ECM suite can still jam a network, at +2.
+- **Partial MIJI** (p.90): when another network's deck is out of your range but some of its drones are in range, you
+  can still intercept it and run meaconing, intrusion, jamming or interference against those drones only. The owner
+  sees each partial operation on the deck panel with Regenerate and Reconnect; a drone that leaves your range is free.
+- **Extended-range missiles** (p.89): a guided missile fired at a chase target more than 2 km away joins the chase as
+  its own vehicle (the GM runs it): it closes on its target and rams it, and the Ram is the hit. Its speed is fixed
+  (1,000 m per Turn, 5,000 against aircraft); it can Ram once the distance left is within what it can still move that
+  Turn. Breaking the lock works on any Turn of its flight.
 - **Barrage jamming** (p.90): with the vehicle's ECM on, **Barrage jamming…** in the Sensors window jams every channel
   of the networks you choose at once (no interception): 1 box per 3 Flux used, within the standard range ÷ 20. While
   you keep jamming, your vehicle is easier to find: Signature −1 per 2 Flux (not below 2).

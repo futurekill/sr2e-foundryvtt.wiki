@@ -351,6 +351,16 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
     +2 per further attempt.
   - **CRD server** (ambiguous, p.89): "the CRD counts as one of the subscribers", so the server network allows one
     subscriber and one affiliated drone fewer. The server deck runs no network of its own while it serves.
+  - **Partial MIJI** (gaps, p.90): MIJI on a network now needs its deck within the intruding device's range (the
+    book's "normally"); out of range, the drones counted are those at a KNOWN distance within range. A partial
+    meaconing or intrusion that fills a drone's command channel hands the intruder that drone's command; a partial
+    interference passes each drone whose system channel reaches 10 to the winner's network until it leaves the
+    winner's range, when it returns to its own network. An intruder who loses a partial contest takes the boxes on its
+    own system channel as in a normal contest.
+  - **Extended-range missiles** (data gaps, p.89; ruled 2026-12-02 with the user): the system records no missile
+    range, so a guided missile launched at a chase target more than 2 km away flies as an extended-range missile; it is
+    anti-air (5,000 m/turn) against an aircraft target, anti-surface (1,000 m/turn) otherwise. Its Ram test is its
+    attack test: the warhead's damage is staged by the Ram's successes.
   - **Back-up channels** (gaps, p.89): an intruder naming the busy carrier in an Interception Test takes the −1; two
     channels on one carrier are blitzed once (one multi-channel MIJI cannot hit the same carrier twice); a closed
     channel cannot be regenerated or reconnected until the move ends.
