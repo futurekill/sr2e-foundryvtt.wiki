@@ -199,6 +199,36 @@ until repaired: its bonuses shrink or stop (a destroyed ECM or sensor stops work
 can't fire), the vehicle handles worse or slows down, a tank leaks, a destroyed engine leaves the vehicle coasting to a
 stop until the engine is replaced, and the worst hits crash the vehicle. The **Repair** button lists damaged parts next to the vehicle's own damage. Destroyed parts must be replaced.
 
+### Advanced electronics and remote control (Rigger 2 p.87–90, optional)
+Each rule has its own **Game Settings → Rigger 2: …** switch.
+
+![The Sensors window with Footprint 2 (total Flux 17), Reduce Footprint and Barrage jamming](images/r2-footprint-barrage.jpg)
+![A deck panel: two pre-programmed commands (one ready to Run, one waiting for the GM's target number) and a back-up channel move, command onto system](images/r2-programs-backup.jpg)
+
+- **Footprint** (p.87–88): a vehicle's active radios, decks, sensors and ECM add up (Flux ÷ 10, rounded) and come off
+  the target number of anyone's Sensor Test or sensor-enhanced gunnery against it. The Sensors window shows it; **Reduce
+  Footprint** is an Electronic Warfare Test vs Footprint + 4 (+2 per later attempt): each success −1 Flux, all 1s
+  doubles it. The reduction lasts until the GM clears it.
+- **Breaking a missile's lock** (p.88): a missile's launch card has **Break the lock** for the targeted vehicle's
+  driver. It is a Hide Test before the missile strikes; successes at least the missile's Intelligence (+2 for each
+  earlier attempt) make it miss. The missile waits for an attempt that was started; the GM can void one nobody rolls.
+- **Pre-programmed commands** (p.89): a deck with Storage Memory lists **Pre-programmed commands**. Propose one task,
+  the GM sets its target number (no higher than the deck's rating), and you roll Non-Matrix Programming: it takes
+  (TN² × 100) ÷ successes Mp and TN ÷ successes hours. When the GM marks it ready, **Run** it (a Free Action): the
+  drones you pick follow it with no Comprehension Test.
+- **Back-up channels** (p.89): **Back-up channel…** in the deck's electronic-warfare section closes one channel and
+  carries its functions on another. Actions on both take +2; an intruder looking for that busy carrier takes −1, and
+  jamming it hits both. **End the move** brings the closed channel back as it was.
+- **A CRD on a server** (p.89–90): a cranial remote deck's panel offers **Use a server…**. The conventional deck then
+  supplies the range (from where it is) and its accessories; the network uses the lower of the two ratings and holds
+  one drone fewer. Walk out of the server's range and you lose the drones (a jumped-in rigger is dumped).
+- **MIJI on several channels** (p.90): with two or three channels intercepted, the MIJI dialog offers them together —
+  one test, +3 per extra channel, the result on each.
+- **Hot mike jamming** (p.90): a deck with no ECM suite can still jam a network, at +2.
+- **Barrage jamming** (p.90): with the vehicle's ECM on, **Barrage jamming…** in the Sensors window jams every channel
+  of the networks you choose at once (no interception): 1 box per 3 Flux used, within the standard range ÷ 20. While
+  you keep jamming, your vehicle is easier to find: Signature −1 per 2 Flux (not below 2).
+
 ### Special vehicle operations (Rigger 2 p.33–36)
 The vehicle sheet's Rigger 2 panel: **Pull / lift** (a Pull Test against the weight over the Load Rating, with its
 speed and Stress side effects), **Arm Test**, **Arm skill** and **Arm melee** for a vehicle with mechanical arms (arm

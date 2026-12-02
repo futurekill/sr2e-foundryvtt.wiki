@@ -332,6 +332,28 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
     none); it can be added to the Willpower and the Body test.
   - **The CCSS's own radio decryption** is equipment shown on the system for the security rigger's standard radio
     tests (core p.184); nothing automates radio traffic.
+- **Advanced options, Part 6b** (R2 p.87–90; ruled 2026-12-02, each behind its own optional setting):
+  - **Footprint, Josie's example** (conflict, p.87–88): her deck and radio make Flux 8 + 6 = 14 (Footprint 1), but the
+    reduction example then starts from a total of 10. The system always starts from the live transmitters' Flux; the
+    example is followed only for its arithmetic (−1 Flux per success; rounded to the nearest whole number).
+  - **Hot mike jamming** (gap, p.90): only a remote-control deck jams this way (the system has no radio-to-network
+    jamming path). The deck's Flux is the jammer's dice and its rating stands in for the ECM rating in the defender's
+    target number.
+  - **Barrage jamming** (gaps, p.90): it needs an ECM suite (not hot mike). The jammer chooses which opponents'
+    networks to hit; an unknown distance counts as in range (as for interception). The boxes land once, when the
+    barrage is made; the Signature reduction lasts until the rigger stops or the ECM is switched off. Excess reduction
+    below the floor of 2 cancels ECM and electronic-deception raises against the jammer.
+  - **Pre-programmed commands** (gaps, p.89): memory and time are not rounded; the GM marks a program ready when its
+    hours have passed. The programming dice are the Computer skill's Non-Matrix Programming specialization, else the
+    Computer skill.
+  - **Breaking a missile's lock** (gap, p.88): outside a chase, the Hide Test uses equal Maneuver Scores and normal
+    terrain; in a chase, this Turn's Maneuver Scores. An attempt the GM voids (never rolled) does not count toward the
+    +2 per further attempt.
+  - **CRD server** (ambiguous, p.89): "the CRD counts as one of the subscribers", so the server network allows one
+    subscriber and one affiliated drone fewer. The server deck runs no network of its own while it serves.
+  - **Back-up channels** (gaps, p.89): an intruder naming the busy carrier in an Interception Test takes the −1; two
+    channels on one carrier are blitzed once (one multi-channel MIJI cannot hit the same carrier twice); a closed
+    channel cannot be regenerated or reconnected until the move ends.
 - **The Vehicle List supersedes the core stats** while the module is on (see the system's design ruling 2).
 - **Ambiguous Vehicle List templates**: where a row's template could be several chassis, a per-row choice is recorded
   in the generator (e.g. the Hughes "Utility" is the utility helicopter).
