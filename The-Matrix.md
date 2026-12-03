@@ -50,6 +50,9 @@ Core Rulebook is the default.
 
 - **Hacking Pool** is (Intelligence + the deck's MPCP) ÷ 3, rounded down (VR2.0 p.18), instead of the core Computer +
   Reaction. Intelligence counts its cyberware and magic boosts. (System 0.147.1; before that, VR2.0 used the core pool.)
+  A Math SPU adds half its rating to that Intelligence. With an encephalon and a slotted Computer activesoft rated at
+  least your own Computer, the encephalon's Task dice move into the Hacking Pool (p.19). The optional setting **VR2.0
+  multiple improvements** counts only the largest Intelligence bonus.
 - **Hosts** get five subsystem ratings (Access, Control, Index, Files, Slave) and a
   Security Value (left at 0, it is the System Rating).
 - **System Operation** is a System Test: your Computer against the subsystem, minus

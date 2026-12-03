@@ -246,6 +246,13 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   attack's TN; a chaser negates shift and adds +2 against shield (+4 in all); penetration defeats shield and adds +2
   against shift (+4 in all) (p.50, p.103–104; ruled 2026-10-30).
 - **An SK's sample pool** (misprint; p.141): "Pool: 9 to 17" for MPCP-8 is 9 to 14 (MPCP + 1D6).
+- **Math SPU in the core Hacking Pool** (gap; Shadowtech p.52 with core p.84): the core pool reads the Computer
+  skill's rating, so half the SPU's rating is added to the pool directly.
+- **Encephalon Task dice into the Hacking Pool** (p.19): only the encephalon's dice move (not a cerebral booster's),
+  and they MOVE (they leave the Task Pool), so the same die is never spent twice. They move only when the Hacking Pool
+  exists (MPCP above 0). "Own skill" is the Computer rating you bought, not a chip's.
+- **Multiple Improvements** (optional, p.19): the system uses "the highest bonus"; there is no player choice. The
+  metatype, edges, shapeshifter forms and losses are not improvements; the SPU's half rating is one candidate.
 
 ### Cybertechnology rules in the system
 
@@ -294,6 +301,11 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   Initiative dice (the move-by-wire panel says so). A reflex trigger that switches the wired reflexes off lets the
   accelerator work again. With move-by-wire, Level 1 is still only a warning ("triple cost", Cybertechnology p.57): the
   GM charges the difference. The chargen app refuses the combination at creation.
+
+- **Encephalon Intelligence** (ambiguous; p.49 says "for certain Technical, Knowledge, and B/R Skills"): skill tests
+  do not roll Intelligence, so it is a general Intelligence bonus (ruled 2026-12-03).
+- **Math SPU "Sciences"** (gap; p.52): the core book's science Knowledge skills — Biology, Physical Sciences,
+  Psychology, Sociology. Mathematics (a GM-made Knowledge skill) gets the full rating. Only on a skill you have.
 
 ### Shadowrun Companion rules in the system
 

@@ -76,6 +76,12 @@ it is set, only the GM can change it (the book's "surgical reprogramming"). The 
 its rolls (weapon attacks, melee defense, vehicle tests, Conjuring and Centering included) get the die. A skill a chip
 supplies never gets it.
 
+## Encephalon and Math SPU (Shadowtech p.49, p.52)
+- **Encephalon**: +1/+1/+2/+2 Intelligence by level, and 0/1/2/3 Task Pool dice (Rigger 2 or VR2.0 rules). Under
+  VR2.0 it runs a Computer activesoft without skillwires; see [The Matrix](The-Matrix) for its dice in the Hacking Pool.
+- **SPU: Math**: its rating in dice on Mathematics; half (rounded down) on Technical, B/R and science skills you have;
+  half in the Hacking Pool.
+
 ## Cyberware damage and scarring (optional; pp.44–49, 56)
 World setting **Cyberware damage and scarring**. When it's on, a Serious or Deadly
 physical wound whispers the GM one card:
