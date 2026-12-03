@@ -204,6 +204,7 @@ Each rule has its own **Game Settings → Rigger 2: …** switch.
 
 ![The Sensors window with Footprint 2 (total Flux 17), Reduce Footprint and Barrage jamming](images/r2-footprint-barrage.jpg)
 ![A deck panel: two pre-programmed commands (one ready to Run, one waiting for the GM's target number) and a back-up channel move, command onto system](images/r2-programs-backup.jpg)
+![A deck panel under partial MIJI: jamming felt by one drone (Regenerate) and interference that cost another drone its system carrier (Reconnect)](images/r2-partial-miji.jpg)
 
 - **Footprint** (p.87–88): a vehicle's active radios, decks, sensors and ECM add up (Flux ÷ 10, rounded) and come off
   the target number of anyone's Sensor Test or sensor-enhanced gunnery against it. The Sensors window shows it; **Reduce
