@@ -205,6 +205,7 @@ Each rule has its own **Game Settings → Rigger 2: …** switch.
 ![The Sensors window with Footprint 2 (total Flux 17), Reduce Footprint and Barrage jamming](images/r2-footprint-barrage.jpg)
 ![A deck panel: two pre-programmed commands (one ready to Run, one waiting for the GM's target number) and a back-up channel move, command onto system](images/r2-programs-backup.jpg)
 ![A deck panel under partial MIJI: jamming felt by one drone (Regenerate) and interference that cost another drone its system carrier (Reconnect)](images/r2-partial-miji.jpg)
+![The chase window with an extended-range missile in flight: it has its own row (Speed 1,000 m per Turn) and its own pursuit of the target car, 3,200 m away](images/r2-extended-missile.jpg)
 
 - **Footprint** (p.87–88): a vehicle's active radios, decks, sensors and ECM add up (Flux ÷ 10, rounded) and come off
   the target number of anyone's Sensor Test or sensor-enhanced gunnery against it. The Sensors window shows it; **Reduce
@@ -291,6 +292,8 @@ Under the Rigger 2 ruleset an **RC deck** (gear or cyberware carrying the `rc-de
 do) opens a **deck panel** from the Vehicles tab. One deck = one network.
 
 ![The deck panel: connected, jumped into the Roto-Drone as primary, the Doberman holding a standing order; drones affiliated during a running combat sit out that Turn (Rigger 2 p.64)](images/rc-deck-panel.png)
+
+![A player affiliates a third drone, connects, jumps into the Doberman and commands the surveillance drone: the Comprehension Test's successes become its standing order](images/rc-network.gif)
 
 - **Subscribe** up to 2 × the deck's Rating vehicles (editing the list is not an action) and **Affiliate** up to its
   Rating of them (a Simple Action each; a drone affiliated this Combat Turn sits out the rest of the Turn). A vehicle
