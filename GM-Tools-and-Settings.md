@@ -59,8 +59,22 @@ ticked is the same as off. The chargen app's NPC builder exports NPCs with the b
 | Play Area Background | Image shown when no scene is active |
 
 ## Per-player settings
-Interface theme, Shadownet terminal theme, Shadowtalk banter frequency, how dice
+Interface theme, **Theme style**, Shadownet terminal theme, Shadowtalk banter frequency, how dice
 sources show on cards, and item-deletion confirmation.
+
+### Theme style
+**Colours only** (the default) is the classic look: the theme changes the sheet colours. **Full skin** also gives the
+theme its own fonts and restyles the right sidebar, the chat log and the SR2E chat cards (dice, results, Karma
+buttons). It works with Default, Street Samurai, Decker, Mage and Rigger; Terminal is already a full skin and ignores
+this setting. Foundry's own windows and dialogs, and the phone companion, keep their look.
+
+| Default (Neon Noir) | Street Samurai | Decker |
+|---|---|---|
+| ![Neon Noir skin](images/skin-neon.jpg) | ![Street Samurai skin](images/skin-chrome.jpg) | ![Decker skin](images/skin-matrix.jpg) |
+
+| Mage | Rigger |
+|---|---|
+| ![Mage skin](images/skin-arcane.jpg) | ![Rigger skin](images/skin-rigger.jpg) |
 
 ## Permissions players need
 - **Create New Actors**: for summoning spirits and linking vehicles.
