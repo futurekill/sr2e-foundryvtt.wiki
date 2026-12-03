@@ -5,7 +5,10 @@ These GM-only macros install themselves into the **Macro Directory** and update
 with the system. Each previews what it will do and asks first.
 - **Award Karma / Award Nuyen**: payouts to the party; leftover nuyen goes to a
   communal pot that a later award can pay out.
-- **Team Karma Pool / Refresh Karma Pool**.
+- **Team Karma Pool**: deposit, withdraw or set the pool; **Refresh** starts a new encounter (drawn points
+  return).
+- **Refresh Karma Pool**: every character's Karma Pool and the Team Karma Pool return for the next encounter (p.191).
+  Deleting a combat does the same for its combatants.
 - **Reset Condition Monitors**.
 - **Request a Skill Roll**: asks the selected characters to roll a skill.
 - **Consolidate Ammo**: merges a character's duplicate ammo piles (select the token).

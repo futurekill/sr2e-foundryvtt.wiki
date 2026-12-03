@@ -17,7 +17,7 @@ is a success. A 6 rerolls and adds (the Rule of Six), so TNs above 6 are possibl
 ## Dice pools
 Combat, Magic, Hacking and Control Pool dice are added in the roll dialog and
 spent for the turn. **Refresh dice pools** on the sheet (or a new Combat Turn)
-refills them.
+refills them. It does not give back Karma Pool: that returns once per encounter (below).
 
 ## Initiative
 **Roll Initiative** on the sheet or in the Combat Tracker. In combat each action
@@ -32,8 +32,18 @@ new Combat Turn re-rolls everyone (p.100–101).
   success**. Buying successes is permanent Karma, as the book says.
 - Karma spent after an attack still reaches its damage card, until the target has
   resisted.
+- **Karma Pool dice are paid when you roll.** The GM's client writes every Karma
+  spend, so a GM must be connected. If two spends need your last point, only one
+  gets it; the other shows a warning.
+- **When a test decides something** (a resistance, a Driving Test, a treatment,
+  an astral attack), it closes. Karma spent before that counts; after it, the
+  card refuses Karma.
+- **Refresh (p.191):** the Karma Pool returns once per encounter: at the end of
+  combat, or when the GM runs **Refresh Karma Pool**. Bought successes stay gone.
 - **Team Karma** (optional world setting): players contribute to a shared pool
-  and draw from it, from the sheet.
+  and draw from it, from the sheet. The sheet shows "available / full". A drawn
+  point you do not use returns to the pool at the next encounter; a drawn point
+  that buys a success is gone.
 
 ## Damage
 - A damage card has a **Resist** button for the target's owner. It rolls Body plus

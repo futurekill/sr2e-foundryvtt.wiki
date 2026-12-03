@@ -328,6 +328,20 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ---
 
+- **The Karma Pool refreshes once per encounter** (p.191, "every scene or encounter"): at combat end and from the
+  Refresh Karma Pool macro. A dice-pool refresh (each action, each Combat Turn, the sheet's Reset Pools button) does
+  not return Karma (it did before 0.178.0).
+- **Team Karma Pool** (p.191: it "refreshes every scene or encounter, in the same way as a personal Karma Pool"): a
+  point drawn and not used returns at the refresh; a drawn point that buys a success is lost for good, like a personal
+  one. A contribution burns the giver's own capacity. The old single number converts at load by value (the points
+  characters held then count as drawn).
+- **The active GM writes every Karma spend** (design, not a book rule). A GM must be connected for Karma, as for
+  vehicle damage. Known limit: if the active GM changes in the middle of a spend, that one spend can be lost or
+  repeated (no server compare-and-set); each write checks first that its client is still the active GM.
+- **Extended Missile Parry and Karma** (design): the protector does not own the attacker or the target, so the
+  protector's client may not close the attack to Karma; the catch reads the live total. The target's own parry closes
+  it.
+
 ## Rigger 2
 
 - **The security rigger** (R2 p.77–80; ruled 2026-11-27):
