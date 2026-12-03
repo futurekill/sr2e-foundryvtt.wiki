@@ -41,6 +41,10 @@ The box is off for every NPC until you tick it, so existing NPCs roll as before.
 ticked is the same as off. The chargen app's NPC builder exports NPCs with the box ticked when they have a Threat Rating.
 
 ## World settings (Game Settings → Configure Settings → Shadowrun 2nd Edition)
+The system's settings are grouped under headings (Display, Dice and combat, Effects and sound, Characters and
+money, Cyberware and bioware, Magic and spirits, Healing and drugs on the calendar, Matrix, Vehicles). Type in the
+Filter box to find one quickly.
+
 | Setting | What it does |
 |---|---|
 | Rule of Six | 6s reroll and add |
