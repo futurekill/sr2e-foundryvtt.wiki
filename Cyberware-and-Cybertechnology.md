@@ -110,7 +110,10 @@ World setting **Cybermancy**. It lets a delta clinic take a character below 0 Es
 4. From then on the **Cybermancy** panel shows the consequences: Willpower,
    +2 × |Essence| to magic cast at the character, the social penalty (with an
    "intentionally intimidating" box in the roll dialog), the overflow limit, and the
-   reminders.
+   reminders. Lost in the Details starts at a Perception TN of 5 and the IMS kicks in
+   after 5 failed Willpower Tests. With the Rigger 2 vehicle ruleset, a character with
+   a vehicle control rig gets lost at TN 4 and the IMS kicks in after 2 failures
+   (Rigger 2 p.18).
 5. On the game clock the GM is told when the **medication refill** (every 10 days) or a
    **Chronic Dissociation Syndrome** test is due. The panel lists them too, with the
    buttons. Every death is a GM click; **Revive** undoes a mistaken one.
