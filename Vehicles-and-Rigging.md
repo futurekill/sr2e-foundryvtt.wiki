@@ -263,6 +263,7 @@ Guides](How-To-Guides#pull-lift-use-arms-and-fly-rigger-2).
   the **Indirect Fire Test** (needs a BattleTac FDDM on the spotter, the weapon and the deck — or a target designator).
   The firer then picks **Launch missile — indirect** and the spotter's lock. The spotter is at +2 on everything else
   until it strikes. If the spotter loses the target, the card offers an **area-effect attack** with its scatter.
+  A damaged vehicle adds its damage modifier to both tests (Rigger 2 p.49).
 - Under Rigger 2 every shot and reload goes through the GM, so two players can't spend the same rounds.
 
 ## Rigging
