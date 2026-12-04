@@ -472,6 +472,11 @@ the Design Points (each line with its page) and the price, and lists anything th
   Cyberpirates and Neo-Anarchists' Guide go on the mounts (the chargen app's Vehicle Workshop puts them there; the
   Workshop checks them). Missile/rocket mounts carry missiles and rockets only, one item per missile, and change the
   Signature (−1 on a ground vehicle, −1 per two mounts on an aircraft). See [[Rulings]].
+- **Drone autosofts** (p.99–100): TAPS Sharpshooter and IPA ClearSight are drone options (design or Customize).
+  TAPS adds its Rating to a drone's own Gunnery dice; ClearSight adds its Rating to Perception Tests made with the
+  drone, and a rigger jacked in may add it to their Intelligence (up to that Intelligence), never on a combat-related
+  test. The Sensors window has a **Perception Test** button for a drone, or for the rigger jacked into the vehicle.
+  Subsystem damage reduces an autosoft like any device. See [[Rulings]].
 - **Redesigning:** an owner can reopen the Workshop on their vehicle and change the design. Mods added on the sheet
   afterwards are *customizations*: they take space but cost no Design Points, and the Workshop never touches them.
   Redesigning a vehicle that wasn't built in the Workshop asks first and shows what changes.

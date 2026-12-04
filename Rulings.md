@@ -160,6 +160,19 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   - **Roll bars** are needed by a civilian ground vehicle (no security or military multiplier) as soon as it has an
     external missile mount.
 
+- **Drone autosofts** (R2 p.99–100; ruled 2026-12-04, 0.181.0):
+  - **Unpriced ratings.** The book prints design and parts costs only for TAPS Sharpshooter Ratings 1–2 and IPA
+    ClearSight Ratings 1–3; higher ratings are "at the gamemaster's discretion". The Workshop and the Customize window
+    offer only the priced ratings. The GM makes a higher one by hand (drag the item onto the drone, set its Rating,
+    charge the price); the rules use whatever Rating the item has.
+  - **Design CF 0, customization CF 1**, as printed.
+  - **TAPS** helps only a drone firing on its own (its own Pilot): weapon fire, Indirect Fire and area-effect
+    attacks. A primary drone is fired by its rigger with their own Gunnery, so TAPS gives nothing (p.100).
+  - **ClearSight** never helps a combat-related test (p.100). The new Perception Test button asks whether the test is
+    combat-related (ticked when the vehicle or rigger is in a running combat); a chase Relocate is always
+    combat-related. A Sensor Test (p.28) is not a Perception Test: ClearSight doesn't add to it.
+  - **A drone that no rigger directly controls** makes its own chase Relocate test with its Pilot (p.67), not its
+    operator's Intelligence (fixed in 0.181.0).
 - **A design can't end below 0** (R2 p.115–117; ruled 2026-11-26, 0.168.0): the book prices raising Speed,
   Acceleration, Load and Cargo up to the power plant's or chassis' maximum, and the Workshop also lets you set them
   below the table's start. The book prints no lower limit; a vehicle with a negative rating is impossible, so Speed,
