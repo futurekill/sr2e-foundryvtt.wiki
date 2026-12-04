@@ -467,6 +467,11 @@ the Design Points (each line with its page) and the price, and lists anything th
 - **Artwork:** a new vehicle gets its chassis' picture as portrait and token (the closest Rigger 2 or core vehicle, or
   a picture made for that chassis), sized by its Body, rotation locked. Redesigning swaps it only while it's still a
   default, so a picture you chose stays.
+- **Weapon mounts** (p.131–135): a design with any mount takes the security- or military-grade Mark-Up multiplier.
+  Weapons from the core book, Rigger 2 and the Street Samurai Catalog, Fields of Fire, Corporate Security Handbook,
+  Cyberpirates and Neo-Anarchists' Guide go on the mounts (the chargen app's Vehicle Workshop puts them there; the
+  Workshop checks them). Missile/rocket mounts carry missiles and rockets only, one item per missile, and change the
+  Signature (−1 on a ground vehicle, −1 per two mounts on an aircraft). See [[Rulings]].
 - **Redesigning:** an owner can reopen the Workshop on their vehicle and change the design. Mods added on the sheet
   afterwards are *customizations*: they take space but cost no Design Points, and the Workshop never touches them.
   Redesigning a vehicle that wasn't built in the Workshop asks first and shows what changes.

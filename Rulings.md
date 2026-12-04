@@ -145,6 +145,20 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
     for vehicles need neither.
   - The R2 **Man-Portable Missile Launcher** is a personal heavy weapon: it needs the Heavy kit (p.131: "from pistols to
     man-portable heavy weapons"); Weapon Value 2 (AVM/AVR launcher).
+- **Other books' weapons and missile mounts** (R2 p.131–135; ruled 2026-12-03, 0.180.0):
+  - **Net guns** (SSC, Corporate Security) have no printed class. They count as shotguns: the Rifle/Shotgun/LMG kit,
+    and no turret (no Weapon Value).
+  - **Disposable launchers** (FF M79B1 LAW, Arbelast II MAW) can't be mounted: a single-shot tube thrown away after
+    firing isn't a mounted weapon. Missiles and rockets go on missile/rocket mounts, never on gun mounts.
+  - **Machine pistols** printed among the SSC pistols (Crusader MP, Black Scorpion) are pistols; the **Mini-6**
+    ("pistol-style") takes the Pistol kit, the **MGL-12** the Rifle kit; neither goes in a turret.
+  - **Missile/rocket mounts print no Design Specifications** (p.133). The section is a sub-rule of Fixed Mounts and
+    each system "takes up one firmpoint", so they take a firmpoint's: external 10 points, 0.5 CF, 10 kg; internal
+    20 points and 10 kg, with the book's own CF (2 CF of actuators, plus 3 CF per 2 missiles for the whole vehicle).
+  - **Boats and hovercraft** follow the ground-vehicle missile rules (Body missiles, −1 Signature); zeppelins, blimps,
+    helicopters, vectored-thrust and flying drones follow the aircraft rules (p.133 names only those two kinds).
+  - **Roll bars** are needed by a civilian ground vehicle (no security or military multiplier) as soon as it has an
+    external missile mount.
 
 - **A design can't end below 0** (R2 p.115–117; ruled 2026-11-26, 0.168.0): the book prices raising Speed,
   Acceleration, Load and Cargo up to the power plant's or chassis' maximum, and the Workshop also lets you set them
