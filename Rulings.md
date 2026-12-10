@@ -24,6 +24,11 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ### Core rulebook (SR2, corrected 11th printing)
 
+- **A spell category focus helps to resist only combat spells automatically** (gap; p.137; 2026-12-10, 0.182.0). The book
+  lets its dice "assist in resisting a spell cast by another magician from within that category". The system rolls a
+  Spell Resistance Test itself only for combat spells, so a combat focus offers its dice there; for a resisted
+  detection, health, illusion or manipulation spell the GM adds the focus dice by hand. Those dice come from the same
+  budget as casting and Drain.
 - **Armor against bows, crossbows and thrown weapons is Impact** (ambiguous; p.87, p.238; ruled with the GM
   2026-11-25, 0.164.0). The ranged procedure says only "the target's Armor Rating"; the book calls these weapons
   "Impact Projectile Weapons" (p.238) and melee uses Impact (p.100). Firearms and heavy weapons meet Ballistic.

@@ -71,7 +71,12 @@ With the Grimoire or the Corporate Security Handbook module, a physical adept ca
   against 10 − the range target number; more successes than the attacker's catch it.
 
 ## Foci, quickening, initiation
-- Drag foci from **SR2E Magical Foci**, then bond them. Spell foci add dice.
+- Drag foci from **SR2E Magical Foci**, then bond them. A **Specific Spell Focus** serves one spell: choose it on the
+  focus. A **Spell Category Focus** (the price list's "Spell Type Focus") serves every spell of one category (combat,
+  detection, health, illusion or manipulation): choose the category on the focus before you bond it, because bonding
+  fixes it (p.137). Both add their dice to the casting test and the Drain test, from one budget that refreshes with the
+  Magic Pool. A combat category focus also appears in the **Resist Spell** window against an enemy combat spell (never
+  as Spell Defense dice). A focus you carry keeps its subtype; drag in the other one instead.
 - **Quicken** makes a sustained spell permanent for Karma.
 - Initiation and metamagic (Centering, Shielding, Quickening) are on the Magic
   tab.
