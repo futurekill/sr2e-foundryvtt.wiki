@@ -102,6 +102,12 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
   weapons" appears only as prose (Cyberpirates p.174). So they're gone: grenade launchers use Firearms and missile /
   rocket launchers and mortars Gunnery (core p.75), and the vehicle skills are SR2's own (core p.72). **If a book
   turns up that prints any of them, they come back** — tell us the page.
+- **Removed: Fake SIN and Fake License** (2026-12-12). They cited core p.249, which prints neither (checked on a new OCR
+  of every core page and on the price lists, p.257–262). A false SIN is now the Neo-Anarchists' Guide's **Forged
+  Credstick and ID** (p.103), priced by Rating; Cyberpirates' "False SINs" column only scales a Seattle price by region.
+  No book prints a price for a fake license, so there is none (gap): the GM sets one. Owned copies stay.
+- **Forged credstick above Rating 13** (gap; Neo-Anarchists' Guide p.103 prints "13+"): the item lists Ratings 1–16 at
+  Rating × 250,000¥ from 13. Its Illegal legality is ours; the table prints none.
 - **Removed (2026-11-25, 0.164.3): the H&K VP225, a Combat Knife and a Baseball Bat** from the core weapons. Same
   search (every text-layer book; the twelve scanned books OCR'd page by page): no book prints them — a "combat knife"
   and "baseball bats" appear only in prose. A knife for melee is the core **Knife** ((STR)L, p.254). Also from the
