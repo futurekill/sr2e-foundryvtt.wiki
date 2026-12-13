@@ -348,6 +348,10 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 - **A shapeshifter starts with a Karma Pool of 1** (gap; core p.47 gives the second point to metahumans, and a
   shapeshifter is not one — Companion p.38; ruled 2026-11-19, it was 2 before). It also gets **no free contacts** at
   creation (Companion p.38): the creation budget charges 5,000¥ for the first one.
+- **Contact levels at creation** (gap; Companion p.62, core p.43; ruled 2026-12-12). A contact is Level 1, a buddy
+  Level 2, a Friend For Life Level 3. Level 3 is a Level 1 contact, free or bought, raised for 10,000¥ (3,000¥ + 7,000¥,
+  the book's example). Level 2 is the buddy: 10,000¥ and one only, because the Companion says Level 2 contacts "are
+  considered buddies" at creation; a free contact can't become one for the 3,000¥ the example could suggest.
 - **Metavariants keep the base metatype's priority and maximums** (gap; Companion p.39 lists only exceptions to "the
   standard … racial modifications"; ruled 2026-11-19). Their Hostile reaction and allergies are notes on the sheet,
   not automated; the Cyclops' +2 TN on ranged attacks is automated.

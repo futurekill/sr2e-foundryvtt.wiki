@@ -42,7 +42,8 @@ walkthrough, plus the Priority Table.
    undo) or **Link only** (someone else's vehicle). A vehicle the book lists as "Restricted"
    has no price and can only be linked.
 8. **Finish:** you start with two free contacts (drag them from **SR2E Contacts**),
-   Karma Pool 1, and a lifestyle.
+   Karma Pool 1, and a lifestyle. Change a contact's **Type** to **Friend For Life** to raise it to
+   Level 3 for 10,000¥ (Shadowrun Companion p.62).
 9. **Lock it in:** when every budget row is at or under its allotment, untick
    **Creation in progress**. From then on purchases pay street price.
 
