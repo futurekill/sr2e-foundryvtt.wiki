@@ -459,6 +459,10 @@ Rulings on printed conflicts live in the module's `data/rulings.tsv` (ruled 2026
   CLASSIFIED in the book, so the GM sets price, Availability and Street Index (gap).
 - **Automatic-Medication System**: the row's stray "3P-CC" (an extra column) is its legality; 15,000¥ a refill;
   Availability and Street Index NA as printed (misprint).
+- **Spur damage** (gap, 2026-12-14): Cybertechnology prints no damage for spurs (table p.97–98). They use the core
+  melee table's **(Str)M** (SRII p.101). The oral spur is "treat as a cyberspur" (p.25), so it is (Str)M too.
+  Spurs, razors and hand blades roll **Unarmed Combat**, which "governs the use of … implant weapons" (SRII p.70), to
+  attack and to defend.
 
 ## The Grimoire
 
