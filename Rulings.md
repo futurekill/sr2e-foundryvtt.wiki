@@ -510,8 +510,14 @@ The new adept powers (p.34; ruled 2026-11-25, sr2e 0.162.0):
   edition vehicles. The first ruling applied core p.283's conversion (armour × 3); the second, which supersedes it,
   uses the existing SR2 entries for the Nightsky, Americar and PRC-42B Wasp, as every weapon in the module was
   converted. The Americar keeps the catalogue's 20,000¥ and stats, not the adventure's.
-- **Insect spirit forms** (conflict between the printed stats and common assumptions): armour is Force × 1 and only
-  on True Forms; Immunity to Normal Weapons is not a printed power; Flesh Soldiers fight with Unarmed Combat 3.
+- **Insect spirit forms** (re-ruled 2026-12-17; supersedes the 2026-08 ruling). The book contradicts itself: "Insects
+  Among Us" (p.54) gives a manifested ant Immunity to Normal Weapons against ranged attacks, armour of twice its Force,
+  and has mundane melee roll Willpower; the stat blocks (p.51–52) print True Form armour of Force × 1 and no immunity.
+  Ruling: **manifested True Forms have SR2 Immunity to Normal Weapons** (core p.227), armour 2 × Essence against
+  ordinary weapons (6/6 at Force 3, 10/10 at Force 5, set on the actors); spells, weapon foci and insecticide get past
+  it. **Flesh Forms are as printed** (no immunity, no armour; Flesh Soldiers fight with Unarmed Combat 3). **Melee uses
+  ordinary skill**; the Willpower rule is not used.
+- **Euphoria can't be saved** (p.53, as printed): the module's journals no longer describe the climax as a rescue.
 - **Gaps filled and labelled**: the exterior map is original (the book prints no exterior plan); an NPC whose gear the
   book doesn't list takes the archetype's gear the adventure tells you to use; a petrifying spell's drain and target are
   modelled on SR2's Control Thoughts (the nearest Manipulation spell in power), resisted with Body, and its notes say
