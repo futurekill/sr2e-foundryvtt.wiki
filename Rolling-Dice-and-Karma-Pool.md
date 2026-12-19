@@ -44,6 +44,9 @@ new Combat Turn re-rolls everyone (p.100–101).
   and draw from it, from the sheet. The sheet shows "available / full". A drawn
   point you do not use returns to the pool at the next encounter; a drawn point
   that buys a success is gone.
+- **Luck roll** (a table house rule, not in the book): click the dice icon next to **Karma Pool** in the
+  sheet header. You roll your full Karma Pool rating in dice against the target number you type. It spends no
+  Karma and takes no wound or other modifiers. The GM names the target number.
 
 ## Damage
 - A damage card has a **Resist** button for the target's owner. It rolls Body plus

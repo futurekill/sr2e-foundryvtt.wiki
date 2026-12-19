@@ -24,6 +24,8 @@ Disagree with one, or found a call that isn't listed? Open an issue with the pag
 
 ### Core rulebook (SR2, corrected 11th printing)
 
+- **Luck roll** (house rule, not in the book; 2026-12-18, 0.184.0). At the table's request: roll the Karma Pool rating
+  (not what's left) against a TN the GM names, as a luck check. It spends nothing and takes no character modifiers.
 - **A spell category focus helps to resist only combat spells automatically** (gap; p.137; 2026-12-10, 0.182.0). The book
   lets its dice "assist in resisting a spell cast by another magician from within that category". The system rolls a
   Spell Resistance Test itself only for combat spells, so a combat focus offers its dice there; for a resisted
