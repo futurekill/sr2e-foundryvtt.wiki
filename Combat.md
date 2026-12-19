@@ -5,6 +5,9 @@ Add the tokens to the **Combat Tracker** and start the combat. Everyone rolls
 Initiative; each action costs 10 and the tracker moves to the highest remaining
 total. See [[Rolling Dice and Karma Pool]].
 
+Each new Combat Turn is set up by the GM's client (a GM must be connected). Until it finishes, pool dice are
+refused with "The Combat Turn is changing"; if that doesn't clear, see [[Troubleshooting]].
+
 With the world setting **Limit movement in combat** on, a token can't be dragged
 further per Combat Phase than its walk or run rate (Quickness, times the metatype's
 Running Modifier for running; p.83).
