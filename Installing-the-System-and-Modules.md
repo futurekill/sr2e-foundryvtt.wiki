@@ -50,5 +50,19 @@ the Adventure.
 None are required.
 - **Dice So Nice**: the system adds six Shadowrun dice textures.
 - **Token Magic FX**: brief visual effects on targets (setting *Combat FX*).
-- **Calendaria**: substance deadlines show as calendar dates and notes.
+- **Calendaria**: substance deadlines show as calendar dates and notes, and healing takes game time.
+  Current versions need Foundry v14 and the **3ds-atlas** module; 1.0.17 is the last for v13.
 - **Quench**: only for running the system's tests.
+
+## Moving to Foundry v14
+The system and every sourcebook module run on v13 and v14. A world opened in v14 **can't go back** to v13.
+1. Shut Foundry down and copy your whole **user data folder** somewhere safe.
+2. Install Foundry v14, then update the system and all modules from the setup screen **before** you open the world.
+   With Calendaria, install **3ds-atlas** too.
+3. Launch the world and accept the migration. Foundry turns **every module off**: turn them back on under
+   **Game Settings → Manage Modules**, including 3ds-atlas.
+4. Activate your scene again (the migration deactivates it).
+
+The server log may say `prototypeToken.depth: must be a number` for some actors. It's harmless: Foundry fills in 1.
+
+Phones on v14: see [Playing on a phone](Playing-on-a-Phone#foundry-v14).
